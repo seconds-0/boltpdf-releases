@@ -1,9 +1,9 @@
 {
-  "versionCode": 303,
-  "versionName": "0.4.1",
-  "sha256": "8777f31e8b4e9e417e226ce23400d2108de452a3b7f045c0f42ad8bea0dec9b3",
-  "size": 8582587,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.1/BoltPDF-0.4.1-android-arm64.apk",
-  "notes": "Pure-Rust Hayro PDF engine (up to 7.7x faster rendering, ~2x lower memory, ~3.5x faster text indexing) + Developer ID signed macOS build",
-  "publishedAt": "2026-12-07T00:07:31-08:00"
+  "versionCode": 304,
+  "versionName": "0.4.2",
+  "sha256": "a26733e47ac214446e5ad9ce530a25c5999fa3c9daa011d6b1f23d64d863c6f4",
+  "size": 8582591,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.2/BoltPDF-0.4.2-android-arm64.apk",
+  "notes": "Apple-notarized & stapled macOS release (zero Gatekeeper warnings) + pure-Rust Hayro engine across macOS & Android",
+  "publishedAt": "2026-12-07T00:27:25-08:00"
 }

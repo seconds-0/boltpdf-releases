@@ -1,13 +1,13 @@
 {
-  "version": "0.4.1",
-  "build": 303,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.1/BoltPDF-0.4.1-mac-arm64.zip",
-  "dmgUrl": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.1/BoltPDF-0.4.1-mac-arm64.dmg",
-  "sha256": "e57ee66911a6e937a179ed397a3368eeffe8eabcd524e324e3a083511fe7b347",
-  "dmgSha256": "a95baebd2ca80c76a663de3b896d07637912a4f96c41725e149d599e5a623883",
-  "size": 3903207,
-  "dmgSize": 4302035,
-  "notarized": false,
-  "notes": "Pure-Rust Hayro PDF engine (up to 7.7x faster rendering, ~2x lower memory, ~3.5x faster text indexing) + Developer ID signed macOS build",
-  "publishedAt": "2026-12-07T00:07:31-08:00"
+  "version": "0.4.2",
+  "build": 304,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.2/BoltPDF-0.4.2-mac-arm64.zip",
+  "dmgUrl": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.2/BoltPDF-0.4.2-mac-arm64.dmg",
+  "sha256": "8db8054eed7953233a980e6a23e854d503714018e50063731950299401007a54",
+  "dmgSha256": "7b77a0384b49f887d99d9235a1c48b1c1ed95843cb64b52d4e01e8042df57d91",
+  "size": 3904866,
+  "dmgSize": 4302887,
+  "notarized": true,
+  "notes": "Apple-notarized & stapled macOS release (zero Gatekeeper warnings) + pure-Rust Hayro engine across macOS & Android",
+  "publishedAt": "2026-12-07T00:27:25-08:00"
 }

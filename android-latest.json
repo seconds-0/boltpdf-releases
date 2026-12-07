@@ -1,9 +1,9 @@
 {
-  "versionCode": 304,
-  "versionName": "0.4.2",
-  "sha256": "a26733e47ac214446e5ad9ce530a25c5999fa3c9daa011d6b1f23d64d863c6f4",
-  "size": 8582591,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.2/BoltPDF-0.4.2-android-arm64.apk",
-  "notes": "Apple-notarized & stapled macOS release (zero Gatekeeper warnings) + pure-Rust Hayro engine across macOS & Android",
-  "publishedAt": "2026-12-07T00:27:25-08:00"
+  "versionCode": 305,
+  "versionName": "0.4.3",
+  "sha256": "992082b5d21e74967094243e3006b3b0bdd838fd6a0823a0c42aab393eef5778",
+  "size": 8615359,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.3/BoltPDF-0.4.3-android-arm64.apk",
+  "notes": "Android: Back button now returns to the menu instead of exiting the app, and added an optional Left-to-Right horizontal paging mode (toggle in bottom bar or page-jump sheet).",
+  "publishedAt": "2026-12-07T14:21:26-08:00"
 }

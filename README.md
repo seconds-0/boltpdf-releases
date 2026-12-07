@@ -4,8 +4,8 @@ Download the latest macOS & Android builds cleanly from the web page:
 
 👉 **https://seconds-0.github.io/boltpdf-releases/**
 
-- **Latest version:** `v0.4.0` (build `302`)
-- **Release notes:** Gentle printed cross-references + live Hover Peek, Smart TOC outline synthesis, Hue-Preserving Night / Warm Paper / Auto-System tint modes, Cmd+K Command & Jump Palette, and Cover Alone 2-page spread toggle across macOS & Android
+- **Latest version:** `v0.4.1` (build `303`)
+- **Release notes:** Pure-Rust Hayro PDF engine (up to 7.7x faster rendering, ~2x lower memory, ~3.5x faster text indexing) + Developer ID signed macOS build
 - **macOS auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/latest.json`
 - **Android auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/android-latest.json`
 

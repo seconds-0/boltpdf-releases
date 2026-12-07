@@ -1,9 +1,9 @@
 {
-  "versionCode": 302,
-  "versionName": "0.4.0",
-  "sha256": "727ce2dc9c15e6cd8223d59942804435f72987e2257160401d578ff2120cc555",
-  "size": 7733763,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.0/BoltPDF-0.4.0-android-arm64.apk",
-  "notes": "Gentle printed cross-references + live Hover Peek, Smart TOC outline synthesis, Hue-Preserving Night / Warm Paper / Auto-System tint modes, Cmd+K Command & Jump Palette, and Cover Alone 2-page spread toggle across macOS & Android",
-  "publishedAt": "2026-12-06T20:05:25-08:00"
+  "versionCode": 303,
+  "versionName": "0.4.1",
+  "sha256": "8777f31e8b4e9e417e226ce23400d2108de452a3b7f045c0f42ad8bea0dec9b3",
+  "size": 8582587,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.1/BoltPDF-0.4.1-android-arm64.apk",
+  "notes": "Pure-Rust Hayro PDF engine (up to 7.7x faster rendering, ~2x lower memory, ~3.5x faster text indexing) + Developer ID signed macOS build",
+  "publishedAt": "2026-12-07T00:07:31-08:00"
 }

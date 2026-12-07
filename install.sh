@@ -1,13 +1,12 @@
 #!/bin/sh
 # BoltPDF for macOS (Apple Silicon, macOS 15+) installer.
-# Downloads the latest verified release into /Applications/BoltPDF.app and opens it.
 set -eu
 
 FEED_URL="https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/latest.json"
 APP_DEST="/Applications/BoltPDF.app"
 
 if [ "$(uname -s)" != "Darwin" ] || [ "$(uname -m)" != "arm64" ]; then
-  echo "BoltPDF currently requires Apple Silicon macOS (M1 or newer, macOS 15+)." >&2
+  echo "BoltPDF requires Apple Silicon macOS (M1 or newer, macOS 15+)." >&2
   exit 1
 fi
 
@@ -40,10 +39,7 @@ fi
 
 mkdir -p "$TMP_DIR/extract"
 ditto -xk "$TMP_DIR/BoltPDF.zip" "$TMP_DIR/extract"
-if [ ! -d "$TMP_DIR/extract/BoltPDF.app" ]; then
-  echo "Archive did not contain BoltPDF.app" >&2
-  exit 1
-fi
+[ -d "$TMP_DIR/extract/BoltPDF.app" ] || { echo "Archive did not contain BoltPDF.app" >&2; exit 1; }
 
 if [ ! -w "/Applications" ]; then
   APP_DEST="$HOME/Applications/BoltPDF.app"
@@ -57,5 +53,4 @@ xattr -dr com.apple.quarantine "$APP_DEST" 2>/dev/null || true
 /System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -f "$APP_DEST" 2>/dev/null || true
 
 echo "Installed BoltPDF v${VERSION} -> $APP_DEST"
-echo "Future updates arrive automatically inside BoltPDF (BoltPDF > Check for Updates)."
 open "$APP_DEST"

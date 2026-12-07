@@ -1,10 +1,13 @@
 {
-  "version": "0.3.0",
-  "build": 300,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.3.0/BoltPDF-0.3.0-arm64.zip",
-  "dmgUrl": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.3.0/BoltPDF-0.3.0-arm64.dmg",
-  "sha256": "251d0d089eadce64cb14853599067e57a9db473e607716bf2e3cced590fe5922",
-  "size": 29358464,
-  "notes": "Smart bookmark title cleanup, PDF /PageLabels, Welcome launcher, and 1-click macOS self-updater",
-  "publishedAt": "2026-12-06T17:41:38-08:00"
+  "version": "0.3.1",
+  "build": 301,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.3.1/BoltPDF-0.3.1-mac-arm64.zip",
+  "dmgUrl": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.3.1/BoltPDF-0.3.1-mac-arm64.dmg",
+  "sha256": "25d46ec4337321eed3bf999296916f826597f2ec8dbf7324773c3b5fd82f890e",
+  "dmgSha256": "63426135bbcbc47bcf18dc0d15de8a993613eca691d003b3a8406bbd7740524c",
+  "size": 29359106,
+  "dmgSize": 29946329,
+  "notarized": false,
+  "notes": "Smart bookmark title cleanup (Clean/Raw toggle), real PDF /PageLabels (Book pp/PDF pp toggle), and unified GitHub Releases auto-updates across macOS & Android",
+  "publishedAt": "2026-12-06T17:55:06-08:00"
 }

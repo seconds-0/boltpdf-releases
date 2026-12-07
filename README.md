@@ -1,21 +1,16 @@
-# BoltPDF for macOS
+# BoltPDF Releases
 
-Ultra-fast native Metal PDF reader for Apple Silicon Macs (M1+, macOS 15.0+).
+Download the latest macOS & Android builds cleanly from the web page:
 
-## Install (1-line, recommended)
+👉 **https://seconds-0.github.io/boltpdf-releases/**
 
-Run in Terminal:
+- **Latest version:** `v0.3.1` (build `301`)
+- **Release notes:** Smart bookmark title cleanup (Clean/Raw toggle), real PDF /PageLabels (Book pp/PDF pp toggle), and unified GitHub Releases auto-updates across macOS & Android
+- **macOS auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/latest.json`
+- **Android auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/android-latest.json`
+
+## 1-Line macOS Installer (optional)
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/install.sh | sh
-```
-
-This downloads the latest release, verifies its SHA-256 checksum, installs `/Applications/BoltPDF.app`, and opens it. Future updates happen right inside BoltPDF with one click (**BoltPDF → Check for Updates…** or the **Update** button on the Welcome screen).
-
-## Manual Download (.dmg)
-
-Grab the latest `.dmg` from [Releases](https://github.com/seconds-0/boltpdf-releases/releases/latest), drag `BoltPDF.app` to `Applications`, and if macOS Gatekeeper warns on first launch (unsigned preview build), run:
-
-```sh
-xattr -dr com.apple.quarantine /Applications/BoltPDF.app
 ```

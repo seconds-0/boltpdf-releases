@@ -1,0 +1,9 @@
+{
+  "versionCode": 301,
+  "versionName": "0.3.1",
+  "sha256": "ce744ffcbcb86c89543aa64e56698fe9a07760b4188413784661f7d198d4b730",
+  "size": 7700995,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.3.1/BoltPDF-0.3.1-android-arm64.apk",
+  "notes": "Smart bookmark title cleanup (Clean/Raw toggle), real PDF /PageLabels (Book pp/PDF pp toggle), and unified GitHub Releases auto-updates across macOS & Android",
+  "publishedAt": "2026-12-06T17:55:06-08:00"
+}

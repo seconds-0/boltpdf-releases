@@ -1,13 +1,13 @@
 {
-  "version": "0.3.1",
-  "build": 301,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.3.1/BoltPDF-0.3.1-mac-arm64.zip",
-  "dmgUrl": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.3.1/BoltPDF-0.3.1-mac-arm64.dmg",
-  "sha256": "25d46ec4337321eed3bf999296916f826597f2ec8dbf7324773c3b5fd82f890e",
-  "dmgSha256": "63426135bbcbc47bcf18dc0d15de8a993613eca691d003b3a8406bbd7740524c",
-  "size": 29359106,
-  "dmgSize": 29946329,
+  "version": "0.4.0",
+  "build": 302,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.0/BoltPDF-0.4.0-mac-arm64.zip",
+  "dmgUrl": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.0/BoltPDF-0.4.0-mac-arm64.dmg",
+  "sha256": "5ff93c3e282efeabb6fb085d2b5f1056f2aa2f3706ae45c8a74ec81415a79046",
+  "dmgSha256": "2ebaf6675b58fb6257219207de1f2ef9d095c37a5e91a9c1dfff76d3d793d036",
+  "size": 29424265,
+  "dmgSize": 30011310,
   "notarized": false,
-  "notes": "Smart bookmark title cleanup (Clean/Raw toggle), real PDF /PageLabels (Book pp/PDF pp toggle), and unified GitHub Releases auto-updates across macOS & Android",
-  "publishedAt": "2026-12-06T17:55:06-08:00"
+  "notes": "Gentle printed cross-references + live Hover Peek, Smart TOC outline synthesis, Hue-Preserving Night / Warm Paper / Auto-System tint modes, Cmd+K Command & Jump Palette, and Cover Alone 2-page spread toggle across macOS & Android",
+  "publishedAt": "2026-12-06T20:05:25-08:00"
 }

@@ -4,8 +4,8 @@ Download the latest macOS & Android builds cleanly from the web page:
 
 👉 **https://seconds-0.github.io/boltpdf-releases/**
 
-- **Latest version:** `v0.4.3` (build `305`)
-- **Release notes:** Android: Back button now returns to the menu instead of exiting the app, and added an optional Left-to-Right horizontal paging mode (toggle in bottom bar or page-jump sheet).
+- **Latest version:** `v0.4.4` (build `306`)
+- **Release notes:** Android: Added Right-to-Left (RTL) horizontal paging, tap-edge page turning, Keep Screen Awake while reading, hardware/optional volume-key page turning, printed /PageLabels in the bottom bar, and reading-progress bars + OPEN badges on Recent files.
 - **macOS auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/latest.json`
 - **Android auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/android-latest.json`
 

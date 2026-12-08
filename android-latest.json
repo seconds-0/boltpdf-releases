@@ -1,9 +1,9 @@
 {
-  "versionCode": 305,
-  "versionName": "0.4.3",
-  "sha256": "992082b5d21e74967094243e3006b3b0bdd838fd6a0823a0c42aab393eef5778",
-  "size": 8615359,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.3/BoltPDF-0.4.3-android-arm64.apk",
-  "notes": "Android: Back button now returns to the menu instead of exiting the app, and added an optional Left-to-Right horizontal paging mode (toggle in bottom bar or page-jump sheet).",
-  "publishedAt": "2026-12-07T14:21:26-08:00"
+  "versionCode": 306,
+  "versionName": "0.4.4",
+  "sha256": "00204c982e25ab93d04756d7a9dc527c376e6ff09071d9d6a1c15c8b5ad5333f",
+  "size": 8631739,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.4/BoltPDF-0.4.4-android-arm64.apk",
+  "notes": "Android: Added Right-to-Left (RTL) horizontal paging, tap-edge page turning, Keep Screen Awake while reading, hardware/optional volume-key page turning, printed /PageLabels in the bottom bar, and reading-progress bars + OPEN badges on Recent files.",
+  "publishedAt": "2026-12-07T16:35:17-08:00"
 }

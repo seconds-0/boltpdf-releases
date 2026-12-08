@@ -1,12 +1,12 @@
 {
-  "version": "0.4.8",
-  "build": 310,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.8/BoltPDF-0.4.8-win-x64.exe",
-  "zipUrl": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.8/BoltPDF-0.4.8-win-x64.zip",
-  "sha256": "d3faeaddaee0648b2821520bd2837e375c01201a4f4790190fb0b2b948f88d7a",
-  "zipSha256": "4108b8a2a45b18f48f135264cd5b5f6282d6e017de6e3bb9224e26f54b48a776",
-  "size": 17935872,
-  "zipSize": 7122977,
-  "notes": "Windows visual polish (v0.4.8): round L1 scale bucket upward so rasterized page textures are always >= 1.0x native pixel density (eliminates 2-3% linear upsampling softness), plus automated 450-page real-Windows CI validation.",
-  "publishedAt": "2026-12-08T12:32:56-08:00"
+  "version": "0.4.9",
+  "build": 311,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.9/BoltPDF-0.4.9-win-x64.exe",
+  "zipUrl": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.9/BoltPDF-0.4.9-win-x64.zip",
+  "sha256": "0bd561cf40df2c04b6e3c23da8412779155d9c49189b1489fc617f3bf118d9df",
+  "zipSha256": "29796f547efcf1d2e46f5a55b93f6c0178e79a1582fab37e481f0330e7ea43a0",
+  "size": 17973760,
+  "zipSize": 7160891,
+  "notes": "Windows polish (v0.4.9): embedded Win32 application manifest (asInvoker UAC, PerMonitorV2 DPI, longPathAware, Windows 10/11 compatibility), multi-resolution BoltPDF app icon, Windows File Properties version metadata, and clearer first-launch download guidance.",
+  "publishedAt": "2026-12-08T13:27:48-08:00"
 }

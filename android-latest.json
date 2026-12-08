@@ -1,9 +1,9 @@
 {
-  "versionCode": 306,
-  "versionName": "0.4.4",
-  "sha256": "00204c982e25ab93d04756d7a9dc527c376e6ff09071d9d6a1c15c8b5ad5333f",
-  "size": 8631739,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.4/BoltPDF-0.4.4-android-arm64.apk",
-  "notes": "Android: Added Right-to-Left (RTL) horizontal paging, tap-edge page turning, Keep Screen Awake while reading, hardware/optional volume-key page turning, printed /PageLabels in the bottom bar, and reading-progress bars + OPEN badges on Recent files.",
-  "publishedAt": "2026-12-07T16:35:17-08:00"
+  "versionCode": 307,
+  "versionName": "0.4.5",
+  "sha256": "8d2c4241ac472d70ba125aa6bd21b1be73ed79659406339c32b04a1601efd9de",
+  "size": 8489195,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.5/BoltPDF-0.4.5-android-arm64.apk",
+  "notes": "Android hotfix: fixed native PDF engine load error (NoClassDefFoundError caused by mimalloc initial-exec STATIC_TLS in Android JNI shared library).",
+  "publishedAt": "2026-12-07T16:39:28-08:00"
 }

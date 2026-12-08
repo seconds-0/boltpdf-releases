@@ -4,8 +4,8 @@ Download the latest macOS & Android builds cleanly from the web page:
 
 👉 **https://seconds-0.github.io/boltpdf-releases/**
 
-- **Latest version:** `v0.4.4` (build `306`)
-- **Release notes:** Android: Added Right-to-Left (RTL) horizontal paging, tap-edge page turning, Keep Screen Awake while reading, hardware/optional volume-key page turning, printed /PageLabels in the bottom bar, and reading-progress bars + OPEN badges on Recent files.
+- **Latest version:** `v0.4.5` (build `307`)
+- **Release notes:** Android hotfix: fixed native PDF engine load error (NoClassDefFoundError caused by mimalloc initial-exec STATIC_TLS in Android JNI shared library).
 - **macOS auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/latest.json`
 - **Android auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/android-latest.json`
 

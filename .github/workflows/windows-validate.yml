@@ -17,6 +17,16 @@ jobs:
     steps:
       - name: Checkout release repo
         uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Wait briefly for release feed sync on tag publish
+        if: github.event_name == 'release'
+        shell: pwsh
+        run: |
+          Start-Sleep -Seconds 5
+          git fetch origin main
+          git reset --hard origin/main
 
       - name: Download & verify latest Windows BoltPDF.exe from win-latest.json
         shell: pwsh

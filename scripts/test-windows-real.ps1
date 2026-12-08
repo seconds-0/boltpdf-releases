@@ -289,20 +289,24 @@ if ($TestSelfUpdate) {
 
     # Wait up to 35s for download + SHA-256 verify + swap + relaunch
     $upgraded = $false
+    $newHash = ""
     for ($i = 0; $i -lt 70; $i++) {
         Start-Sleep -Milliseconds 500
         if (Test-Path $updExe) {
             try {
                 $curHash = (Get-FileHash -Algorithm SHA256 $updExe).Hash.ToLower()
                 if ($curHash -ne $oldHash) {
-                    Write-Host "Binary replaced on disk! new sha256=$curHash"
-                    if ($ExpectedNewSha256 -and ($curHash -ne $ExpectedNewSha256.ToLower())) {
-                        throw "Upgraded binary sha256 mismatch: got $curHash expected $ExpectedNewSha256"
-                    }
+                    $newHash = $curHash
                     $upgraded = $true
                     break
                 }
             } catch {}
+        }
+    }
+    if ($upgraded) {
+        Write-Host "Binary replaced on disk! new sha256=$newHash"
+        if ($ExpectedNewSha256 -and ($newHash -ne $ExpectedNewSha256.ToLower())) {
+            throw "Upgraded binary sha256 mismatch: got $newHash expected $ExpectedNewSha256"
         }
     }
     # Close any relaunched BoltPDF instance cleanly

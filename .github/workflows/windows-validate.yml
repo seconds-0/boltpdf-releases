@@ -36,12 +36,12 @@ jobs:
           "BOLT_SHA256=$actual" | Out-File -FilePath $env:GITHUB_ENV -Append
           "BOLT_VER=$($meta.version)" | Out-File -FilePath $env:GITHUB_ENV -Append
 
-      - name: Generate multi-page PDF fixture with outline and searchable text
+      - name: Generate 450-page PDF stress fixture with outline and searchable text
         shell: pwsh
         run: |
           $pdf = "${{ runner.temp }}\bolt-ci\fixture.pdf"
           python -c @"
-          pages = 12
+          pages = 450
           objs = []
           def add(s):
               objs.append(s)
@@ -51,19 +51,25 @@ jobs:
           font_id = add("<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>")
           page_ids = []
           for i in range(pages):
-              txt = f"BT /F1 18 Tf 72 720 Td (BoltPDF Windows Real-OS Validation Page {i+1}) Tj 0 -30 Td /F1 12 Tf (Chapter {i+1}: RuneQuest Glorantha search test see p. {((i+2)%pages)+1}) Tj ET"
+              lines = [
+                  f"BT /F1 18 Tf 72 720 Td (BoltPDF Windows Real-OS Validation Page {i+1} of {pages}) Tj",
+                  f"0 -28 Td /F1 12 Tf (Chapter {(i//15)+1}: RuneQuest Glorantha search stress test, see p. {((i+17)%pages)+1}) Tj",
+                  "0 -22 Td (Direct3D 11 + DirectComposition + pure-Rust Hayro tile pyramid verification.) Tj",
+                  "0 -22 Td (Zero-blank scrubbing, instant jump latency, and crisp native pixel scaling.) Tj ET",
+                  "0.85 0.30 0.0 rg 72 600 468 2 re f 0 0 0 rg"
+              ]
+              txt = "\n".join(lines)
               c_id = add(f"<< /Length {len(txt)} >>\nstream\n{txt}\nendstream")
               p_id = add(f"<< /Type /Page /Parent {pages_id} 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 {font_id} 0 R >> >> /Contents {c_id} 0 R >>")
               page_ids.append(p_id)
           kids = " ".join(f"{pid} 0 R" for pid in page_ids)
           objs[pages_id - 1] = f"<< /Type /Pages /Kids [{kids}] /Count {pages} >>"
-          # Simple outline with 12 bookmarks
           outline_root = add("")
           bm_ids = [add("") for _ in range(pages)]
           for i, bid in enumerate(bm_ids):
               prev_s = f"/Prev {bm_ids[i-1]} 0 R " if i > 0 else ""
               next_s = f"/Next {bm_ids[i+1]} 0 R " if i + 1 < pages else ""
-              objs[bid - 1] = f"<< /Title (Chapter {i+1} Section) /Parent {outline_root} 0 R {prev_s}{next_s}/Dest [{page_ids[i]} 0 R /Fit] >>"
+              objs[bid - 1] = f"<< /Title (Chapter {(i//15)+1} Section {i+1} RuneQuest) /Parent {outline_root} 0 R {prev_s}{next_s}/Dest [{page_ids[i]} 0 R /Fit] >>"
           objs[outline_root - 1] = f"<< /Type /Outlines /First {bm_ids[0]} 0 R /Last {bm_ids[-1]} 0 R /Count {pages} >>"
           objs[catalog_id - 1] = f"<< /Type /Catalog /Pages {pages_id} 0 R /Outlines {outline_root} 0 R >>"
           out = bytearray(b"%PDF-1.4\n")
@@ -77,7 +83,7 @@ jobs:
               out.extend(f"{o:010d} 00000 n \n".encode("ascii"))
           out.extend(f"trailer\n<< /Size {len(objs)+1} /Root {catalog_id} 0 R >>\nstartxref\n{xref}\n%%EOF\n".encode("ascii"))
           open(r"$pdf", "wb").write(out)
-          print("Wrote", len(out), "bytes to", r"$pdf")
+          print("Wrote", len(out), "bytes (", pages, "pages) to", r"$pdf")
           "@
           "BOLT_PDF=$pdf" | Out-File -FilePath $env:GITHUB_ENV -Append
 

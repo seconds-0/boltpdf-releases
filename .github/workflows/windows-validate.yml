@@ -1,0 +1,104 @@
+name: Windows Real-OS Validation
+
+on:
+  workflow_dispatch:
+    inputs:
+      test_self_update:
+        description: "Run live v0.4.6 -> latest self-update test"
+        required: false
+        default: "true"
+  release:
+    types: [published]
+
+jobs:
+  validate-windows:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout release repo
+        uses: actions/checkout@v4
+
+      - name: Download & verify latest Windows BoltPDF.exe from win-latest.json
+        shell: pwsh
+        run: |
+          $meta = Get-Content -Raw win-latest.json | ConvertFrom-Json
+          Write-Host "Validating BoltPDF v$($meta.version) (build $($meta.build))"
+          $outDir = "$env:TEMP\bolt-ci"
+          New-Item -ItemType Directory -Force -Path $outDir | Out-Null
+          $exe = Join-Path $outDir "BoltPDF.exe"
+          Invoke-WebRequest -Uri $meta.url -OutFile $exe -UseBasicParsing
+          $actual = (Get-FileHash -Algorithm SHA256 $exe).Hash.ToLower()
+          if ($actual -ne $meta.sha256.ToLower()) {
+            throw "SHA-256 mismatch: got $actual expected $($meta.sha256)"
+          }
+          Write-Host "SHA-256 verified: $actual"
+          "BOLT_EXE=$exe" | Out-File -FilePath $env:GITHUB_ENV -Append
+          "BOLT_SHA256=$actual" | Out-File -FilePath $env:GITHUB_ENV -Append
+          "BOLT_VER=$($meta.version)" | Out-File -FilePath $env:GITHUB_ENV -Append
+
+      - name: Generate multi-page PDF fixture with outline and searchable text
+        shell: pwsh
+        run: |
+          $pdf = "$env:TEMP\bolt-ci\fixture.pdf"
+          python -c @"
+          pages = 12
+          objs = []
+          def add(s):
+              objs.append(s)
+              return len(objs)
+          catalog_id = add("")
+          pages_id = add("")
+          font_id = add("<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>")
+          page_ids = []
+          for i in range(pages):
+              txt = f"BT /F1 18 Tf 72 720 Td (BoltPDF Windows Real-OS Validation Page {i+1}) Tj 0 -30 Td /F1 12 Tf (Chapter {i+1}: RuneQuest Glorantha search test see p. {((i+2)%pages)+1}) Tj ET"
+              c_id = add(f"<< /Length {len(txt)} >>\nstream\n{txt}\nendstream")
+              p_id = add(f"<< /Type /Page /Parent {pages_id} 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 {font_id} 0 R >> >> /Contents {c_id} 0 R >>")
+              page_ids.append(p_id)
+          kids = " ".join(f"{pid} 0 R" for pid in page_ids)
+          objs[pages_id - 1] = f"<< /Type /Pages /Kids [{kids}] /Count {pages} >>"
+          # Simple outline with 12 bookmarks
+          outline_root = add("")
+          bm_ids = [add("") for _ in range(pages)]
+          for i, bid in enumerate(bm_ids):
+              prev_s = f"/Prev {bm_ids[i-1]} 0 R " if i > 0 else ""
+              next_s = f"/Next {bm_ids[i+1]} 0 R " if i + 1 < pages else ""
+              objs[bid - 1] = f"<< /Title (Chapter {i+1} Section) /Parent {outline_root} 0 R {prev_s}{next_s}/Dest [{page_ids[i]} 0 R /Fit] >>"
+          objs[outline_root - 1] = f"<< /Type /Outlines /First {bm_ids[0]} 0 R /Last {bm_ids[-1]} 0 R /Count {pages} >>"
+          objs[catalog_id - 1] = f"<< /Type /Catalog /Pages {pages_id} 0 R /Outlines {outline_root} 0 R >>"
+          out = bytearray(b"%PDF-1.4\n")
+          offs = [0]
+          for idx, body in enumerate(objs, 1):
+              offs.append(len(out))
+              out.extend(f"{idx} 0 obj\n{body}\nendobj\n".encode("ascii"))
+          xref = len(out)
+          out.extend(f"xref\n0 {len(objs)+1}\n0000000000 65535 f \n".encode("ascii"))
+          for o in offs[1:]:
+              out.extend(f"{o:010d} 00000 n \n".encode("ascii"))
+          out.extend(f"trailer\n<< /Size {len(objs)+1} /Root {catalog_id} 0 R >>\nstartxref\n{xref}\n%%EOF\n".encode("ascii"))
+          open(r"$pdf", "wb").write(out)
+          print("Wrote", len(out), "bytes to", r"$pdf")
+          "@
+          "BOLT_PDF=$pdf" | Out-File -FilePath $env:GITHUB_ENV -Append
+
+      - name: Run full real-Windows verification & interactive Win32 lifecycle suite
+        shell: pwsh
+        run: |
+          $argsList = @(
+            "-ExePath", $env:BOLT_EXE,
+            "-PdfPath", $env:BOLT_PDF,
+            "-OutDir", "$env:TEMP\bolt-ci\out"
+          )
+          if ("${{ inputs.test_self_update }}" -ne "false" -and $env:BOLT_VER -ne "0.4.6") {
+            $argsList += @("-TestSelfUpdate", "-ExpectedNewSha256", $env:BOLT_SHA256)
+          }
+          powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test-windows-real.ps1 @argsList
+
+      - name: Upload real-Windows screenshots & logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: windows-validation-artifacts
+          path: |
+            ${{ runner.temp }}\bolt-ci\out\*.png
+            ${{ runner.temp }}\bolt-ci\out\*.txt

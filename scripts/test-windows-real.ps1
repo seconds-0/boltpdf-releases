@@ -92,6 +92,10 @@ public static class Win32Test {
     [DllImport("user32.dll", CharSet = CharSet.Unicode)]
     public static extern IntPtr FindWindowW(string cls, string title);
 
+    public static IntPtr FindBoltWindow() {
+        return FindWindowW("BoltPDFMainWindow", null);
+    }
+
     [DllImport("user32.dll")]
     public static extern bool MoveWindow(IntPtr hWnd, int X, int Y, int nWidth, int nHeight, bool bRepaint);
 
@@ -156,7 +160,7 @@ $hwnd = [IntPtr]::Zero
 for ($i = 0; $i -lt 100; $i++) {
     Start-Sleep -Milliseconds 100
     if ($app.HasExited) { throw "BoltPDF.exe exited unexpectedly on launch with code $($app.ExitCode)" }
-    $hwnd = [Win32Test]::FindWindowW("BoltPDFMainWindow", $null)
+    $hwnd = [Win32Test]::FindBoltWindow()
     if ($hwnd -ne [IntPtr]::Zero) { break }
 }
 if ($hwnd -eq [IntPtr]::Zero) {
@@ -262,7 +266,7 @@ if ($TestSelfUpdate) {
     $uhwnd = [IntPtr]::Zero
     for ($i = 0; $i -lt 100; $i++) {
         Start-Sleep -Milliseconds 100
-        $uhwnd = [Win32Test]::FindWindowW("BoltPDFMainWindow", $null)
+        $uhwnd = [Win32Test]::FindBoltWindow()
         if ($uhwnd -ne [IntPtr]::Zero) { break }
     }
     if ($uhwnd -eq [IntPtr]::Zero) { throw "v0.4.6 window did not appear for self-update test" }

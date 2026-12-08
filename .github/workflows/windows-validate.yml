@@ -23,7 +23,7 @@ jobs:
         run: |
           $meta = Get-Content -Raw win-latest.json | ConvertFrom-Json
           Write-Host "Validating BoltPDF v$($meta.version) (build $($meta.build))"
-          $outDir = "$env:TEMP\bolt-ci"
+          $outDir = "${{ runner.temp }}\bolt-ci"
           New-Item -ItemType Directory -Force -Path $outDir | Out-Null
           $exe = Join-Path $outDir "BoltPDF.exe"
           Invoke-WebRequest -Uri $meta.url -OutFile $exe -UseBasicParsing
@@ -39,7 +39,7 @@ jobs:
       - name: Generate multi-page PDF fixture with outline and searchable text
         shell: pwsh
         run: |
-          $pdf = "$env:TEMP\bolt-ci\fixture.pdf"
+          $pdf = "${{ runner.temp }}\bolt-ci\fixture.pdf"
           python -c @"
           pages = 12
           objs = []
@@ -87,7 +87,7 @@ jobs:
           $argsList = @(
             "-ExePath", $env:BOLT_EXE,
             "-PdfPath", $env:BOLT_PDF,
-            "-OutDir", "$env:TEMP\bolt-ci\out"
+            "-OutDir", "${{ runner.temp }}\bolt-ci\out"
           )
           if ("${{ inputs.test_self_update }}" -ne "false" -and $env:BOLT_VER -ne "0.4.6") {
             $argsList += @("-TestSelfUpdate", "-ExpectedNewSha256", $env:BOLT_SHA256)

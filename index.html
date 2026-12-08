@@ -121,8 +121,8 @@
         </svg>
       </div>
       <h1>BoltPDF</h1>
-      <p class="tagline">Instant, native 120 Hz Metal &amp; ARM64 PDF reader built for giant illustrated books. Automatic in-app updates included.</p>
-      <div class="pill"><span class="dot"></span>v0.4.5 · Updated December 07, 2026</div>
+      <p class="tagline">Instant, native 120 Hz Metal, Direct3D 11 &amp; ARM64 PDF reader built for giant illustrated books. Automatic in-app updates included.</p>
+      <div class="pill"><span class="dot"></span>v0.4.6 · Updated December 08, 2026</div>
     </div>
 
     <div class="card">
@@ -135,6 +135,25 @@
         <span class="btn-sub">(4.1 MB .dmg)</span>
       </a>
       
+    </div>
+    
+    <div class="card">
+      <div class="card-head">
+        <div class="plat">Windows</div>
+        <div class="meta">x64 (Direct3D 11 + Direct2D) · Windows 10/11</div>
+      </div>
+      <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.6/BoltPDF-0.4.6-win-x64.exe">
+        Download BoltPDF v0.4.6 for Windows
+        <span class="btn-sub">(17.1 MB portable .exe)</span>
+      </a>
+      <div class="hint-box">
+        <div class="hint-title">Single-file portable app (automatic in-app updates included)</div>
+        <ol class="steps">
+          <li>Run <code>BoltPDF-0.4.6-win-x64.exe</code> from any folder — no installer or DLLs needed.</li>
+          <li>If Windows SmartScreen prompts on first launch, click <strong>More info → Run anyway</strong>.</li>
+          <li>Future updates happen in one click directly inside BoltPDF. (<a href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.6/BoltPDF-0.4.6-win-x64.zip" style="color:var(--ink)">Download .zip</a>)</li>
+        </ol>
+      </div>
     </div>
 
     <div class="card">
@@ -149,10 +168,11 @@
     </div>
 
     <div class="card notes-card">
-      <div class="notes-title">What's New in v0.4.5</div>
-      <div>Android hotfix: fixed native PDF engine load error (NoClassDefFoundError caused by mimalloc initial-exec STATIC_TLS in Android JNI shared library).</div>
+      <div class="notes-title">What's New in v0.4.6</div>
+      <div>Windows x64 launch: pure-Rust MIT/Apache-2.0 Hayro engine, Direct3D 11 + Direct2D/Geist UI, interactive text selection (Ctrl+C/Ctrl+A), and built-in WinHTTP/BCrypt self-updater.</div>
       <div class="sha">
         macOS zip SHA-256: 8db8054eed7953233a980e6a23e854d503714018e50063731950299401007a54<br>
+        Windows exe SHA-256: 4fa56d2eb60e2c2b6fd4ea524ce9a6e8cf9802e0f38f1f4d3c775c1cb78d3547<br>
         Android apk SHA-256: 8d2c4241ac472d70ba125aa6bd21b1be73ed79659406339c32b04a1601efd9de
       </div>
     </div>
@@ -160,6 +180,7 @@
     <footer>
       <a href="https://github.com/seconds-0/boltpdf-releases/releases">All Releases</a> ·
       <a href="latest.json">macOS Feed</a> ·
+      <a href="win-latest.json">Windows Feed</a> ·
       <a href="android-latest.json">Android Feed</a>
     </footer>
   </div>

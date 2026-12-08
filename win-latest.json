@@ -1,0 +1,12 @@
+{
+  "version": "0.4.6",
+  "build": 308,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.6/BoltPDF-0.4.6-win-x64.exe",
+  "zipUrl": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.6/BoltPDF-0.4.6-win-x64.zip",
+  "sha256": "4fa56d2eb60e2c2b6fd4ea524ce9a6e8cf9802e0f38f1f4d3c775c1cb78d3547",
+  "zipSha256": "3093f1c70ccce1e32f0b2b11e4d821a92a6a1baf14821924beb2b8c389160713",
+  "size": 17967616,
+  "zipSize": 7134085,
+  "notes": "Windows x64 launch: pure-Rust MIT/Apache-2.0 Hayro engine, Direct3D 11 + Direct2D/Geist UI, interactive text selection (Ctrl+C/Ctrl+A), and built-in WinHTTP/BCrypt self-updater.",
+  "publishedAt": "2026-12-08T11:32:41-08:00"
+}

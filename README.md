@@ -4,8 +4,8 @@ Download the latest macOS, Windows & Android builds cleanly from the web page:
 
 👉 **https://seconds-0.github.io/boltpdf-releases/**
 
-- **Latest version:** `v0.4.7` (build `309`)
-- **Release notes:** Windows hardening (v0.4.7): fixed WM_SIZE mutex deadlock on window resize/maximize, fixed D3D11 ResizeBuffers COM refcount & DirectComposition premultiplied alpha + multithreading, made idle rendering event-driven (0% GPU on static pages, instant wakeup on tile upload), and broadened x64 C++ baseline to SSE4.2.
+- **Latest version:** `v0.4.8` (build `310`)
+- **Release notes:** Windows visual polish (v0.4.8): round L1 scale bucket upward so rasterized page textures are always >= 1.0x native pixel density (eliminates 2-3% linear upsampling softness), plus automated 450-page real-Windows CI validation.
 - **macOS auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/latest.json`
 - **Windows auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/win-latest.json`
 - **Android auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/android-latest.json`

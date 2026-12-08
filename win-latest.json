@@ -1,12 +1,12 @@
 {
-  "version": "0.4.7",
-  "build": 309,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.7/BoltPDF-0.4.7-win-x64.exe",
-  "zipUrl": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.7/BoltPDF-0.4.7-win-x64.zip",
-  "sha256": "977248b969c043d2a6831dacd4c5b88a451fcdf7c1a1805670ce6ded6837e6f1",
-  "zipSha256": "3e767a5edc41ac3ed34b7139b5ac2af1faadea6bec01ccf80846a82c856da58f",
-  "size": 17935360,
-  "zipSize": 7123499,
-  "notes": "Windows hardening (v0.4.7): fixed WM_SIZE mutex deadlock on window resize/maximize, fixed D3D11 ResizeBuffers COM refcount & DirectComposition premultiplied alpha + multithreading, made idle rendering event-driven (0% GPU on static pages, instant wakeup on tile upload), and broadened x64 C++ baseline to SSE4.2.",
-  "publishedAt": "2026-12-08T11:43:21-08:00"
+  "version": "0.4.8",
+  "build": 310,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.8/BoltPDF-0.4.8-win-x64.exe",
+  "zipUrl": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.8/BoltPDF-0.4.8-win-x64.zip",
+  "sha256": "d3faeaddaee0648b2821520bd2837e375c01201a4f4790190fb0b2b948f88d7a",
+  "zipSha256": "4108b8a2a45b18f48f135264cd5b5f6282d6e017de6e3bb9224e26f54b48a776",
+  "size": 17935872,
+  "zipSize": 7122977,
+  "notes": "Windows visual polish (v0.4.8): round L1 scale bucket upward so rasterized page textures are always >= 1.0x native pixel density (eliminates 2-3% linear upsampling softness), plus automated 450-page real-Windows CI validation.",
+  "publishedAt": "2026-12-08T12:32:56-08:00"
 }

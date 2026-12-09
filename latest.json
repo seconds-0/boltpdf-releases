@@ -1,13 +1,13 @@
 {
-  "version": "0.5.0",
-  "build": 312,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.0/BoltPDF-0.5.0-mac-arm64.zip",
-  "dmgUrl": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.0/BoltPDF-0.5.0-mac-arm64.dmg",
-  "sha256": "60e1b4287efd36e36202532107fc76eadce9c037fd7db3b57fe9b8d1cfdfa53f",
-  "dmgSha256": "0a70abd523bc45bed30979adfcca87982428f227251421d6dc85a53953f183f9",
-  "size": 4952101,
-  "dmgSize": 5410682,
+  "version": "0.5.1",
+  "build": 313,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.1/BoltPDF-0.5.1-mac-arm64.zip",
+  "dmgUrl": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.1/BoltPDF-0.5.1-mac-arm64.dmg",
+  "sha256": "8256531486f50ac6872e5512af2e6e2628c615ff9365343f646c8087d1a0a703",
+  "dmgSha256": "1f07b375a36dee3f436ee1be15abd6025e8bc5453323ce04ef9362c444eac90b",
+  "size": 4957841,
+  "dmgSize": 5417545,
   "notarized": false,
-  "notes": "Full-Time PDF Manager & Open Book Update: True Open Book 2-page spread (sidebar stays open), Page Grid overview (Cmd+3 / Ctrl+3), Chrome-style PDF tabs with right-click & drag-off Send to New Window, password-protected PDFs, print & rotate, external links, ribbon bookmarks, auto-trim margins, split-view compare, highlights & notes, Form Fill / Form Maker / Signature Studio (Cmd+E / Ctrl+E), folder sync, Chrome extension ZIP, and Homebrew Cask.",
-  "publishedAt": "2026-12-09T12:03:45-08:00"
+  "notes": "macOS & Windows Responsiveness Update: demand-driven idle-pausing 120 Hz Metal display link (0% idle CPU & zero background-tab wakeups), non-blocking File -> Open sheet with modal Metal pause, zero double-layout on maximized tab opens, modern Windows IFileOpenDialog with multi-select & long-path support, modal D3D11 render pause, and non-blocking DXGI frame-slot wait.",
+  "publishedAt": "2026-12-09T13:44:59-08:00"
 }

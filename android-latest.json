@@ -1,9 +1,9 @@
 {
-  "versionCode": 312,
-  "versionName": "0.5.0",
-  "sha256": "0d5341a99d08b85baa481f98931c0ef1fe79605e6d251f0f69af39e9350a1756",
+  "versionCode": 313,
+  "versionName": "0.5.1",
+  "sha256": "c6a2748a9bec93eb8abbc0b6f796fb1c837f00acd6eec940fc19e7cd766707b2",
   "size": 10143451,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.0/BoltPDF-0.5.0-android-arm64.apk",
-  "notes": "Full-Time PDF Manager & Open Book Update: True Open Book 2-page spread (sidebar stays open), Page Grid overview (Cmd+3 / Ctrl+3), Chrome-style PDF tabs with right-click & drag-off Send to New Window, password-protected PDFs, print & rotate, external links, ribbon bookmarks, auto-trim margins, split-view compare, highlights & notes, Form Fill / Form Maker / Signature Studio (Cmd+E / Ctrl+E), folder sync, Chrome extension ZIP, and Homebrew Cask.",
-  "publishedAt": "2026-12-09T12:03:45-08:00"
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.1/BoltPDF-0.5.1-android-arm64.apk",
+  "notes": "macOS & Windows Responsiveness Update: demand-driven idle-pausing 120 Hz Metal display link (0% idle CPU & zero background-tab wakeups), non-blocking File -> Open sheet with modal Metal pause, zero double-layout on maximized tab opens, modern Windows IFileOpenDialog with multi-select & long-path support, modal D3D11 render pause, and non-blocking DXGI frame-slot wait.",
+  "publishedAt": "2026-12-09T13:44:59-08:00"
 }

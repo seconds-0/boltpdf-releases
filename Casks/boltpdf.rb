@@ -1,8 +1,8 @@
 cask "boltpdf" do
-  version "0.5.0"
-  sha256 "0a70abd523bc45bed30979adfcca87982428f227251421d6dc85a53953f183f9"
+  version "0.5.1"
+  sha256 "1f07b375a36dee3f436ee1be15abd6025e8bc5453323ce04ef9362c444eac90b"
 
-  url "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.0/BoltPDF-0.5.0-mac-arm64.dmg"
+  url "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.1/BoltPDF-0.5.1-mac-arm64.dmg"
   name "BoltPDF"
   desc "Fast native PDF reader for large illustrated documents"
   homepage "https://seconds-0.github.io/boltpdf-releases/"

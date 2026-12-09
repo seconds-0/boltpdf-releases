@@ -1,12 +1,12 @@
 {
-  "version": "0.5.0",
-  "build": 312,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.0/BoltPDF-0.5.0-win-x64.exe",
-  "zipUrl": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.0/BoltPDF-0.5.0-win-x64.zip",
-  "sha256": "c38dd3cf56e76b6ed7e73b7c496c57c4ba6e4ef924038e0dd9719e4be6d6e383",
-  "zipSha256": "ffe870e09462229d53af7fb6194bb65fd76656fb7281ff0a4f22b8f26247c02f",
-  "size": 21215232,
-  "zipSize": 8687918,
-  "notes": "Full-Time PDF Manager & Open Book Update: True Open Book 2-page spread (sidebar stays open), Page Grid overview (Cmd+3 / Ctrl+3), Chrome-style PDF tabs with right-click & drag-off Send to New Window, password-protected PDFs, print & rotate, external links, ribbon bookmarks, auto-trim margins, split-view compare, highlights & notes, Form Fill / Form Maker / Signature Studio (Cmd+E / Ctrl+E), folder sync, Chrome extension ZIP, and Homebrew Cask.",
-  "publishedAt": "2026-12-09T12:03:45-08:00"
+  "version": "0.5.1",
+  "build": 313,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.1/BoltPDF-0.5.1-win-x64.exe",
+  "zipUrl": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.1/BoltPDF-0.5.1-win-x64.zip",
+  "sha256": "e00c5562d0cedef9d86412edf86f773cf5ec5fce4448f1b11895d6a56296a871",
+  "zipSha256": "f4411fafbf62f5693e12d8036f498112719b70112f034b2c7739bee6bfb420c7",
+  "size": 21216768,
+  "zipSize": 8688621,
+  "notes": "macOS & Windows Responsiveness Update: demand-driven idle-pausing 120 Hz Metal display link (0% idle CPU & zero background-tab wakeups), non-blocking File -> Open sheet with modal Metal pause, zero double-layout on maximized tab opens, modern Windows IFileOpenDialog with multi-select & long-path support, modal D3D11 render pause, and non-blocking DXGI frame-slot wait.",
+  "publishedAt": "2026-12-09T13:44:59-08:00"
 }

@@ -166,27 +166,27 @@
     <section class="perf-section" aria-label="Performance highlights">
       <div class="perf-grid">
         <div class="perf-tile">
+          <div class="perf-val"><span class="accent">47×</span></div>
+          <div class="perf-label">vs. Chrome PDF</div>
+          <div class="perf-sub">147 pp/s parallel Rust vs. 3.1 pp/s PDFium (6.8× per core)</div>
+        </div>
+        <div class="perf-tile">
+          <div class="perf-val"><span class="accent">72×</span></div>
+          <div class="perf-label">Search vs. Preview</div>
+          <div class="perf-sub">0.1 ms trigram query vs. 7.3 ms Apple PDFKit (43× on reopen)</div>
+        </div>
+        <div class="perf-tile">
+          <div class="perf-val"><span class="accent">14×</span></div>
+          <div class="perf-label">vs. Stock MuPDF</div>
+          <div class="perf-sub">229 pp/s vs. 16.4 pp/s multi-thread (12× vs. Apple Preview)</div>
+        </div>
+        <div class="perf-tile">
           <div class="perf-val"><span class="accent">26</span> ms</div>
           <div class="perf-label">Warm Reopen</div>
-          <div class="perf-sub">101 MB · 450-page book, full XXH3-128 hash verified</div>
-        </div>
-        <div class="perf-tile">
-          <div class="perf-val"><span class="accent">147</span> pp/s</div>
-          <div class="perf-label">Parallel Render</div>
-          <div class="perf-sub">All 450 illustrated pages in 3.1 s (pure Rust engine)</div>
-        </div>
-        <div class="perf-tile">
-          <div class="perf-val"><span class="accent">0.1</span> ms</div>
-          <div class="perf-label">Full-Book Search</div>
-          <div class="perf-sub">p99 query across 450 pages via streaming trigram index</div>
-        </div>
-        <div class="perf-tile">
-          <div class="perf-val"><span class="accent">120</span> Hz</div>
-          <div class="perf-label">Native GPU</div>
-          <div class="perf-sub">Metal &amp; Direct3D 11 · 5.2 MB Mac app · 0% idle CPU</div>
+          <div class="perf-sub">3× faster than Preview on a 101 MB book · 5.2 MB Mac app</div>
         </div>
       </div>
-      <div class="perf-foot">Measured on Apple M4 Pro (8 workers) with a 101 MB, 450-page illustrated rulebook (144 dpi). Cold first-ever open: 175 ms.</div>
+      <div class="perf-foot">Measured on Apple M4 Pro on the same 101 MB, 450-page illustrated book (144 dpi) &amp; 156-page scan book (72 dpi) vs. Apple PDFKit (Preview), Chrome PDFium, and stock MuPDF 1.28.3.</div>
     </section>
 
     <div class="card">

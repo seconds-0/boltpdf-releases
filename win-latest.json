@@ -1,12 +1,12 @@
 {
-  "version": "0.4.9",
-  "build": 311,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.9/BoltPDF-0.4.9-win-x64.exe",
-  "zipUrl": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.9/BoltPDF-0.4.9-win-x64.zip",
-  "sha256": "0bd561cf40df2c04b6e3c23da8412779155d9c49189b1489fc617f3bf118d9df",
-  "zipSha256": "29796f547efcf1d2e46f5a55b93f6c0178e79a1582fab37e481f0330e7ea43a0",
-  "size": 17973760,
-  "zipSize": 7160891,
-  "notes": "Windows polish (v0.4.9): embedded Win32 application manifest (asInvoker UAC, PerMonitorV2 DPI, longPathAware, Windows 10/11 compatibility), multi-resolution BoltPDF app icon, Windows File Properties version metadata, and clearer first-launch download guidance.",
-  "publishedAt": "2026-12-08T13:27:48-08:00"
+  "version": "0.5.0",
+  "build": 312,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.0/BoltPDF-0.5.0-win-x64.exe",
+  "zipUrl": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.0/BoltPDF-0.5.0-win-x64.zip",
+  "sha256": "c38dd3cf56e76b6ed7e73b7c496c57c4ba6e4ef924038e0dd9719e4be6d6e383",
+  "zipSha256": "ffe870e09462229d53af7fb6194bb65fd76656fb7281ff0a4f22b8f26247c02f",
+  "size": 21215232,
+  "zipSize": 8687918,
+  "notes": "Full-Time PDF Manager & Open Book Update: True Open Book 2-page spread (sidebar stays open), Page Grid overview (Cmd+3 / Ctrl+3), Chrome-style PDF tabs with right-click & drag-off Send to New Window, password-protected PDFs, print & rotate, external links, ribbon bookmarks, auto-trim margins, split-view compare, highlights & notes, Form Fill / Form Maker / Signature Studio (Cmd+E / Ctrl+E), folder sync, Chrome extension ZIP, and Homebrew Cask.",
+  "publishedAt": "2026-12-09T12:03:45-08:00"
 }

@@ -51,6 +51,15 @@
       letter-spacing: 0.04em; text-transform: uppercase;
     }
     .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--green); }
+    .shot {
+      position: relative; left: 50%; transform: translateX(-50%);
+      width: min(960px, calc(100vw - 40px)); margin-top: 32px;
+    }
+    .shot img {
+      display: block; width: 100%; max-width: 100%; height: auto;
+      border-radius: 12px; border: 1px solid var(--line-strong);
+      box-shadow: 0 24px 64px rgba(0,0,0,0.6), 0 0 0 1px rgba(255,255,255,0.02);
+    }
     .card {
       background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
       padding: 24px; margin-bottom: 16px;
@@ -77,17 +86,19 @@
       background: #111; border: 1px solid var(--line); font-size: 13px; color: var(--ink-2);
     }
     .hint-title { font-weight: 600; color: var(--ink); margin-bottom: 8px; font-size: 13px; }
+    .hint-foot { margin-top: 8px; font-size: 12.5px; line-height: 1.5; }
     .steps { margin: 0; padding-left: 18px; line-height: 1.55; }
     .steps li { margin-bottom: 4px; }
     code {
       font-family: "SF Mono", ui-monospace, Menlo, monospace; font-size: 12px;
       background: #1d1d1d; padding: 2px 5px; border-radius: 4px; color: var(--ink);
+      overflow-wrap: anywhere;
     }
     details.cli-alt { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line); }
     details.cli-alt summary { cursor: pointer; color: var(--ink-2); font-size: 12.5px; }
     .cmd-row { display: flex; gap: 8px; margin-top: 8px; align-items: center; }
     .cmd-row code {
-      flex: 1; padding: 9px 10px; overflow-x: auto; white-space: nowrap;
+      flex: 1; min-width: 0; padding: 9px 10px; overflow-x: auto; white-space: nowrap; overflow-wrap: normal;
       border: 1px solid var(--line-strong); border-radius: 8px; display: block;
     }
     .copy-btn {
@@ -122,7 +133,11 @@
       </div>
       <h1>BoltPDF</h1>
       <p class="tagline">Instant, native 120 Hz Metal, Direct3D 11 &amp; ARM64 PDF reader built for giant illustrated books. Automatic in-app updates included.</p>
-      <div class="pill"><span class="dot"></span>v0.4.9 · Updated December 08, 2026</div>
+      <div class="pill"><span class="dot"></span>v0.5.0 · Updated December 09, 2026</div>
+      <div class="shot">
+        <img src="assets/boltpdf-hero-dark.png" width="2000" height="1312" loading="eager" decoding="async"
+             alt="BoltPDF in dark mode showing an illustrated two-page book spread">
+      </div>
     </div>
 
     <div class="card">
@@ -130,11 +145,35 @@
         <div class="plat">macOS</div>
         <div class="meta">Apple Silicon (M1+) · macOS 15+</div>
       </div>
-      <a class="btn btn-primary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.2/BoltPDF-0.4.2-mac-arm64.dmg">
-        Download BoltPDF v0.4.2 for Mac
-        <span class="btn-sub">(4.1 MB .dmg)</span>
+      <a class="btn btn-primary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.0/BoltPDF-0.5.0-mac-arm64.dmg">
+        Download BoltPDF v0.5.0 for Mac
+        <span class="btn-sub">(5.2 MB .dmg)</span>
       </a>
       
+      <div class="hint-box">
+        <div class="hint-title">First launch on macOS (preview build)</div>
+        <ol class="steps">
+          <li>Open the <code>.dmg</code> and drag <strong>BoltPDF</strong> into <strong>Applications</strong>.</li>
+          <li>Launch BoltPDF once. If macOS says the developer cannot be verified, open <strong>System Settings → Privacy &amp; Security</strong> and click <strong>Open Anyway</strong>.</li>
+          <li>That's a one-time step — every future update happens automatically inside BoltPDF with one click.</li>
+        </ol>
+        <details class="cli-alt">
+          <summary>Prefer a 1-line instant install (skips Gatekeeper prompt)?</summary>
+          <div class="cmd-row">
+            <code id="cli-cmd">curl -fsSL https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/install.sh | sh</code>
+            <button class="copy-btn" onclick="copyCmd('cli-cmd', this)">Copy</button>
+          </div>
+        </details>
+      </div>
+      
+      <div class="hint-box">
+        <div class="hint-title">Homebrew</div>
+        <div class="cmd-row">
+          <code id="brew-cmd">brew tap seconds-0/boltpdf-releases https://github.com/seconds-0/boltpdf-releases &amp;&amp; brew install --cask boltpdf</code>
+          <button class="copy-btn" onclick="copyCmd('brew-cmd', this)">Copy</button>
+        </div>
+        <div class="hint-foot">Later updates: <code>brew upgrade --cask boltpdf</code> (or the in-app updater). Preview builds still need the one-time <strong>Open Anyway</strong> step above on first launch.</div>
+      </div>
     </div>
     
     <div class="card">
@@ -142,16 +181,16 @@
         <div class="plat">Windows</div>
         <div class="meta">x64 (Direct3D 11 + Direct2D) · Windows 10/11</div>
       </div>
-      <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.9/BoltPDF-0.4.9-win-x64.exe">
-        Download BoltPDF v0.4.9 for Windows
-        <span class="btn-sub">(17.1 MB portable .exe)</span>
+      <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.0/BoltPDF-0.5.0-win-x64.exe">
+        Download BoltPDF v0.5.0 for Windows
+        <span class="btn-sub">(20.2 MB portable .exe)</span>
       </a>
       <div class="hint-box">
         <div class="hint-title">Single-file portable app (zero admin/UAC prompts · in-app updates)</div>
         <ol class="steps">
-          <li>Run <code>BoltPDF-0.4.9-win-x64.exe</code> from any user folder (e.g. Downloads or Desktop) — no installer, admin rights, or extra DLLs needed.</li>
+          <li>Run <code>BoltPDF-0.5.0-win-x64.exe</code> from any user folder (e.g. Downloads or Desktop) — no installer, admin rights, or extra DLLs needed.</li>
           <li><strong>First launch only:</strong> if Windows SmartScreen says "Unknown publisher" while code-signing is pending, click <strong>More info → Run anyway</strong>.</li>
-          <li>Future updates happen in one click directly inside BoltPDF without re-triggering SmartScreen. (<a href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.9/BoltPDF-0.4.9-win-x64.zip" style="color:var(--ink)">Download .zip</a>)</li>
+          <li>Future updates happen in one click directly inside BoltPDF without re-triggering SmartScreen. (<a href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.0/BoltPDF-0.5.0-win-x64.zip" style="color:var(--ink)">Download .zip</a>)</li>
         </ol>
       </div>
     </div>
@@ -161,19 +200,38 @@
         <div class="plat">Android</div>
         <div class="meta">ARM64 (arm64-v8a) · Android 11+</div>
       </div>
-      <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.4.5/BoltPDF-0.4.5-android-arm64.apk">
-        Download BoltPDF v0.4.5 for Android
-        <span class="btn-sub">(8.1 MB .apk)</span>
+      <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.0/BoltPDF-0.5.0-android-arm64.apk">
+        Download BoltPDF v0.5.0 for Android
+        <span class="btn-sub">(9.7 MB .apk)</span>
       </a>
+    </div>
+    
+    <div class="card">
+      <div class="card-head">
+        <div class="plat">Chrome Extension</div>
+        <div class="meta">Chrome 128+ · hands browser PDFs to BoltPDF</div>
+      </div>
+      <a class="btn btn-secondary" id="chrome-ext-link" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.0/BoltPDF-chrome-ext.zip">
+        Download BoltPDF for Chrome
+        <span class="btn-sub">(4.6 MB .zip · Load unpacked)</span>
+      </a>
+      <div class="hint-box">
+        <div class="hint-title">Install in two steps</div>
+        <ol class="steps">
+          <li>Unzip <code>BoltPDF-chrome-ext.zip</code> into a folder you will keep (Chrome loads the extension from it).</li>
+          <li>Open <code>chrome://extensions</code>, turn on <strong>Developer mode</strong>, click <strong>Load unpacked</strong> and pick that folder.</li>
+        </ol>
+      </div>
     </div>
 
     <div class="card notes-card">
-      <div class="notes-title">What's New in v0.4.9</div>
-      <div>Windows polish (v0.4.9): embedded Win32 application manifest (asInvoker UAC, PerMonitorV2 DPI, longPathAware, Windows 10/11 compatibility), multi-resolution BoltPDF app icon, Windows File Properties version metadata, and clearer first-launch download guidance.</div>
+      <div class="notes-title">What's New in v0.5.0</div>
+      <div>Full-Time PDF Manager &amp; Open Book Update: True Open Book 2-page spread (sidebar stays open), Page Grid overview (Cmd+3 / Ctrl+3), Chrome-style PDF tabs with right-click &amp; drag-off Send to New Window, password-protected PDFs, print &amp; rotate, external links, ribbon bookmarks, auto-trim margins, split-view compare, highlights &amp; notes, Form Fill / Form Maker / Signature Studio (Cmd+E / Ctrl+E), folder sync, Chrome extension ZIP, and Homebrew Cask.</div>
       <div class="sha">
-        macOS zip SHA-256: 8db8054eed7953233a980e6a23e854d503714018e50063731950299401007a54<br>
-        Windows exe SHA-256: 0bd561cf40df2c04b6e3c23da8412779155d9c49189b1489fc617f3bf118d9df<br>
-        Android apk SHA-256: 8d2c4241ac472d70ba125aa6bd21b1be73ed79659406339c32b04a1601efd9de
+        macOS zip SHA-256: 60e1b4287efd36e36202532107fc76eadce9c037fd7db3b57fe9b8d1cfdfa53f<br>
+        Windows exe SHA-256: c38dd3cf56e76b6ed7e73b7c496c57c4ba6e4ef924038e0dd9719e4be6d6e383<br>
+        Android apk SHA-256: 0d5341a99d08b85baa481f98931c0ef1fe79605e6d251f0f69af39e9350a1756
+        <br>Chrome extension zip SHA-256: bc4573b66006cb00563d3ccd1fd93593f25382a91d94190f6d1a9e7090d10975
       </div>
     </div>
 
@@ -185,10 +243,9 @@
     </footer>
   </div>
   <script>
-    function copyCmd() {
-      const txt = document.getElementById('cli-cmd').textContent;
+    function copyCmd(id, b) {
+      const txt = document.getElementById(id).textContent;
       navigator.clipboard.writeText(txt).then(() => {
-        const b = document.querySelector('.copy-btn');
         b.textContent = 'Copied!';
         setTimeout(() => b.textContent = 'Copy', 1800);
       });

@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BoltPDF — Instant Native PDF Reader</title>
+  <title>BoltPDF — The Fastest PDF Viewer in the World</title>
   <style>
     :root {
       --bg: #0c0c0c;
-      --surface: #151515;
+      --surface: #141414;
       --surface-2: #1c1c1c;
-      --line: #282828;
+      --line: #262626;
       --line-strong: #363636;
       --ink: #f5f5f5;
       --ink-2: #a3a3a3;
@@ -20,82 +20,149 @@
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      background: radial-gradient(900px 500px at 50% -120px, rgba(255,77,0,0.12), transparent 65%), var(--bg);
+      background:
+        radial-gradient(1100px 560px at 50% -140px, rgba(255,77,0,0.14), transparent 62%),
+        var(--bg);
       color: var(--ink);
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", system-ui, sans-serif;
       -webkit-font-smoothing: antialiased;
       min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      padding: 56px 20px 64px;
+      padding: 56px 24px 72px;
     }
-    .wrap { width: 100%; max-width: 680px; }
+    a { color: var(--ink); }
+    .page { width: 100%; max-width: 1120px; margin: 0 auto; }
+
+    /* ── Hero Header ────────────────────────────────────────────────────────── */
     .hero { text-align: center; margin-bottom: 36px; }
     .emblem {
-      width: 64px; height: 64px; margin: 0 auto 16px;
-      border-radius: 18px;
-      background: linear-gradient(180deg, #202020, #121212);
+      width: 60px; height: 60px; margin: 0 auto 18px;
+      border-radius: 16px;
+      background: linear-gradient(180deg, #222, #121212);
       border: 1px solid var(--line-strong);
       display: grid; place-items: center;
       box-shadow: 0 12px 36px rgba(0,0,0,0.55);
     }
-    h1 { font-size: 36px; font-weight: 700; letter-spacing: -0.03em; margin: 0 0 10px; }
-    .tagline { color: var(--ink-2); font-size: 16px; line-height: 1.5; margin: 0 auto 16px; max-width: 500px; }
+    h1 {
+      font-size: clamp(40px, 6vw, 56px); font-weight: 800; letter-spacing: -0.04em;
+      line-height: 1.02; margin: 0 0 12px;
+    }
+    .hero-sub {
+      font-size: clamp(20px, 2.8vw, 27px); font-weight: 600; letter-spacing: -0.025em;
+      line-height: 1.25; color: var(--ink); margin: 0 auto 12px; max-width: 660px;
+    }
+    .tagline {
+      color: var(--ink-2); font-size: 15px; line-height: 1.55;
+      margin: 0 auto 14px; max-width: 560px;
+    }
     .ver-meta {
       color: var(--ink-3);
-      font: 500 12px/1 "SF Mono", ui-monospace, Menlo, monospace;
-      letter-spacing: 0.04em; text-transform: uppercase;
+      font: 500 11.5px/1 "SF Mono", ui-monospace, Menlo, monospace;
+      letter-spacing: 0.06em; text-transform: uppercase;
     }
-    .shot {
-      position: relative; left: 50%; transform: translateX(-50%);
-      width: min(960px, calc(100vw - 40px)); margin-top: 32px;
+
+    /* ── Superhero Performance Banner (above preview, 2x display scale) ─────── */
+    .super-perf {
+      margin: 0 auto 32px;
+      background: linear-gradient(180deg, rgba(255,77,0,0.055), rgba(20,20,20,0.92) 48%);
+      border: 1px solid var(--line-strong);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.45);
     }
+    .super-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+    .super-tile {
+      padding: 28px 24px 24px;
+      border-right: 1px solid var(--line);
+      text-align: left;
+    }
+    .super-tile:last-child { border-right: none; }
+    .super-val {
+      font-size: clamp(42px, 5vw, 56px);
+      font-weight: 800;
+      letter-spacing: -0.045em;
+      line-height: 0.98;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+    }
+    .super-val .accent { color: var(--accent); }
+    .super-unit { font-size: 0.52em; font-weight: 700; letter-spacing: -0.02em; color: var(--ink-2); margin-left: 2px; }
+    .super-label {
+      margin-top: 12px;
+      font: 700 12.5px/1.25 "SF Mono", ui-monospace, Menlo, monospace;
+      color: var(--ink);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .super-sub {
+      margin-top: 7px;
+      font-size: 13.5px;
+      line-height: 1.45;
+      color: var(--ink-2);
+    }
+    .super-foot {
+      padding: 12px 24px;
+      border-top: 1px solid var(--line);
+      background: rgba(12,12,12,0.7);
+      text-align: center;
+      font: 400 11.5px/1.5 "SF Mono", ui-monospace, Menlo, monospace;
+      color: var(--ink-3);
+    }
+
+    /* ── Product Hero Screenshot ────────────────────────────────────────────── */
+    .shot { margin: 0 auto 44px; }
     .shot img {
       display: block; width: 100%; max-width: 100%; height: auto;
-      border-radius: 12px; border: 1px solid var(--line-strong);
-      box-shadow: 0 24px 64px rgba(0,0,0,0.6), 0 0 0 1px rgba(255,255,255,0.02);
+      border-radius: 14px; border: 1px solid var(--line-strong);
+      box-shadow: 0 28px 72px rgba(0,0,0,0.65), 0 0 0 1px rgba(255,255,255,0.03);
     }
-    .perf-section { margin: 0 0 24px; }
-    .perf-grid {
-      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px;
+
+    /* ── Main 2-Column Layout: Details Left, Sticky Downloads Right ─────────── */
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(320px, 390px);
+      gap: 32px;
+      align-items: start;
     }
-    @media (max-width: 600px) {
-      .perf-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .main-col { min-width: 0; }
+    .dl-rail {
+      position: sticky; top: 24px;
+      min-width: 0;
     }
-    .perf-tile {
-      background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
-      padding: 16px 14px 14px; text-align: left;
+    .rail-head {
+      display: flex; align-items: baseline; justify-content: space-between;
+      margin: 0 2px 12px;
     }
-    .perf-val {
-      font-size: 24px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.1;
-      font-variant-numeric: tabular-nums; color: var(--ink);
+    .section-eyebrow {
+      font: 600 11px/1 "SF Mono", ui-monospace, Menlo, monospace;
+      color: var(--accent); letter-spacing: 0.1em; text-transform: uppercase;
     }
-    .perf-val .accent { color: var(--accent); }
-    .perf-label {
-      margin-top: 6px; font: 600 11px/1.2 "SF Mono", ui-monospace, Menlo, monospace;
-      color: var(--ink); letter-spacing: 0.04em; text-transform: uppercase;
+    .rail-ver {
+      font: 500 11px/1 "SF Mono", ui-monospace, Menlo, monospace;
+      color: var(--ink-3);
     }
-    .perf-sub {
-      margin-top: 5px; font-size: 12px; line-height: 1.4; color: var(--ink-2);
+
+    /* ── Download Cards (Right Sidebar) ─────────────────────────────────────── */
+    .dl-card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 15px;
+      padding: 18px; margin-bottom: 12px;
     }
-    .perf-foot {
-      margin: 10px 4px 0; text-align: center;
-      font: 400 11.5px/1.5 "SF Mono", ui-monospace, Menlo, monospace; color: var(--ink-3);
+    .dl-card-primary {
+      border-color: rgba(255,77,0,0.35);
+      background: linear-gradient(180deg, rgba(255,77,0,0.06), var(--surface) 55%);
     }
-    .card {
-      background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
-      padding: 24px; margin-bottom: 16px;
+    .dl-head {
+      display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
+      gap: 4px 10px; margin-bottom: 12px;
     }
-    .card-head {
-      display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 12px; margin-bottom: 14px;
-    }
-    .plat { font-size: 18px; font-weight: 600; letter-spacing: -0.01em; }
-    .meta { color: var(--ink-3); font: 400 12px/1.3 "SF Mono", ui-monospace, Menlo, monospace; }
+    .plat { font-size: 16px; font-weight: 650; letter-spacing: -0.015em; }
+    .meta { color: var(--ink-3); font: 400 11.5px/1.3 "SF Mono", ui-monospace, Menlo, monospace; }
     .btn {
       display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 10px;
-      width: 100%; padding: 14px 16px; border-radius: 11px; text-align: center;
-      text-decoration: none; font-weight: 600; font-size: 15px;
+      width: 100%; padding: 13px 14px; border-radius: 10px; text-align: center;
+      text-decoration: none; font-weight: 600; font-size: 14.5px;
       transition: transform 0.1s ease, background 0.15s ease, border-color 0.15s ease;
     }
     .btn:active { transform: scale(0.99); }
@@ -103,185 +170,399 @@
     .btn-primary:hover { background: var(--accent-hover); }
     .btn-secondary { background: var(--surface-2); color: var(--ink); border: 1px solid var(--line-strong); }
     .btn-secondary:hover { border-color: var(--accent); }
-    .btn-sub { opacity: 0.8; font: 400 12.5px/1 "SF Mono", ui-monospace, Menlo, monospace; }
-    .hint-box {
-      margin-top: 16px; padding: 14px 16px; border-radius: 11px;
-      background: #111; border: 1px solid var(--line); font-size: 13px; color: var(--ink-2);
+    .btn-sub { opacity: 0.82; font: 400 12px/1 "SF Mono", ui-monospace, Menlo, monospace; }
+
+    .brew-box {
+      margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line);
     }
-    .hint-title { font-weight: 600; color: var(--ink); margin-bottom: 8px; font-size: 13px; }
-    .hint-foot { margin-top: 8px; font-size: 12.5px; line-height: 1.5; }
-    .steps { margin: 0; padding-left: 18px; line-height: 1.55; }
-    .steps li { margin-bottom: 4px; }
+    .brew-label, .cli-label {
+      font: 600 11px/1.2 "SF Mono", ui-monospace, Menlo, monospace;
+      color: var(--ink-2); letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 6px;
+    }
+    .cli-label { margin-top: 10px; }
+    .hint-foot { margin-top: 6px; font-size: 12px; line-height: 1.45; color: var(--ink-3); }
+    details.dl-details {
+      margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line);
+      font-size: 12.5px; color: var(--ink-2);
+    }
+    details.dl-details summary {
+      cursor: pointer; color: var(--ink-2); font-weight: 500; list-style: none;
+    }
+    details.dl-details summary::-webkit-details-marker { display: none; }
+    details.dl-details summary::before {
+      content: "▸ "; color: var(--ink-3);
+    }
+    details.dl-details[open] summary::before { content: "▾ "; color: var(--accent); }
+    .steps { margin: 10px 0 0; padding-left: 18px; line-height: 1.55; }
+    .steps li { margin-bottom: 5px; }
     code {
-      font-family: "SF Mono", ui-monospace, Menlo, monospace; font-size: 12px;
+      font-family: "SF Mono", ui-monospace, Menlo, monospace; font-size: 11.5px;
       background: #1d1d1d; padding: 2px 5px; border-radius: 4px; color: var(--ink);
       overflow-wrap: anywhere;
     }
-    details.cli-alt { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line); }
-    details.cli-alt summary { cursor: pointer; color: var(--ink-2); font-size: 12.5px; }
-    .cmd-row { display: flex; gap: 8px; margin-top: 8px; align-items: center; }
+    .cmd-row { display: flex; gap: 6px; align-items: center; }
     .cmd-row code {
-      flex: 1; min-width: 0; padding: 9px 10px; overflow-x: auto; white-space: nowrap; overflow-wrap: normal;
+      flex: 1; min-width: 0; padding: 8px 9px; overflow-x: auto; white-space: nowrap; overflow-wrap: normal;
       border: 1px solid var(--line-strong); border-radius: 8px; display: block;
     }
     .copy-btn {
       background: var(--surface-2); color: var(--ink); border: 1px solid var(--line-strong);
-      border-radius: 8px; padding: 8px 12px; font-size: 12px; font-weight: 500; cursor: pointer;
+      border-radius: 8px; padding: 7px 11px; font-size: 12px; font-weight: 500; cursor: pointer;
+      flex-shrink: 0;
     }
     .copy-btn:hover { border-color: var(--accent); }
-    .notes-card { font-size: 13.5px; color: var(--ink-2); line-height: 1.6; }
-    .notes-title {
-      font: 600 11px/1 "SF Mono", ui-monospace, Menlo, monospace;
-      color: var(--ink-3); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 8px;
+
+    /* ── Left Column Detail Blocks ──────────────────────────────────────────── */
+    .detail-block {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+      padding: 26px; margin-bottom: 18px;
     }
+    .detail-block h2 {
+      font-size: 22px; font-weight: 700; letter-spacing: -0.025em;
+      margin: 8px 0 10px; line-height: 1.2;
+    }
+    .detail-lead {
+      margin: 0 0 20px; font-size: 14.5px; line-height: 1.6; color: var(--ink-2);
+    }
+
+    /* Benchmark comparison table */
+    .bench-wrap { overflow-x: auto; margin-bottom: 20px; }
+    .bench-table {
+      width: 100%; border-collapse: collapse; font-size: 13px;
+    }
+    .bench-table th {
+      text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line-strong);
+      font: 600 11px/1.2 "SF Mono", ui-monospace, Menlo, monospace;
+      color: var(--ink-3); text-transform: uppercase; letter-spacing: 0.05em;
+    }
+    .bench-table td {
+      padding: 11px 10px; border-bottom: 1px solid var(--line); color: var(--ink-2);
+      vertical-align: top;
+    }
+    .bench-table tr:last-child td { border-bottom: none; }
+    .bench-table td.metric { color: var(--ink); font-weight: 600; }
+    .bench-table td.bolt {
+      color: var(--ink); font-weight: 700;
+      font-family: "SF Mono", ui-monospace, Menlo, monospace; font-size: 12.5px;
+    }
+    .bench-table td.mult {
+      color: var(--accent); font-weight: 700; white-space: nowrap;
+      font-family: "SF Mono", ui-monospace, Menlo, monospace; font-size: 12.5px;
+    }
+
+    /* 2-col feature & architecture grid */
+    .feat-grid {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px;
+    }
+    .feat {
+      background: #101010; border: 1px solid var(--line); border-radius: 12px;
+      padding: 15px 16px;
+    }
+    .feat-title {
+      font-size: 14px; font-weight: 650; color: var(--ink); margin-bottom: 5px;
+      letter-spacing: -0.01em;
+    }
+    .feat-desc {
+      font-size: 13px; line-height: 1.5; color: var(--ink-2);
+    }
+
+    .notes-body { font-size: 13.5px; color: var(--ink-2); line-height: 1.65; }
     .sha {
-      margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line);
-      font: 400 11px/1.6 "SF Mono", ui-monospace, Menlo, monospace; color: var(--ink-3);
+      margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line);
+      font: 400 11px/1.65 "SF Mono", ui-monospace, Menlo, monospace; color: var(--ink-3);
       word-break: break-all;
     }
+
     footer {
-      margin-top: 24px; text-align: center; font-size: 12px; color: var(--ink-3);
+      margin-top: 36px; text-align: center; font-size: 12px; color: var(--ink-3);
     }
     footer a { color: var(--ink-2); text-decoration: none; }
     footer a:hover { color: var(--ink); }
+
+    /* ── Responsive Breakpoints ─────────────────────────────────────────────── */
+    @media (max-width: 960px) {
+      .super-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .super-tile:nth-child(2n) { border-right: none; }
+      .super-tile:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+      .layout {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 680px;
+        margin: 0 auto;
+        gap: 24px;
+      }
+      .dl-rail {
+        position: static;
+        order: -1;
+      }
+    }
+    @media (max-width: 600px) {
+      body { padding: 36px 16px 56px; }
+      .super-tile { padding: 20px 16px 18px; }
+      .super-val { font-size: 38px; }
+      .super-sub { font-size: 12.5px; }
+      .feat-grid { grid-template-columns: minmax(0, 1fr); }
+      .detail-block { padding: 20px; }
+      .bench-table { font-size: 12px; }
+      .bench-table th, .bench-table td { padding: 9px 6px; }
+      .bench-table td.bolt, .bench-table td.mult { font-size: 11.5px; }
+    }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <div class="hero">
+  <div class="page">
+    <header class="hero">
       <div class="emblem">
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none">
           <path d="M13.5 2L4.5 13.2H11.4L10.3 22L19.5 10.6H12.6L13.5 2Z" fill="#FF4D00"/>
         </svg>
       </div>
       <h1>BoltPDF</h1>
-      <p class="tagline">Instant, native 120 Hz Metal, Direct3D 11 &amp; ARM64 PDF reader built for giant illustrated books. Automatic in-app updates included.</p>
+      <p class="hero-sub">The fastest PDF viewer in the world.</p>
+      <p class="tagline">Instant, native 120 Hz Metal, Direct3D 11 &amp; ARM64 PDF reader built for giant illustrated books.</p>
       <div class="ver-meta">v0.5.0 · Updated December 09, 2026</div>
-      <div class="shot">
-        <img src="assets/boltpdf-hero-dark.png" width="2000" height="1312" loading="eager" decoding="async"
-             alt="BoltPDF in dark mode showing an illustrated two-page book spread">
-      </div>
-    </div>
+    </header>
 
-    <section class="perf-section" aria-label="Performance highlights">
-      <div class="perf-grid">
-        <div class="perf-tile">
-          <div class="perf-val"><span class="accent">47×</span></div>
-          <div class="perf-label">vs. Chrome PDF</div>
-          <div class="perf-sub">147 pp/s parallel Rust vs. 3.1 pp/s PDFium (6.8× per core)</div>
+    <section class="super-perf" aria-label="Performance highlights">
+      <div class="super-grid">
+        <div class="super-tile">
+          <div class="super-val"><span class="accent">47×</span></div>
+          <div class="super-label">Faster than Chrome PDF</div>
+          <div class="super-sub">147 pp/s parallel Rust vs. 3.1 pp/s PDFium (6.8× faster per core)</div>
         </div>
-        <div class="perf-tile">
-          <div class="perf-val"><span class="accent">72×</span></div>
-          <div class="perf-label">Search vs. Preview</div>
-          <div class="perf-sub">0.1 ms trigram query vs. 7.3 ms Apple PDFKit (43× on reopen)</div>
+        <div class="super-tile">
+          <div class="super-val"><span class="accent">72×</span></div>
+          <div class="super-label">Faster Search than Preview</div>
+          <div class="super-sub">0.1 ms trigram query vs. 7.3 ms Apple PDFKit (43× faster on reopen)</div>
         </div>
-        <div class="perf-tile">
-          <div class="perf-val"><span class="accent">14×</span></div>
-          <div class="perf-label">vs. Stock MuPDF</div>
-          <div class="perf-sub">229 pp/s vs. 16.4 pp/s multi-thread (12× vs. Apple Preview)</div>
+        <div class="super-tile">
+          <div class="super-val"><span class="accent">14×</span></div>
+          <div class="super-label">Faster than Stock MuPDF</div>
+          <div class="super-sub">229 pp/s vs. 16.4 pp/s multi-thread (12× faster than Apple Preview)</div>
         </div>
-        <div class="perf-tile">
-          <div class="perf-val"><span class="accent">26</span> ms</div>
-          <div class="perf-label">Warm Reopen</div>
-          <div class="perf-sub">3× faster than Preview on a 101 MB book · 5.2 MB Mac app</div>
+        <div class="super-tile">
+          <div class="super-val"><span class="accent">26</span><span class="super-unit">ms</span></div>
+          <div class="super-label">Warm Book Reopen</div>
+          <div class="super-sub">3× faster than Preview on a 101 MB book · 5.2 MB Mac app · 0% idle CPU</div>
         </div>
       </div>
-      <div class="perf-foot">Measured on Apple M4 Pro on the same 101 MB, 450-page illustrated book (144 dpi) &amp; 156-page scan book (72 dpi) vs. Apple PDFKit (Preview), Chrome PDFium, and stock MuPDF 1.28.3.</div>
+      <div class="super-foot">Measured on Apple M4 Pro on the same 101 MB, 450-page illustrated rulebook (144 dpi) &amp; 156-page scan book (72 dpi) vs. Apple PDFKit (Preview), Chrome PDFium, and stock MuPDF 1.28.3.</div>
     </section>
 
-    <div class="card">
-      <div class="card-head">
-        <div class="plat">macOS</div>
-        <div class="meta">Apple Silicon (M1+) · macOS 15+</div>
-      </div>
-      <a class="btn btn-primary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.0/BoltPDF-0.5.0-mac-arm64.dmg">
-        Download BoltPDF v0.5.0 for Mac
-        <span class="btn-sub">(5.2 MB .dmg)</span>
-      </a>
-      
-      <div class="hint-box">
-        <div class="hint-title">First launch on macOS (preview build)</div>
-        <ol class="steps">
-          <li>Open the <code>.dmg</code> and drag <strong>BoltPDF</strong> into <strong>Applications</strong>.</li>
-          <li>Launch BoltPDF once. If macOS says the developer cannot be verified, open <strong>System Settings → Privacy &amp; Security</strong> and click <strong>Open Anyway</strong>.</li>
-          <li>That's a one-time step — every future update happens automatically inside BoltPDF with one click.</li>
-        </ol>
-        <details class="cli-alt">
-          <summary>Prefer a 1-line instant install (skips Gatekeeper prompt)?</summary>
+    <div class="shot">
+      <img src="assets/boltpdf-hero-dark.png" width="2000" height="1312" loading="eager" decoding="async"
+           alt="BoltPDF in dark mode showing an illustrated two-page book spread">
+    </div>
+
+    <div class="layout">
+      <main class="main-col">
+        <section class="detail-block">
+          <div class="section-eyebrow">Performance &amp; Architecture</div>
+          <h2>Engineered like a game engine for 500-page books.</h2>
+          <p class="detail-lead">Most PDF viewers rasterize pages lazily on a single thread and flash white whenever you scrub. BoltPDF pairs a lock-free pure-Rust PDF rasterizer with a 120 Hz Metal / Direct3D 11 tile pyramid and a full-hash validated disk cache.</p>
+
+          <div class="bench-wrap">
+            <table class="bench-table">
+              <thead>
+                <tr>
+                  <th>Benchmark</th>
+                  <th>BoltPDF</th>
+                  <th>Baseline</th>
+                  <th>Speedup</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="metric">450-page book render (144 dpi)</td>
+                  <td class="bolt">147 pp/s</td>
+                  <td>Chrome PDFium (3.1 pp/s)</td>
+                  <td class="mult">47× faster</td>
+                </tr>
+                <tr>
+                  <td class="metric">Full-book search (warm query)</td>
+                  <td class="bolt">0.10 ms</td>
+                  <td>Apple Preview / PDFKit (7.3 ms)</td>
+                  <td class="mult">72× faster</td>
+                </tr>
+                <tr>
+                  <td class="metric">First search on reopen</td>
+                  <td class="bolt">34 ms</td>
+                  <td>Apple Preview / PDFKit (1,475 ms)</td>
+                  <td class="mult">43× faster</td>
+                </tr>
+                <tr>
+                  <td class="metric">156-page illustrated scans (8T)</td>
+                  <td class="bolt">229 pp/s</td>
+                  <td>Stock MuPDF 1.28.3 (16.4 pp/s)</td>
+                  <td class="mult">14× faster</td>
+                </tr>
+                <tr>
+                  <td class="metric">450-page book render vs. macOS</td>
+                  <td class="bolt">147 pp/s</td>
+                  <td>Apple Preview / PDFKit (12.5 pp/s)</td>
+                  <td class="mult">12× faster</td>
+                </tr>
+                <tr>
+                  <td class="metric">101 MB book warm reopen</td>
+                  <td class="bolt">26 ms</td>
+                  <td>Apple Preview / PDFKit (83 ms)</td>
+                  <td class="mult">3.1× faster</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="feat-grid">
+            <div class="feat">
+              <div class="feat-title">Pure-Rust Lock-Free Workers</div>
+              <div class="feat-desc">Zero-copy memory-mapped pages feed independent worker threads in parallel — no global locks, no C++ memory cliffs, one engine across macOS, Windows, and Android.</div>
+            </div>
+            <div class="feat">
+              <div class="feat-title">Validated XXH3-128 Disk Cache</div>
+              <div class="feat-desc">Reopening a 101 MB book hashes the entire file in 2.5 ms, restores your exact spread and micro-atlas in 26 ms, and drops stale cache instantly if the file changed.</div>
+            </div>
+            <div class="feat">
+              <div class="feat-title">Streaming Trigram Search</div>
+              <div class="feat-desc">Exact, All-Words, and Regex matches stream in live as pages index, with scrollbar match-density ticks, context snippets, and 0.1 ms repeat queries.</div>
+            </div>
+            <div class="feat">
+              <div class="feat-title">120 Hz Native GPU Compositor</div>
+              <div class="feat-desc">Direct Metal on Apple Silicon and Direct3D 11 + DirectComposition on Windows. Event-driven idle sleep drops CPU to 0.00% the instant you stop scrolling.</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="detail-block">
+          <div class="section-eyebrow">Full-Time PDF Manager</div>
+          <h2>Everything you need to read, mark up, fill, and sign.</h2>
+          <p class="detail-lead">Zero bloat, zero subscriptions, and zero cloud lock-in — your PDFs, annotations, and signatures stay 100% local on your machine.</p>
+
+          <div class="feat-grid">
+            <div class="feat">
+              <div class="feat-title">True Open Book Spread &amp; Page Grid</div>
+              <div class="feat-desc">2-page facing spreads (⌘2 / Ctrl+2) scale to fill your viewport one spread at a time with cover-alone pairing, plus a fast multi-column Page Grid (⌘3 / Ctrl+3).</div>
+            </div>
+            <div class="feat">
+              <div class="feat-title">Chrome-Style Tabs &amp; Breakout</div>
+              <div class="feat-desc">Keep multiple PDFs in one clean window, right-click any tab to Send to New Window, or drag a tab off the bar to break it into its own window.</div>
+            </div>
+            <div class="feat">
+              <div class="feat-title">Forms, Form Maker &amp; Signature Studio</div>
+              <div class="feat-desc">Press ⌘E / Ctrl+E to fill interactive AcroForms, place new fields and reusable templates on flat PDFs, or stamp saved vector/image signatures from your local vault.</div>
+            </div>
+            <div class="feat">
+              <div class="feat-title">Highlights, Margin Notes &amp; Export</div>
+              <div class="feat-desc">Select text to highlight or attach margin notes, pin Ribbon Bookmarks (⌘D), compare two pages side-by-side (⌘⇧V), and export clean annotated copies.</div>
+            </div>
+            <div class="feat">
+              <div class="feat-title">Searchable TOC, Auto-Trim &amp; Night Tint</div>
+              <div class="feat-desc">Filter 1,000+ row outlines live, auto-crop white print margins in &lt;1 ms (⌘⇧M), hover internal cross-references for instant page peeks, and read in hue-safe Night mode.</div>
+            </div>
+            <div class="feat">
+              <div class="feat-title">Encrypted PDFs &amp; Folder Sync</div>
+              <div class="feat-desc">Unlock password-protected PDFs natively, print or rotate pages, and optionally sync reading progress, bookmarks, and notes through any iCloud, Syncthing, or local folder.</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="detail-block">
+          <div class="section-eyebrow">Release Notes · v0.5.0</div>
+          <div class="notes-body" style="margin-top:10px">Full-Time PDF Manager &amp; Open Book Update: True Open Book 2-page spread (sidebar stays open), Page Grid overview (Cmd+3 / Ctrl+3), Chrome-style PDF tabs with right-click &amp; drag-off Send to New Window, password-protected PDFs, print &amp; rotate, external links, ribbon bookmarks, auto-trim margins, split-view compare, highlights &amp; notes, Form Fill / Form Maker / Signature Studio (Cmd+E / Ctrl+E), folder sync, Chrome extension ZIP, and Homebrew Cask.</div>
+          <div class="sha">
+            macOS zip SHA-256: 60e1b4287efd36e36202532107fc76eadce9c037fd7db3b57fe9b8d1cfdfa53f<br>
+            Windows exe SHA-256: c38dd3cf56e76b6ed7e73b7c496c57c4ba6e4ef924038e0dd9719e4be6d6e383<br>
+            Android apk SHA-256: 0d5341a99d08b85baa481f98931c0ef1fe79605e6d251f0f69af39e9350a1756
+            <br>Chrome extension zip SHA-256: bc4573b66006cb00563d3ccd1fd93593f25382a91d94190f6d1a9e7090d10975
+          </div>
+        </section>
+      </main>
+
+      <aside class="dl-rail" aria-label="Downloads">
+        <div class="rail-head">
+          <div class="section-eyebrow">Download BoltPDF</div>
+          <div class="rail-ver">v0.5.0</div>
+        </div>
+
+        <div class="dl-card dl-card-primary">
+          <div class="dl-head">
+            <div class="plat">macOS</div>
+            <div class="meta">Apple Silicon · macOS 15+</div>
+          </div>
+          <a class="btn btn-primary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.0/BoltPDF-0.5.0-mac-arm64.dmg">
+            Download BoltPDF v0.5.0 for Mac
+            <span class="btn-sub">5.2 MB .dmg</span>
+          </a>
+          
+        <div class="brew-box">
+          <div class="brew-label">Homebrew</div>
+          <div class="cmd-row">
+            <code id="brew-cmd">brew tap seconds-0/boltpdf-releases https://github.com/seconds-0/boltpdf-releases &amp;&amp; brew install --cask boltpdf</code>
+            <button class="copy-btn" onclick="copyCmd('brew-cmd', this)">Copy</button>
+          </div>
+          <div class="hint-foot">Upgrade later with <code>brew upgrade --cask boltpdf</code>. First launch still needs Open Anyway.</div>
+        </div>
+          
+        <details class="dl-details">
+          <summary>First launch on macOS (preview build)</summary>
+          <ol class="steps">
+            <li>Open the <code>.dmg</code> and drag <strong>BoltPDF</strong> into <strong>Applications</strong>.</li>
+            <li>Launch BoltPDF once. If macOS says the developer cannot be verified, open <strong>System Settings → Privacy &amp; Security</strong> and click <strong>Open Anyway</strong>.</li>
+          </ol>
+          <div class="cli-label">Or 1-line instant install (skips Gatekeeper):</div>
           <div class="cmd-row">
             <code id="cli-cmd">curl -fsSL https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/install.sh | sh</code>
             <button class="copy-btn" onclick="copyCmd('cli-cmd', this)">Copy</button>
           </div>
         </details>
-      </div>
-      
-      <div class="hint-box">
-        <div class="hint-title">Homebrew</div>
-        <div class="cmd-row">
-          <code id="brew-cmd">brew tap seconds-0/boltpdf-releases https://github.com/seconds-0/boltpdf-releases &amp;&amp; brew install --cask boltpdf</code>
-          <button class="copy-btn" onclick="copyCmd('brew-cmd', this)">Copy</button>
         </div>
-        <div class="hint-foot">Later updates: <code>brew upgrade --cask boltpdf</code> (or the in-app updater). Preview builds still need the one-time <strong>Open Anyway</strong> step above on first launch.</div>
+        
+      <div class="dl-card">
+        <div class="dl-head">
+          <div class="plat">Windows</div>
+          <div class="meta">x64 · D3D11 + D2D · Win 10/11</div>
+        </div>
+        <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.0/BoltPDF-0.5.0-win-x64.exe">
+          Download BoltPDF v0.5.0 for Windows
+          <span class="btn-sub">20.2 MB .exe</span>
+        </a>
+        <details class="dl-details">
+          <summary>Portable install &amp; SmartScreen note</summary>
+          <ol class="steps">
+            <li>Run <code>BoltPDF-0.5.0-win-x64.exe</code> from any user folder — no installer, admin rights, or extra DLLs needed.</li>
+            <li><strong>First launch only:</strong> if SmartScreen says "Unknown publisher", click <strong>More info → Run anyway</strong>.</li>
+            <li>Prefer a zip? <a href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.0/BoltPDF-0.5.0-win-x64.zip">Download .zip</a></li>
+          </ol>
+        </details>
       </div>
-    </div>
-    
-    <div class="card">
-      <div class="card-head">
-        <div class="plat">Windows</div>
-        <div class="meta">x64 (Direct3D 11 + Direct2D) · Windows 10/11</div>
-      </div>
-      <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.0/BoltPDF-0.5.0-win-x64.exe">
-        Download BoltPDF v0.5.0 for Windows
-        <span class="btn-sub">(20.2 MB portable .exe)</span>
-      </a>
-      <div class="hint-box">
-        <div class="hint-title">Single-file portable app (zero admin/UAC prompts · in-app updates)</div>
-        <ol class="steps">
-          <li>Run <code>BoltPDF-0.5.0-win-x64.exe</code> from any user folder (e.g. Downloads or Desktop) — no installer, admin rights, or extra DLLs needed.</li>
-          <li><strong>First launch only:</strong> if Windows SmartScreen says "Unknown publisher" while code-signing is pending, click <strong>More info → Run anyway</strong>.</li>
-          <li>Future updates happen in one click directly inside BoltPDF without re-triggering SmartScreen. (<a href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.0/BoltPDF-0.5.0-win-x64.zip" style="color:var(--ink)">Download .zip</a>)</li>
-        </ol>
-      </div>
-    </div>
 
-    <div class="card">
-      <div class="card-head">
-        <div class="plat">Android</div>
-        <div class="meta">ARM64 (arm64-v8a) · Android 11+</div>
+        <div class="dl-card">
+          <div class="dl-head">
+            <div class="plat">Android</div>
+            <div class="meta">ARM64 · Android 11+</div>
+          </div>
+          <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.0/BoltPDF-0.5.0-android-arm64.apk">
+            Download BoltPDF v0.5.0 for Android
+            <span class="btn-sub">9.7 MB .apk</span>
+          </a>
+        </div>
+        
+      <div class="dl-card">
+        <div class="dl-head">
+          <div class="plat">Chrome Extension</div>
+          <div class="meta">Chrome 128+ · browser handoff</div>
+        </div>
+        <a class="btn btn-secondary" id="chrome-ext-link" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.0/BoltPDF-chrome-ext.zip">
+          Download for Chrome
+          <span class="btn-sub">4.6 MB .zip</span>
+        </a>
+        <details class="dl-details">
+          <summary>Install in two steps (Load unpacked)</summary>
+          <ol class="steps">
+            <li>Unzip <code>BoltPDF-chrome-ext.zip</code> into a folder you will keep.</li>
+            <li>Open <code>chrome://extensions</code>, enable <strong>Developer mode</strong>, click <strong>Load unpacked</strong> and select that folder.</li>
+          </ol>
+        </details>
       </div>
-      <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.0/BoltPDF-0.5.0-android-arm64.apk">
-        Download BoltPDF v0.5.0 for Android
-        <span class="btn-sub">(9.7 MB .apk)</span>
-      </a>
-    </div>
-    
-    <div class="card">
-      <div class="card-head">
-        <div class="plat">Chrome Extension</div>
-        <div class="meta">Chrome 128+ · hands browser PDFs to BoltPDF</div>
-      </div>
-      <a class="btn btn-secondary" id="chrome-ext-link" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.0/BoltPDF-chrome-ext.zip">
-        Download BoltPDF for Chrome
-        <span class="btn-sub">(4.6 MB .zip · Load unpacked)</span>
-      </a>
-      <div class="hint-box">
-        <div class="hint-title">Install in two steps</div>
-        <ol class="steps">
-          <li>Unzip <code>BoltPDF-chrome-ext.zip</code> into a folder you will keep (Chrome loads the extension from it).</li>
-          <li>Open <code>chrome://extensions</code>, turn on <strong>Developer mode</strong>, click <strong>Load unpacked</strong> and pick that folder.</li>
-        </ol>
-      </div>
-    </div>
-
-    <div class="card notes-card">
-      <div class="notes-title">What's New in v0.5.0</div>
-      <div>Full-Time PDF Manager &amp; Open Book Update: True Open Book 2-page spread (sidebar stays open), Page Grid overview (Cmd+3 / Ctrl+3), Chrome-style PDF tabs with right-click &amp; drag-off Send to New Window, password-protected PDFs, print &amp; rotate, external links, ribbon bookmarks, auto-trim margins, split-view compare, highlights &amp; notes, Form Fill / Form Maker / Signature Studio (Cmd+E / Ctrl+E), folder sync, Chrome extension ZIP, and Homebrew Cask.</div>
-      <div class="sha">
-        macOS zip SHA-256: 60e1b4287efd36e36202532107fc76eadce9c037fd7db3b57fe9b8d1cfdfa53f<br>
-        Windows exe SHA-256: c38dd3cf56e76b6ed7e73b7c496c57c4ba6e4ef924038e0dd9719e4be6d6e383<br>
-        Android apk SHA-256: 0d5341a99d08b85baa481f98931c0ef1fe79605e6d251f0f69af39e9350a1756
-        <br>Chrome extension zip SHA-256: bc4573b66006cb00563d3ccd1fd93593f25382a91d94190f6d1a9e7090d10975
-      </div>
+      </aside>
     </div>
 
     <footer>

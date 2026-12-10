@@ -1,9 +1,11 @@
 {
-  "versionCode": 313,
-  "versionName": "0.5.1",
-  "sha256": "c6a2748a9bec93eb8abbc0b6f796fb1c837f00acd6eec940fc19e7cd766707b2",
-  "size": 10143451,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.1/BoltPDF-0.5.1-android-arm64.apk",
-  "notes": "macOS & Windows Responsiveness Update: demand-driven idle-pausing 120 Hz Metal display link (0% idle CPU & zero background-tab wakeups), non-blocking File -> Open sheet with modal Metal pause, zero double-layout on maximized tab opens, modern Windows IFileOpenDialog with multi-select & long-path support, modal D3D11 render pause, and non-blocking DXGI frame-slot wait.",
-  "publishedAt": "2026-12-09T13:44:59-08:00"
+  "versionCode": 314,
+  "versionName": "0.5.2",
+  "sha256": "1067e5b813d165ac275e9dc8af9fe0f43904579630c5507c5f5686e031c1f79a",
+  "size": 10176372,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.2/BoltPDF-0.5.2-android-arm64.apk",
+  "notes": "BoltPDF now counts installs and weekly use, so we can see how widely it is used. The Mac, Windows and Android apps send a random install number, the platform and the app version after an install, after an update and once in each week you use the app. Installs also send the system version, and updates also send the previous app version. File names and PDF contents are never sent. To switch this off, turn off \u201cShare install and usage counts\u201d: in the BoltPDF menu on Mac, in the Ctrl+K list on Windows, or on the start screen on Android. That also deletes the number from your device. The download page now counts visits, download clicks and copied install commands, without cookies. On Mac, the page-drawing code was also tidied up; pages should look the same as before.",
+  "publishedAt": "2026-12-10T13:46:45-08:00",
+  "statsUrl": "https://umami-production-aadd.up.railway.app/api/send",
+  "statsSite": "7ee7eb89-24f7-4c35-87d7-17e58c575337"
 }

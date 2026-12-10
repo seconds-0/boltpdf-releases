@@ -278,6 +278,7 @@
     }
     footer a { color: var(--ink-2); text-decoration: none; }
     footer a:hover { color: var(--ink); }
+    .privacy { margin: 14px auto 0; max-width: 640px; line-height: 1.55; color: var(--ink-2); }
 
     /* ── Responsive Breakpoints ─────────────────────────────────────────────── */
     @media (max-width: 960px) {
@@ -319,7 +320,7 @@
       <h1>BoltPDF</h1>
       <p class="hero-sub">The fastest PDF viewer in the world.</p>
       <p class="tagline">Instant, native 120 Hz Metal, Direct3D 11 &amp; ARM64 PDF reader built for giant illustrated books.</p>
-      <div class="ver-meta">v0.5.1 · Updated December 09, 2026</div>
+      <div class="ver-meta">v0.5.2 · Updated December 10, 2026</div>
     </header>
 
     <section class="super-perf" aria-label="Performance highlights">
@@ -465,12 +466,12 @@
         </section>
 
         <section class="detail-block">
-          <div class="section-eyebrow">Release Notes · v0.5.1</div>
-          <div class="notes-body" style="margin-top:10px">macOS &amp; Windows Responsiveness Update: demand-driven idle-pausing 120 Hz Metal display link (0% idle CPU &amp; zero background-tab wakeups), non-blocking File -&gt; Open sheet with modal Metal pause, zero double-layout on maximized tab opens, modern Windows IFileOpenDialog with multi-select &amp; long-path support, modal D3D11 render pause, and non-blocking DXGI frame-slot wait.</div>
+          <div class="section-eyebrow">Release Notes · v0.5.2</div>
+          <div class="notes-body" style="margin-top:10px">BoltPDF now counts installs and weekly use, so we can see how widely it is used. The Mac, Windows and Android apps send a random install number, the platform and the app version after an install, after an update and once in each week you use the app. Installs also send the system version, and updates also send the previous app version. File names and PDF contents are never sent. To switch this off, turn off “Share install and usage counts”: in the BoltPDF menu on Mac, in the Ctrl+K list on Windows, or on the start screen on Android. That also deletes the number from your device. The download page now counts visits, download clicks and copied install commands, without cookies. On Mac, the page-drawing code was also tidied up; pages should look the same as before.</div>
           <div class="sha">
-            macOS zip SHA-256: 8256531486f50ac6872e5512af2e6e2628c615ff9365343f646c8087d1a0a703<br>
-            Windows exe SHA-256: e00c5562d0cedef9d86412edf86f773cf5ec5fce4448f1b11895d6a56296a871<br>
-            Android apk SHA-256: c6a2748a9bec93eb8abbc0b6f796fb1c837f00acd6eec940fc19e7cd766707b2
+            macOS zip SHA-256: 8270ce1032d7e2f778100641b4b02d055ae9393b7eb5f6d8d64f24e752386247<br>
+            Windows exe SHA-256: 16c0e097ffdac7580c06daf800fb1abdb873aa10c9a1b5bffff6e0d52bea1e10<br>
+            Android apk SHA-256: 1067e5b813d165ac275e9dc8af9fe0f43904579630c5507c5f5686e031c1f79a
             <br>Chrome extension zip SHA-256: bc4573b66006cb00563d3ccd1fd93593f25382a91d94190f6d1a9e7090d10975
           </div>
         </section>
@@ -479,7 +480,7 @@
       <aside class="dl-rail" aria-label="Downloads">
         <div class="rail-head">
           <div class="section-eyebrow">Download BoltPDF</div>
-          <div class="rail-ver">v0.5.1</div>
+          <div class="rail-ver">v0.5.2</div>
         </div>
 
         <div class="dl-card dl-card-primary">
@@ -487,8 +488,8 @@
             <div class="plat">macOS</div>
             <div class="meta">Apple Silicon · macOS 15+</div>
           </div>
-          <a class="btn btn-primary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.1/BoltPDF-0.5.1-mac-arm64.dmg">
-            Download BoltPDF v0.5.1 for Mac
+          <a class="btn btn-primary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.2/BoltPDF-0.5.2-mac-arm64.dmg" data-dl-platform="mac" data-dl-format="dmg" data-dl-version="0.5.2">
+            Download BoltPDF v0.5.2 for Mac
             <span class="btn-sub">5.2 MB .dmg</span>
           </a>
           
@@ -496,7 +497,7 @@
           <div class="brew-label">Homebrew</div>
           <div class="cmd-row">
             <code id="brew-cmd">brew tap seconds-0/boltpdf-releases https://github.com/seconds-0/boltpdf-releases &amp;&amp; brew install --cask boltpdf</code>
-            <button class="copy-btn" onclick="copyCmd('brew-cmd', this)">Copy</button>
+            <button class="copy-btn" data-method="homebrew" onclick="copyCmd('brew-cmd', this)">Copy</button>
           </div>
           <div class="hint-foot">Upgrade later with <code>brew upgrade --cask boltpdf</code>. First launch still needs Open Anyway.</div>
         </div>
@@ -510,7 +511,7 @@
           <div class="cli-label">Or 1-line instant install (skips Gatekeeper):</div>
           <div class="cmd-row">
             <code id="cli-cmd">curl -fsSL https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/install.sh | sh</code>
-            <button class="copy-btn" onclick="copyCmd('cli-cmd', this)">Copy</button>
+            <button class="copy-btn" data-method="curl" onclick="copyCmd('cli-cmd', this)">Copy</button>
           </div>
         </details>
         </div>
@@ -520,16 +521,16 @@
           <div class="plat">Windows</div>
           <div class="meta">x64 · D3D11 + D2D · Win 10/11</div>
         </div>
-        <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.1/BoltPDF-0.5.1-win-x64.exe">
-          Download BoltPDF v0.5.1 for Windows
-          <span class="btn-sub">20.2 MB .exe</span>
+        <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.2/BoltPDF-0.5.2-win-x64.exe" data-dl-platform="windows" data-dl-format="exe" data-dl-version="0.5.2">
+          Download BoltPDF v0.5.2 for Windows
+          <span class="btn-sub">20.3 MB .exe</span>
         </a>
         <details class="dl-details">
           <summary>Portable install &amp; SmartScreen note</summary>
           <ol class="steps">
-            <li>Run <code>BoltPDF-0.5.1-win-x64.exe</code> from any user folder — no installer, admin rights, or extra DLLs needed.</li>
+            <li>Run <code>BoltPDF-0.5.2-win-x64.exe</code> from any user folder — no installer, admin rights, or extra DLLs needed.</li>
             <li><strong>First launch only:</strong> if SmartScreen says "Unknown publisher", click <strong>More info → Run anyway</strong>.</li>
-            <li>Prefer a zip? <a href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.1/BoltPDF-0.5.1-win-x64.zip">Download .zip</a></li>
+            <li>Prefer a zip? <a href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.2/BoltPDF-0.5.2-win-x64.zip" data-dl-platform="windows" data-dl-format="zip" data-dl-version="0.5.2">Download .zip</a></li>
           </ol>
         </details>
       </div>
@@ -539,8 +540,8 @@
             <div class="plat">Android</div>
             <div class="meta">ARM64 · Android 11+</div>
           </div>
-          <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.1/BoltPDF-0.5.1-android-arm64.apk">
-            Download BoltPDF v0.5.1 for Android
+          <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.2/BoltPDF-0.5.2-android-arm64.apk" data-dl-platform="android" data-dl-format="apk" data-dl-version="0.5.2">
+            Download BoltPDF v0.5.2 for Android
             <span class="btn-sub">9.7 MB .apk</span>
           </a>
         </div>
@@ -550,7 +551,7 @@
           <div class="plat">Chrome Extension</div>
           <div class="meta">Chrome 128+ · browser handoff</div>
         </div>
-        <a class="btn btn-secondary" id="chrome-ext-link" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.1/BoltPDF-chrome-ext.zip">
+        <a class="btn btn-secondary" id="chrome-ext-link" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.2/BoltPDF-chrome-ext.zip" data-dl-platform="chrome" data-dl-format="zip" data-dl-version="0.5.2">
           Download for Chrome
           <span class="btn-sub">4.6 MB .zip</span>
         </a>
@@ -570,6 +571,7 @@
       <a href="latest.json">macOS Feed</a> ·
       <a href="win-latest.json">Windows Feed</a> ·
       <a href="android-latest.json">Android Feed</a>
+      <p class="privacy">This page counts visits, download clicks and copied install commands, without cookies. The Mac, Windows and Android apps send a random install number, platform and app version after installation, after an update and once each week you use the app. An install also sends the system version; an update sends the previous app version. Turn off “Share install and usage counts” to stop and delete the number from your device. Counts also record basic browser or device details and an approximate location worked out from the IP address, which is not stored with them.</p>
     </footer>
   </div>
   <script>
@@ -578,8 +580,42 @@
       navigator.clipboard.writeText(txt).then(() => {
         b.textContent = 'Copied!';
         setTimeout(() => b.textContent = 'Copy', 1800);
+        if (window.boltCount) boltCount('copy_install', {platform: 'mac', method: b.dataset.method});
       });
     }
+
+    (function () {
+      var cfg = {"host": "seconds-0.github.io", "src": "https://umami-production-aadd.up.railway.app/u.js", "website": "e2cd4078-1261-41a7-88bc-9e21f83a07ac"};
+      if (location.hostname !== cfg.host) return;
+      var waiting = [];
+      function send(e) {
+        try { Promise.resolve(window.umami.track(e[0], e[1])).catch(function () {}); } catch (err) {}
+      }
+      window.boltCount = function (name, data) {
+        if (!waiting) send([name, data]);
+        else if (waiting.length < 20) waiting.push([name, data]);
+      };
+      function onLink(ev) {
+        if (ev.type === 'auxclick' && ev.button !== 1) return;
+        var a = ev.target.closest && ev.target.closest('a[data-dl-platform]');
+        if (a) boltCount('download', {platform: a.dataset.dlPlatform, format: a.dataset.dlFormat, version: a.dataset.dlVersion});
+      }
+      document.addEventListener('click', onLink, {passive: true});
+      document.addEventListener('auxclick', onLink, {passive: true});
+      function addTracker() {
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = cfg.src;
+        s.setAttribute('data-website-id', cfg.website);
+        s.setAttribute('data-domains', cfg.host);
+        s.setAttribute('data-exclude-search', 'true');
+        s.setAttribute('data-exclude-hash', 'true');
+        s.onload = function () { var w = waiting || []; waiting = null; w.forEach(send); };
+        document.head.appendChild(s);
+      }
+      if (document.readyState === 'complete') addTracker();
+      else window.addEventListener('load', addTracker);
+    })();
   </script>
 </body>
 </html>

@@ -1,13 +1,15 @@
 {
-  "version": "0.5.1",
-  "build": 313,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.1/BoltPDF-0.5.1-mac-arm64.zip",
-  "dmgUrl": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.1/BoltPDF-0.5.1-mac-arm64.dmg",
-  "sha256": "8256531486f50ac6872e5512af2e6e2628c615ff9365343f646c8087d1a0a703",
-  "dmgSha256": "1f07b375a36dee3f436ee1be15abd6025e8bc5453323ce04ef9362c444eac90b",
-  "size": 4957841,
-  "dmgSize": 5417545,
+  "version": "0.5.2",
+  "build": 314,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.2/BoltPDF-0.5.2-mac-arm64.zip",
+  "dmgUrl": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.2/BoltPDF-0.5.2-mac-arm64.dmg",
+  "sha256": "8270ce1032d7e2f778100641b4b02d055ae9393b7eb5f6d8d64f24e752386247",
+  "dmgSha256": "3187b8e1da43271c3016c31237aaf67324748b7b1efcbd1f6a04752706f05041",
+  "size": 4980397,
+  "dmgSize": 5440808,
   "notarized": false,
-  "notes": "macOS & Windows Responsiveness Update: demand-driven idle-pausing 120 Hz Metal display link (0% idle CPU & zero background-tab wakeups), non-blocking File -> Open sheet with modal Metal pause, zero double-layout on maximized tab opens, modern Windows IFileOpenDialog with multi-select & long-path support, modal D3D11 render pause, and non-blocking DXGI frame-slot wait.",
-  "publishedAt": "2026-12-09T13:44:59-08:00"
+  "notes": "BoltPDF now counts installs and weekly use, so we can see how widely it is used. The Mac, Windows and Android apps send a random install number, the platform and the app version after an install, after an update and once in each week you use the app. Installs also send the system version, and updates also send the previous app version. File names and PDF contents are never sent. To switch this off, turn off \u201cShare install and usage counts\u201d: in the BoltPDF menu on Mac, in the Ctrl+K list on Windows, or on the start screen on Android. That also deletes the number from your device. The download page now counts visits, download clicks and copied install commands, without cookies. On Mac, the page-drawing code was also tidied up; pages should look the same as before.",
+  "publishedAt": "2026-12-10T13:46:45-08:00",
+  "statsUrl": "https://umami-production-aadd.up.railway.app/api/send",
+  "statsSite": "7ee7eb89-24f7-4c35-87d7-17e58c575337"
 }

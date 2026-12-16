@@ -1,14 +1,14 @@
 {
-  "version": "0.5.6",
-  "build": 318,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.6/ReallyFastPDF-0.5.6-win-x64.exe",
-  "zipUrl": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.6/ReallyFastPDF-0.5.6-win-x64.zip",
-  "sha256": "0dcb04dae543fb64c19a0a1af37423f3e55423536606b9c2534a9a24340b055d",
-  "zipSha256": "88ed92e163b523a8c595f18d2fb398853fb16e661075b97fc6250911e6731867",
+  "version": "0.5.7",
+  "build": 319,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.7/ReallyFastPDF-0.5.7-win-x64.exe",
+  "zipUrl": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.7/ReallyFastPDF-0.5.7-win-x64.zip",
+  "sha256": "5f417d19614e1589f5717c82de182886d1be1d55862df1f291b4cf1ba2346ad4",
+  "zipSha256": "f1bf5d89f9d529b30c7e81eb52678d6843857212b3a0cfcc3c509463477bb3ba",
   "size": 21603840,
-  "zipSize": 8870996,
-  "notes": "Folder Workspace polish (macOS & Windows): selectable per-book checkboxes with All / None and Shift-click range select to open chosen matching PDFs in tabs (append + dedupe, no arbitrary tab cap, plus right-click Close Other Tabs), clearer Search all PDFs inside cue on the Welcome Open Folder button, left-pinned sidebar & navigation buttons on unified toolbars, tighter toolbar/drawer spacing, and tabbed state indicators.",
-  "publishedAt": "2026-12-15T23:37:57-08:00",
+  "zipSize": 8871006,
+  "notes": "Multi-window & duplicate tabs on macOS: open the same PDF in multiple independent windows (\u2318N) or duplicate tabs (\u2325\u2318T) in both single-PDF windows and Folder Workspaces, right-click or \u2318/\u2325\u2318-click any Outline chapter to pop it into a duplicate tab or new window with shared search indexing, plus sharper ahead-of-scroll rendering while workers keep up.",
+  "publishedAt": "2026-12-16T08:42:03-08:00",
   "statsUrl": "https://umami-production-aadd.up.railway.app/api/send",
   "statsSite": "7ee7eb89-24f7-4c35-87d7-17e58c575337"
 }

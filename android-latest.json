@@ -1,11 +1,11 @@
 {
-  "versionCode": 318,
-  "versionName": "0.5.6",
-  "sha256": "8f0b2b6253e56b3fdd30034d07144d7590760b70e7310efa60f3d4191b9fa2d1",
+  "versionCode": 319,
+  "versionName": "0.5.7",
+  "sha256": "1d2cc02998d39419ffd4d44c0bb4885abfcc39d15423845ea36de98930dfc968",
   "size": 10220400,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.6/ReallyFastPDF-0.5.6-android-arm64.apk",
-  "notes": "Folder Workspace polish (macOS & Windows): selectable per-book checkboxes with All / None and Shift-click range select to open chosen matching PDFs in tabs (append + dedupe, no arbitrary tab cap, plus right-click Close Other Tabs), clearer Search all PDFs inside cue on the Welcome Open Folder button, left-pinned sidebar & navigation buttons on unified toolbars, tighter toolbar/drawer spacing, and tabbed state indicators.",
-  "publishedAt": "2026-12-15T23:37:57-08:00",
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.7/ReallyFastPDF-0.5.7-android-arm64.apk",
+  "notes": "Multi-window & duplicate tabs on macOS: open the same PDF in multiple independent windows (\u2318N) or duplicate tabs (\u2325\u2318T) in both single-PDF windows and Folder Workspaces, right-click or \u2318/\u2325\u2318-click any Outline chapter to pop it into a duplicate tab or new window with shared search indexing, plus sharper ahead-of-scroll rendering while workers keep up.",
+  "publishedAt": "2026-12-16T08:42:03-08:00",
   "statsUrl": "https://umami-production-aadd.up.railway.app/api/send",
   "statsSite": "7ee7eb89-24f7-4c35-87d7-17e58c575337"
 }

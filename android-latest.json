@@ -1,11 +1,11 @@
 {
-  "versionCode": 315,
-  "versionName": "0.5.3",
-  "sha256": "762262803f1f9aab04e351aa55749b49af25856f2ab3b2b755a99c8c196eb180",
-  "size": 10216052,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.3/BoltPDF-0.5.3-android-arm64.apk",
-  "notes": "Android: big books open much faster. A 98 MB book that took about 11 seconds to open for the first time now takes about half a second on an emulated phone. While a book opens you see a charging bolt with a percentage and the time left, and you can cancel. Updating takes one tap from the next update on: the button always gets the newest version, continues by itself after you allow installs, and Android no longer asks you to confirm. If the app closes during an update, open it again. The Mac and Windows apps are unchanged.",
-  "publishedAt": "2026-12-15T19:22:58-08:00",
+  "versionCode": 316,
+  "versionName": "0.5.4",
+  "sha256": "c965575a4642b2c72a51004fd7eb452df6da905874500b8f28a8d18c27996cb0",
+  "size": 10220380,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.4/ReallyFastPDF-0.5.4-android-arm64.apk",
+  "notes": "Folder Workspace & cross-PDF Ctrl+F (macOS & Windows): open an entire folder of PDFs in one searchable workspace with byte-weighted progress & ETA, live Files sidebar wavefront, Exact / All Words / Regex search, 1-click Open matching PDFs in tabs, automatic errata folder watching, and sub-100 ms warm reopens.",
+  "publishedAt": "2026-12-15T20:21:19-08:00",
   "statsUrl": "https://umami-production-aadd.up.railway.app/api/send",
   "statsSite": "7ee7eb89-24f7-4c35-87d7-17e58c575337"
 }

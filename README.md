@@ -1,11 +1,11 @@
-# BoltPDF Releases
+# ReallyFastPDF Releases
 
-Download the latest macOS, Windows & Android builds cleanly from the web page:
+ReallyFastPDF was called BoltPDF up to version 0.5.2. Download the latest macOS, Windows & Android builds cleanly from the web page:
 
-👉 **https://seconds-0.github.io/boltpdf-releases/**
+👉 **https://reallyfastpdf.com/**
 
-- **Latest version:** `v0.5.3` (build `315`)
-- **Release notes:** Android: big books open much faster. A 98 MB book that took about 11 seconds to open for the first time now takes about half a second on an emulated phone. While a book opens you see a charging bolt with a percentage and the time left, and you can cancel. Updating takes one tap from the next update on: the button always gets the newest version, continues by itself after you allow installs, and Android no longer asks you to confirm. If the app closes during an update, open it again. The Mac and Windows apps are unchanged.
+- **Latest version:** `v0.5.4` (build `316`)
+- **Release notes:** Folder Workspace & cross-PDF Ctrl+F (macOS & Windows): open an entire folder of PDFs in one searchable workspace with byte-weighted progress & ETA, live Files sidebar wavefront, Exact / All Words / Regex search, 1-click Open matching PDFs in tabs, automatic errata folder watching, and sub-100 ms warm reopens.
 - **macOS auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/latest.json`
 - **Windows auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/win-latest.json`
 - **Android auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/android-latest.json`
@@ -19,9 +19,9 @@ curl -fsSL https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/ins
 ## Homebrew (macOS)
 
 ```sh
-brew tap seconds-0/boltpdf-releases https://github.com/seconds-0/boltpdf-releases && brew install --cask boltpdf
+brew tap seconds-0/boltpdf-releases https://github.com/seconds-0/boltpdf-releases && brew install --cask reallyfastpdf
 ```
 
 ## Chrome Extension
 
-Download `BoltPDF-chrome-ext.zip` from the [latest release](https://github.com/seconds-0/boltpdf-releases/releases/latest), unzip it into a folder you will keep, then open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and pick that folder.
+Download `ReallyFastPDF-chrome-ext.zip` from the [latest release](https://github.com/seconds-0/boltpdf-releases/releases/latest), unzip it into a folder you will keep, then open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and pick that folder.

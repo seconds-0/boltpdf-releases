@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BoltPDF — The Fastest PDF Viewer in the World</title>
+  <title>ReallyFastPDF — The Fastest PDF Viewer in the World</title>
   <style>
     :root {
       --bg: #0c0c0c;
@@ -59,6 +59,7 @@
       font: 500 11.5px/1 "SF Mono", ui-monospace, Menlo, monospace;
       letter-spacing: 0.06em; text-transform: uppercase;
     }
+    .formerly { color: var(--ink-2); font-size: 13.5px; line-height: 1.5; margin: 14px auto 0; max-width: 560px; }
 
     /* ── Superhero Performance Banner (above preview, 2x display scale) ─────── */
     .super-perf {
@@ -305,7 +306,9 @@
       .detail-block { padding: 20px; }
       .bench-table { font-size: 12px; }
       .bench-table th, .bench-table td { padding: 9px 6px; }
+      .bench-table th { font-size: 10px; letter-spacing: 0.04em; }
       .bench-table td.bolt, .bench-table td.mult { font-size: 11.5px; }
+      .bench-table td.mult { white-space: normal; }
     }
   </style>
 </head>
@@ -317,10 +320,11 @@
           <path d="M13.5 2L4.5 13.2H11.4L10.3 22L19.5 10.6H12.6L13.5 2Z" fill="#FF4D00"/>
         </svg>
       </div>
-      <h1>BoltPDF</h1>
+      <h1>ReallyFastPDF</h1>
       <p class="hero-sub">The fastest PDF viewer in the world.</p>
       <p class="tagline">Instant, native 120 Hz Metal, Direct3D 11 &amp; ARM64 PDF reader built for giant illustrated books.</p>
-      <div class="ver-meta">v0.5.3 · Updated December 15, 2026</div>
+      <div class="ver-meta">v0.5.4 · Updated December 15, 2026</div>
+      <p class="formerly">Formerly BoltPDF. Installed copies update as usual and keep your books and settings.</p>
     </header>
 
     <section class="super-perf" aria-label="Performance highlights">
@@ -343,7 +347,7 @@
         <div class="super-tile">
           <div class="super-val"><span class="accent">26</span><span class="super-unit">ms</span></div>
           <div class="super-label">Warm Book Reopen</div>
-          <div class="super-sub">3× faster than Preview on a 101 MB book · 5.2 MB Mac app · 0% idle CPU</div>
+          <div class="super-sub">3× faster than Preview on a 101 MB book · 5.6 MB Mac app · 0% idle CPU</div>
         </div>
       </div>
       <div class="super-foot">Measured on Apple M4 Pro on the same 101 MB, 450-page illustrated rulebook (144 dpi) &amp; 156-page scan book (72 dpi) vs. Apple PDFKit (Preview), Chrome PDFium, and stock MuPDF 1.28.3.</div>
@@ -351,7 +355,7 @@
 
     <div class="shot">
       <img src="assets/boltpdf-hero-dark.png" width="2000" height="1312" loading="eager" decoding="async"
-           alt="BoltPDF in dark mode showing an illustrated two-page book spread">
+           alt="ReallyFastPDF in dark mode showing an illustrated two-page book spread">
     </div>
 
     <div class="layout">
@@ -359,14 +363,14 @@
         <section class="detail-block">
           <div class="section-eyebrow">Performance &amp; Architecture</div>
           <h2>Engineered like a game engine for 500-page books.</h2>
-          <p class="detail-lead">Most PDF viewers rasterize pages lazily on a single thread and flash white whenever you scrub. BoltPDF pairs a lock-free pure-Rust PDF rasterizer with a 120 Hz Metal / Direct3D 11 tile pyramid and a full-hash validated disk cache.</p>
+          <p class="detail-lead">Most PDF viewers rasterize pages lazily on a single thread and flash white whenever you scrub. ReallyFastPDF pairs a lock-free pure-Rust PDF rasterizer with a 120 Hz Metal / Direct3D 11 tile pyramid and a full-hash validated disk cache.</p>
 
           <div class="bench-wrap">
             <table class="bench-table">
               <thead>
                 <tr>
                   <th>Benchmark</th>
-                  <th>BoltPDF</th>
+                  <th>Really<wbr>Fast<wbr>PDF</th>
                   <th>Baseline</th>
                   <th>Speedup</th>
                 </tr>
@@ -466,21 +470,21 @@
         </section>
 
         <section class="detail-block">
-          <div class="section-eyebrow">Release Notes · v0.5.3</div>
-          <div class="notes-body" style="margin-top:10px">Android: big books open much faster. A 98 MB book that took about 11 seconds to open for the first time now takes about half a second on an emulated phone. While a book opens you see a charging bolt with a percentage and the time left, and you can cancel. Updating takes one tap from the next update on: the button always gets the newest version, continues by itself after you allow installs, and Android no longer asks you to confirm. If the app closes during an update, open it again. The Mac and Windows apps are unchanged.</div>
+          <div class="section-eyebrow">Release Notes · v0.5.4</div>
+          <div class="notes-body" style="margin-top:10px">Folder Workspace &amp; cross-PDF Ctrl+F (macOS &amp; Windows): open an entire folder of PDFs in one searchable workspace with byte-weighted progress &amp; ETA, live Files sidebar wavefront, Exact / All Words / Regex search, 1-click Open matching PDFs in tabs, automatic errata folder watching, and sub-100 ms warm reopens.</div>
           <div class="sha">
-            macOS zip SHA-256: 8270ce1032d7e2f778100641b4b02d055ae9393b7eb5f6d8d64f24e752386247<br>
-            Windows exe SHA-256: 16c0e097ffdac7580c06daf800fb1abdb873aa10c9a1b5bffff6e0d52bea1e10<br>
-            Android apk SHA-256: 762262803f1f9aab04e351aa55749b49af25856f2ab3b2b755a99c8c196eb180
-            <br>Chrome extension zip SHA-256: bc4573b66006cb00563d3ccd1fd93593f25382a91d94190f6d1a9e7090d10975
+            macOS zip SHA-256: 5b5715729cbae66ba57eb97f1a271863b06e362238e1c2ebd5752c8487858051<br>
+            Windows exe SHA-256: 8b09be95b431d0885b21f93ecf1910aa1b3a053322b105e39f6f2cc3f2d70cf8<br>
+            Android apk SHA-256: c965575a4642b2c72a51004fd7eb452df6da905874500b8f28a8d18c27996cb0
+            <br>Chrome extension zip SHA-256: ea8e8389d233056f952c3931e2d11271b8662f7562bfb786ff183205ed78b3ad
           </div>
         </section>
       </main>
 
       <aside class="dl-rail" aria-label="Downloads">
         <div class="rail-head">
-          <div class="section-eyebrow">Download BoltPDF</div>
-          <div class="rail-ver">v0.5.3</div>
+          <div class="section-eyebrow">Download ReallyFastPDF</div>
+          <div class="rail-ver">v0.5.4</div>
         </div>
 
         <div class="dl-card dl-card-primary">
@@ -488,25 +492,25 @@
             <div class="plat">macOS</div>
             <div class="meta">Apple Silicon · macOS 15+</div>
           </div>
-          <a class="btn btn-primary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.2/BoltPDF-0.5.2-mac-arm64.dmg" data-dl-platform="mac" data-dl-format="dmg" data-dl-version="0.5.2">
-            Download BoltPDF v0.5.2 for Mac
-            <span class="btn-sub">5.2 MB .dmg</span>
+          <a class="btn btn-primary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.4/ReallyFastPDF-0.5.4-mac-arm64.dmg" data-dl-platform="mac" data-dl-format="dmg" data-dl-version="0.5.4">
+            Download ReallyFastPDF v0.5.4 for Mac
+            <span class="btn-sub">5.6 MB .dmg</span>
           </a>
           
         <div class="brew-box">
           <div class="brew-label">Homebrew</div>
           <div class="cmd-row">
-            <code id="brew-cmd">brew tap seconds-0/boltpdf-releases https://github.com/seconds-0/boltpdf-releases &amp;&amp; brew install --cask boltpdf</code>
+            <code id="brew-cmd">brew tap seconds-0/boltpdf-releases https://github.com/seconds-0/boltpdf-releases &amp;&amp; brew install --cask reallyfastpdf</code>
             <button class="copy-btn" data-method="homebrew" onclick="copyCmd('brew-cmd', this)">Copy</button>
           </div>
-          <div class="hint-foot">Upgrade later with <code>brew upgrade --cask boltpdf</code>. First launch still needs Open Anyway.</div>
+          <div class="hint-foot">Upgrade later with <code>brew upgrade --cask reallyfastpdf</code>. First launch still needs Open Anyway.</div>
         </div>
           
         <details class="dl-details">
           <summary>First launch on macOS (preview build)</summary>
           <ol class="steps">
-            <li>Open the <code>.dmg</code> and drag <strong>BoltPDF</strong> into <strong>Applications</strong>.</li>
-            <li>Launch BoltPDF once. If macOS says the developer cannot be verified, open <strong>System Settings → Privacy &amp; Security</strong> and click <strong>Open Anyway</strong>.</li>
+            <li>Open the <code>.dmg</code> and drag <strong>ReallyFastPDF</strong> into <strong>Applications</strong>.</li>
+            <li>Launch ReallyFastPDF once. If macOS says the developer cannot be verified, open <strong>System Settings → Privacy &amp; Security</strong> and click <strong>Open Anyway</strong>.</li>
           </ol>
           <div class="cli-label">Or 1-line instant install (skips Gatekeeper):</div>
           <div class="cmd-row">
@@ -521,16 +525,16 @@
           <div class="plat">Windows</div>
           <div class="meta">x64 · D3D11 + D2D · Win 10/11</div>
         </div>
-        <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.2/BoltPDF-0.5.2-win-x64.exe" data-dl-platform="windows" data-dl-format="exe" data-dl-version="0.5.2">
-          Download BoltPDF v0.5.2 for Windows
-          <span class="btn-sub">20.3 MB .exe</span>
+        <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.4/ReallyFastPDF-0.5.4-win-x64.exe" data-dl-platform="windows" data-dl-format="exe" data-dl-version="0.5.4">
+          Download ReallyFastPDF v0.5.4 for Windows
+          <span class="btn-sub">20.6 MB .exe</span>
         </a>
         <details class="dl-details">
           <summary>Portable install &amp; SmartScreen note</summary>
           <ol class="steps">
-            <li>Run <code>BoltPDF-0.5.2-win-x64.exe</code> from any user folder — no installer, admin rights, or extra DLLs needed.</li>
+            <li>Run <code>ReallyFastPDF-0.5.4-win-x64.exe</code> from any user folder — no installer, admin rights, or extra DLLs needed.</li>
             <li><strong>First launch only:</strong> if SmartScreen says "Unknown publisher", click <strong>More info → Run anyway</strong>.</li>
-            <li>Prefer a zip? <a href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.2/BoltPDF-0.5.2-win-x64.zip" data-dl-platform="windows" data-dl-format="zip" data-dl-version="0.5.2">Download .zip</a></li>
+            <li>Prefer a zip? <a href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.4/ReallyFastPDF-0.5.4-win-x64.zip" data-dl-platform="windows" data-dl-format="zip" data-dl-version="0.5.4">Download .zip</a></li>
           </ol>
         </details>
       </div>
@@ -540,8 +544,8 @@
             <div class="plat">Android</div>
             <div class="meta">ARM64 · Android 11+</div>
           </div>
-          <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.3/BoltPDF-0.5.3-android-arm64.apk" data-dl-platform="android" data-dl-format="apk" data-dl-version="0.5.3">
-            Download BoltPDF v0.5.3 for Android
+          <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.4/ReallyFastPDF-0.5.4-android-arm64.apk" data-dl-platform="android" data-dl-format="apk" data-dl-version="0.5.4">
+            Download ReallyFastPDF v0.5.4 for Android
             <span class="btn-sub">9.7 MB .apk</span>
           </a>
         </div>
@@ -551,14 +555,14 @@
           <div class="plat">Chrome Extension</div>
           <div class="meta">Chrome 128+ · browser handoff</div>
         </div>
-        <a class="btn btn-secondary" id="chrome-ext-link" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.3/BoltPDF-chrome-ext.zip" data-dl-platform="chrome" data-dl-format="zip" data-dl-version="0.5.3">
+        <a class="btn btn-secondary" id="chrome-ext-link" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.4/ReallyFastPDF-chrome-ext.zip" data-dl-platform="chrome" data-dl-format="zip" data-dl-version="0.5.4">
           Download for Chrome
           <span class="btn-sub">4.6 MB .zip</span>
         </a>
         <details class="dl-details">
           <summary>Install in two steps (Load unpacked)</summary>
           <ol class="steps">
-            <li>Unzip <code>BoltPDF-chrome-ext.zip</code> into a folder you will keep.</li>
+            <li>Unzip <code>ReallyFastPDF-chrome-ext.zip</code> into a folder you will keep.</li>
             <li>Open <code>chrome://extensions</code>, enable <strong>Developer mode</strong>, click <strong>Load unpacked</strong> and select that folder.</li>
           </ol>
         </details>
@@ -585,7 +589,7 @@
     }
 
     (function () {
-      var cfg = {"host": "seconds-0.github.io", "src": "https://umami-production-aadd.up.railway.app/u.js", "website": "e2cd4078-1261-41a7-88bc-9e21f83a07ac"};
+      var cfg = {"host": "reallyfastpdf.com", "src": "https://umami-production-aadd.up.railway.app/u.js", "website": "e2cd4078-1261-41a7-88bc-9e21f83a07ac"};
       if (location.hostname !== cfg.host) return;
       var waiting = [];
       function send(e) {

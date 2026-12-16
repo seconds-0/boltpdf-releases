@@ -1,8 +1,8 @@
 cask "reallyfastpdf" do
-  version "0.5.4"
-  sha256 "289470ceba95706680067edc683695cf34cfe83ab79a882c7bcd0ba2a7ac1312"
+  version "0.5.6"
+  sha256 "835c5a79964c4e729c61bed976ece45d36a9d1ed33b4901bc2f18fe3fbdaec70"
 
-  url "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.4/ReallyFastPDF-0.5.4-mac-arm64.dmg"
+  url "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.6/ReallyFastPDF-0.5.6-mac-arm64.dmg"
   name "ReallyFastPDF"
   desc "Fast native PDF reader for large illustrated documents"
   homepage "https://reallyfastpdf.com/"

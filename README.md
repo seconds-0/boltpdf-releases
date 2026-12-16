@@ -4,8 +4,8 @@ Download the latest macOS, Windows & Android builds cleanly from the web page:
 
 👉 **https://reallyfastpdf.com/**
 
-- **Latest version:** `v0.5.9` (build `321`)
-- **Release notes:** macOS: Butter-smooth 120 Hz scrolling with single-pass soft-to-sharp GPU crossfades, critically-damped mouse wheel & keyboard glide, elastic edge rubber-banding, smooth scrubber with overlay scrollbar thumb, settled Retina pixel snapping, and build commit SHA in About & Diagnostics.
+- **Latest version:** `v0.5.10` (build `322`)
+- **Release notes:** Fixes updating on Macs that have version 0.5.2 or older. New installs are named ReallyFastPDF.app. If yours is still called BoltPDF.app, it takes the new name with the next update after this one. Your books, bookmarks, notes and settings stay as they are. Includes the smoother scrolling from 0.5.9.
 - **macOS auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/latest.json`
 - **Windows auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/win-latest.json`
 - **Android auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/android-latest.json`

@@ -1,0 +1,15 @@
+{
+  "version": "0.5.10",
+  "build": 322,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.10/ReallyFastPDF-0.5.10-mac-arm64.zip",
+  "dmgUrl": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.10/ReallyFastPDF-0.5.10-mac-arm64.dmg",
+  "sha256": "eb77b15b8c66242390dd34d6a09d0473a3a399e06fa2a5d9e03623f8e7ee3d7c",
+  "dmgSha256": "b5edbf913c42e0df0385e083f8f28cafdb71d06a793737656110cf80cfc7c6da",
+  "size": 5530083,
+  "dmgSize": 6037231,
+  "notarized": false,
+  "notes": "Fixes updating on Macs that have version 0.5.2 or older. New installs are named ReallyFastPDF.app. If yours is still called BoltPDF.app, it takes the new name with the next update after this one. Your books, bookmarks, notes and settings stay as they are. Includes the smoother scrolling from 0.5.9.",
+  "publishedAt": "2026-12-16T12:54:18-08:00",
+  "statsUrl": "https://umami-production-aadd.up.railway.app/api/send",
+  "statsSite": "7ee7eb89-24f7-4c35-87d7-17e58c575337"
+}

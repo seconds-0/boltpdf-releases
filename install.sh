@@ -2,7 +2,7 @@
 # ReallyFastPDF for macOS (Apple Silicon, macOS 15+) installer.
 set -eu
 
-FEED_URL="https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/latest.json"
+FEED_URL="https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/mac-v2-latest.json"
 APP_DEST="/Applications/ReallyFastPDF.app"
 LEGACY_DEST="/Applications/BoltPDF.app"
 

@@ -4,8 +4,8 @@ Download the latest macOS, Windows & Android builds cleanly from the web page:
 
 👉 **https://reallyfastpdf.com/**
 
-- **Latest version:** `v0.5.8` (build `320`)
-- **Release notes:** macOS: In-window Split View up to 4 panes (2x2 Quad Grid & 4 Columns) in both single-PDF windows and Folder Workspaces, Window > Tile Windows Side-by-Side, full right-click context menus across all views, and smarter Files sidebar Open in New Tab.
+- **Latest version:** `v0.5.9` (build `321`)
+- **Release notes:** macOS: Butter-smooth 120 Hz scrolling with single-pass soft-to-sharp GPU crossfades, critically-damped mouse wheel & keyboard glide, elastic edge rubber-banding, smooth scrubber with overlay scrollbar thumb, settled Retina pixel snapping, and build commit SHA in About & Diagnostics.
 - **macOS auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/latest.json`
 - **Windows auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/win-latest.json`
 - **Android auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/android-latest.json`

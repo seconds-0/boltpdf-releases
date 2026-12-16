@@ -4,8 +4,8 @@ Download the latest macOS, Windows & Android builds cleanly from the web page:
 
 👉 **https://reallyfastpdf.com/**
 
-- **Latest version:** `v0.5.7` (build `319`)
-- **Release notes:** Multi-window & duplicate tabs on macOS: open the same PDF in multiple independent windows (⌘N) or duplicate tabs (⌥⌘T) in both single-PDF windows and Folder Workspaces, right-click or ⌘/⌥⌘-click any Outline chapter to pop it into a duplicate tab or new window with shared search indexing, plus sharper ahead-of-scroll rendering while workers keep up.
+- **Latest version:** `v0.5.8` (build `320`)
+- **Release notes:** macOS: In-window Split View up to 4 panes (2x2 Quad Grid & 4 Columns) in both single-PDF windows and Folder Workspaces, Window > Tile Windows Side-by-Side, full right-click context menus across all views, and smarter Files sidebar Open in New Tab.
 - **macOS auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/latest.json`
 - **Windows auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/win-latest.json`
 - **Android auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/android-latest.json`

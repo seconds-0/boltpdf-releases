@@ -1,11 +1,11 @@
 # ReallyFastPDF Releases
 
-ReallyFastPDF was called BoltPDF up to version 0.5.2. Download the latest macOS, Windows & Android builds cleanly from the web page:
+Download the latest macOS, Windows & Android builds cleanly from the web page:
 
 👉 **https://reallyfastpdf.com/**
 
 - **Latest version:** `v0.5.5` (build `317`)
-- **Release notes:** BoltPDF is now called ReallyFastPDF. It is the same app under a new name: your books, bookmarks, notes and settings stay as they are. The icon now says RF PDF, because the full name does not fit under it. The new home is https://reallyfastpdf.com.
+- **Release notes:** The Android icon now says RF PDF, because the full name does not fit under it.
 - **macOS auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/latest.json`
 - **Windows auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/win-latest.json`
 - **Android auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/android-latest.json`

@@ -113,11 +113,19 @@
 
     /* ── Product Hero Screenshot ────────────────────────────────────────────── */
     .shot { margin: 0 auto 44px; }
-    .shot img {
+    .shot img, .shot video {
       display: block; width: 100%; max-width: 100%; height: auto;
       border-radius: 14px; border: 1px solid var(--line-strong);
       box-shadow: 0 28px 72px rgba(0,0,0,0.65), 0 0 0 1px rgba(255,255,255,0.03);
     }
+    .clip img, .clip video { aspect-ratio: 1600 / 1078; object-fit: cover; object-position: right; }
+    .clip img { display: none; }
+    .clip figcaption {
+      margin-top: 20px; text-align: center; text-wrap: balance;
+      font-size: clamp(20px, 2.8vw, 30px); font-weight: 800; letter-spacing: -0.02em; line-height: 1.2;
+    }
+    @media (max-width: 600px) { .clip img, .clip video { aspect-ratio: 720 / 994; } }
+    @media (prefers-reduced-motion: reduce) { .clip video { display: none; } .clip img { display: block; } }
 
     /* ── Main 2-Column Layout: Details Left, Sticky Downloads Right ─────────── */
     .layout {
@@ -322,7 +330,7 @@
       <h1>ReallyFastPDF</h1>
       <p class="hero-sub">The fastest PDF viewer in the world.</p>
       <p class="tagline">Instant, native 120 Hz Metal, Direct3D 11 &amp; ARM64 PDF reader built for giant illustrated books.</p>
-      <div class="ver-meta">v0.5.10 · Updated December 16, 2026</div>
+      <div class="ver-meta">v0.5.11 · Updated December 19, 2026</div>
     </header>
 
     <section class="super-perf" aria-label="Performance highlights">
@@ -345,16 +353,20 @@
         <div class="super-tile">
           <div class="super-val"><span class="accent">26</span><span class="super-unit">ms</span></div>
           <div class="super-label">Warm Book Reopen</div>
-          <div class="super-sub">3× faster than Preview on a 101 MB book · 5.8 MB Mac app · 0% idle CPU</div>
+          <div class="super-sub">3× faster than Preview on a 101 MB book · 6.6 MB Mac app · 0% idle CPU</div>
         </div>
       </div>
       <div class="super-foot">Measured on Apple M4 Pro on the same 101 MB, 450-page illustrated rulebook (144 dpi) &amp; 156-page scan book (72 dpi) vs. Apple PDFKit (Preview), Chrome PDFium, and stock MuPDF 1.28.3.</div>
     </section>
 
-    <div class="shot">
-      <img src="assets/boltpdf-hero-dark.png" width="2000" height="1312" loading="eager" decoding="async"
-           alt="ReallyFastPDF in dark mode showing an illustrated two-page book spread">
-    </div>
+    <figure class="shot clip">
+      <video autoplay muted loop playsinline preload="auto" poster="assets/search-75-pdfs.jpg" aria-label="ReallyFastPDF searching a folder of 75 PDFs for Enceladus while it is typed, then opening the page it is on">
+        <source src="assets/search-75-pdfs-phone.mp4" type="video/mp4" media="(max-width: 600px)">
+        <source src="assets/search-75-pdfs.mp4" type="video/mp4">
+      </video>
+      <img src="assets/search-75-pdfs.jpg" loading="lazy" decoding="async" alt="ReallyFastPDF searching a folder of 75 PDFs for Enceladus while it is typed, then opening the page it is on">
+      <figcaption>75 PDFs. 6,980 pages. Found in 0.15 seconds.</figcaption>
+    </figure>
 
     <div class="layout">
       <main class="main-col">
@@ -468,13 +480,13 @@
         </section>
 
         <section class="detail-block">
-          <div class="section-eyebrow">Release Notes · v0.5.10</div>
-          <div class="notes-body" style="margin-top:10px">Fixes updating on Macs that have version 0.5.2 or older. New installs are named ReallyFastPDF.app. If yours is still called BoltPDF.app, it takes the new name with the next update after this one. Your books, bookmarks, notes and settings stay as they are. Includes the smoother scrolling from 0.5.9.</div>
+          <div class="section-eyebrow">Release Notes · v0.5.11</div>
+          <div class="notes-body" style="margin-top:10px">Mac: your windows, tabs and split panes come back when you reopen the app. A PDF changed by another program updates in place, on the same page. Unsaved edits are kept if the app quits or crashes, and can be applied to a newer version of the file. Copy works across pages and columns, as a table, or by dragging a box, and Look Up works. Night mode can keep pictures in their own colours, and there is a sepia tint. VoiceOver can read the page. Two-page view follows right-to-left books. Saving a copy is safer and never writes over the original. Folder search no longer loses letters while you type. Windows: your last session comes back, and a changed PDF updates in place. Split view panes work on their own. Search by phrase, by all words or by pattern. Copy across pages, by box or as a table. Night mode can keep photos in colour, with a sepia tint. Screen readers can read the page. Saved copies are checked before and after they are written. Android: search uses less memory on large books. Copied text comes out as clean paragraphs and can be sent to other apps. TalkBack can read the page. Two-page view follows the book&#x27;s reading direction. Signed and filled copies are checked before you save them.</div>
           <div class="sha">
-            macOS zip SHA-256: eb77b15b8c66242390dd34d6a09d0473a3a399e06fa2a5d9e03623f8e7ee3d7c<br>
-            Windows exe SHA-256: 5f417d19614e1589f5717c82de182886d1be1d55862df1f291b4cf1ba2346ad4<br>
-            Android apk SHA-256: 1d2cc02998d39419ffd4d44c0bb4885abfcc39d15423845ea36de98930dfc968
-            <br>Chrome extension zip SHA-256: ea8e8389d233056f952c3931e2d11271b8662f7562bfb786ff183205ed78b3ad
+            macOS zip SHA-256: 91cc9137ed930e49b04af352778f401999f44045d1bfda6a98af5a9f893e4154<br>
+            Windows exe SHA-256: 9d4fc212c35a52858c9c50d5ff3dfb71a1d5b21a4bb5119d6d60845a13236eff<br>
+            Android apk SHA-256: 04bb1682831828705d1ab82dabbeccc39061465c65b65dd94ae6222abd53331b
+            <br>Chrome extension zip SHA-256: 2076476462b6f59b86bc35ed7f8719231dd77dac58e0aa3d4cf7893e7fd8a00f
           </div>
         </section>
       </main>
@@ -482,7 +494,7 @@
       <aside class="dl-rail" aria-label="Downloads">
         <div class="rail-head">
           <div class="section-eyebrow">Download ReallyFastPDF</div>
-          <div class="rail-ver">v0.5.10</div>
+          <div class="rail-ver">v0.5.11</div>
         </div>
 
         <div class="dl-card dl-card-primary">
@@ -490,9 +502,9 @@
             <div class="plat">macOS</div>
             <div class="meta">Apple Silicon · macOS 15+</div>
           </div>
-          <a class="btn btn-primary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.10/ReallyFastPDF-0.5.10-mac-arm64.dmg" data-dl-platform="mac" data-dl-format="dmg" data-dl-version="0.5.10">
-            Download ReallyFastPDF v0.5.10 for Mac
-            <span class="btn-sub">5.8 MB .dmg</span>
+          <a class="btn btn-primary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.11/ReallyFastPDF-0.5.11-mac-arm64.dmg" data-dl-platform="mac" data-dl-format="dmg" data-dl-version="0.5.11">
+            Download ReallyFastPDF v0.5.11 for Mac
+            <span class="btn-sub">6.6 MB .dmg</span>
           </a>
           
         <div class="brew-box">
@@ -523,16 +535,16 @@
           <div class="plat">Windows</div>
           <div class="meta">x64 · D3D11 + D2D · Win 10/11</div>
         </div>
-        <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.7/ReallyFastPDF-0.5.7-win-x64.exe" data-dl-platform="windows" data-dl-format="exe" data-dl-version="0.5.7">
-          Download ReallyFastPDF v0.5.7 for Windows
-          <span class="btn-sub">20.6 MB .exe</span>
+        <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.11/ReallyFastPDF-0.5.11-win-x64.exe" data-dl-platform="windows" data-dl-format="exe" data-dl-version="0.5.11">
+          Download ReallyFastPDF v0.5.11 for Windows
+          <span class="btn-sub">22.0 MB .exe</span>
         </a>
         <details class="dl-details">
           <summary>Portable install &amp; SmartScreen note</summary>
           <ol class="steps">
-            <li>Run <code>ReallyFastPDF-0.5.7-win-x64.exe</code> from any user folder — no installer, admin rights, or extra DLLs needed.</li>
+            <li>Run <code>ReallyFastPDF-0.5.11-win-x64.exe</code> from any user folder — no installer, admin rights, or extra DLLs needed.</li>
             <li><strong>First launch only:</strong> if SmartScreen says "Unknown publisher", click <strong>More info → Run anyway</strong>.</li>
-            <li>Prefer a zip? <a href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.7/ReallyFastPDF-0.5.7-win-x64.zip" data-dl-platform="windows" data-dl-format="zip" data-dl-version="0.5.7">Download .zip</a></li>
+            <li>Prefer a zip? <a href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.11/ReallyFastPDF-0.5.11-win-x64.zip" data-dl-platform="windows" data-dl-format="zip" data-dl-version="0.5.11">Download .zip</a></li>
           </ol>
         </details>
       </div>
@@ -542,9 +554,9 @@
             <div class="plat">Android</div>
             <div class="meta">ARM64 · Android 11+</div>
           </div>
-          <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.7/ReallyFastPDF-0.5.7-android-arm64.apk" data-dl-platform="android" data-dl-format="apk" data-dl-version="0.5.7">
-            Download ReallyFastPDF v0.5.7 for Android
-            <span class="btn-sub">9.7 MB .apk</span>
+          <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.11/ReallyFastPDF-0.5.11-android-arm64.apk" data-dl-platform="android" data-dl-format="apk" data-dl-version="0.5.11">
+            Download ReallyFastPDF v0.5.11 for Android
+            <span class="btn-sub">10.6 MB .apk</span>
           </a>
         </div>
         
@@ -553,7 +565,7 @@
           <div class="plat">Chrome Extension</div>
           <div class="meta">Chrome 128+ · browser handoff</div>
         </div>
-        <a class="btn btn-secondary" id="chrome-ext-link" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.10/ReallyFastPDF-chrome-ext.zip" data-dl-platform="chrome" data-dl-format="zip" data-dl-version="0.5.10">
+        <a class="btn btn-secondary" id="chrome-ext-link" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.11/ReallyFastPDF-chrome-ext.zip" data-dl-platform="chrome" data-dl-format="zip" data-dl-version="0.5.11">
           Download for Chrome
           <span class="btn-sub">4.6 MB .zip</span>
         </a>

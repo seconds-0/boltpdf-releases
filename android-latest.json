@@ -1,11 +1,11 @@
 {
-  "versionCode": 319,
-  "versionName": "0.5.7",
-  "sha256": "1d2cc02998d39419ffd4d44c0bb4885abfcc39d15423845ea36de98930dfc968",
-  "size": 10220400,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.7/ReallyFastPDF-0.5.7-android-arm64.apk",
-  "notes": "Multi-window & duplicate tabs on macOS: open the same PDF in multiple independent windows (\u2318N) or duplicate tabs (\u2325\u2318T) in both single-PDF windows and Folder Workspaces, right-click or \u2318/\u2325\u2318-click any Outline chapter to pop it into a duplicate tab or new window with shared search indexing, plus sharper ahead-of-scroll rendering while workers keep up.",
-  "publishedAt": "2026-12-16T08:42:03-08:00",
+  "versionCode": 323,
+  "versionName": "0.5.11",
+  "sha256": "04bb1682831828705d1ab82dabbeccc39061465c65b65dd94ae6222abd53331b",
+  "size": 11102196,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.11/ReallyFastPDF-0.5.11-android-arm64.apk",
+  "notes": "Mac: your windows, tabs and split panes come back when you reopen the app. A PDF changed by another program updates in place, on the same page. Unsaved edits are kept if the app quits or crashes, and can be applied to a newer version of the file. Copy works across pages and columns, as a table, or by dragging a box, and Look Up works. Night mode can keep pictures in their own colours, and there is a sepia tint. VoiceOver can read the page. Two-page view follows right-to-left books. Saving a copy is safer and never writes over the original. Folder search no longer loses letters while you type. Windows: your last session comes back, and a changed PDF updates in place. Split view panes work on their own. Search by phrase, by all words or by pattern. Copy across pages, by box or as a table. Night mode can keep photos in colour, with a sepia tint. Screen readers can read the page. Saved copies are checked before and after they are written. Android: search uses less memory on large books. Copied text comes out as clean paragraphs and can be sent to other apps. TalkBack can read the page. Two-page view follows the book's reading direction. Signed and filled copies are checked before you save them.",
+  "publishedAt": "2026-12-19T22:43:30-08:00",
   "statsUrl": "https://umami-production-aadd.up.railway.app/api/send",
   "statsSite": "7ee7eb89-24f7-4c35-87d7-17e58c575337"
 }

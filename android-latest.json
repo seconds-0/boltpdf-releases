@@ -1,11 +1,11 @@
 {
-  "versionCode": 324,
-  "versionName": "0.5.12",
-  "sha256": "9ef4884d6318c0cc42a6c6fdd0f7476730495c61eaaefe2d03bc054202ecc830",
-  "size": 11124580,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.12/ReallyFastPDF-0.5.12-android-arm64.apk",
-  "notes": "Windows: the search and bookmark filter fields now look and act like fields you can click, Ctrl+F jumps to search, the middle button drags the page or starts autoscroll, edits you keep can be saved after the file changes on disk, and shutdown and updates are steadier. Mac: restoring many tabs opens them only when you look at them, using much less memory; Reopen Last Session; middle-button drag; night mode leaves see-through images alone. Android: Sign & Fill drafts survive restarts, and Ctrl+F on a keyboard opens search. All: pinch zoom no longer drifts.",
-  "publishedAt": "2026-12-21T13:45:37-08:00",
+  "versionCode": 325,
+  "versionName": "0.5.13",
+  "sha256": "3c0111150fc1cd33e1ef78972e2f169dce5c04c5587e01de2ccfec139fc4ee9a",
+  "size": 12058844,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.13/ReallyFastPDF-0.5.13-android-arm64.apk",
+  "notes": "Windows: Alt+Left and Alt+Right go back and forward, and Ctrl+V, Ctrl+C and Ctrl+X work in the search, filter and page fields. Tabs close and the app starts without waiting for a network drive that has stopped answering. The page comes back after the graphics driver restarts. Android: Alt+Left and Alt+Right on a keyboard go back and forward, and the first shortcut after opening another book is no longer lost.",
+  "publishedAt": "2026-12-23T16:58:53-08:00",
   "statsUrl": "https://umami-production-aadd.up.railway.app/api/send",
   "statsSite": "7ee7eb89-24f7-4c35-87d7-17e58c575337"
 }

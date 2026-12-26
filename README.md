@@ -4,8 +4,8 @@ Download the latest macOS, Windows & Android builds cleanly from the web page:
 
 👉 **https://reallyfastpdf.com/**
 
-- **Latest version:** `v0.5.13` (build `325`)
-- **Release notes:** Windows: Alt+Left and Alt+Right go back and forward, and Ctrl+V, Ctrl+C and Ctrl+X work in the search, filter and page fields. Tabs close and the app starts without waiting for a network drive that has stopped answering. The page comes back after the graphics driver restarts. Android: Alt+Left and Alt+Right on a keyboard go back and forward, and the first shortcut after opening another book is no longer lost.
+- **Latest version:** `v0.5.14` (build `326`)
+- **Release notes:** Pure-Blood ReallyFastPDF (macOS): 100% Blood engine & native 5.3 MB Metal app (57/57 faster than Rust Hayro, 0 blank frames), 793 KB Pure-Blood Chrome bridge, live PDF editor with drawn Signature Pad & vault, inline notes/forms, Smart Night Mode preserving images, and local Apple Vision OCR.
 - **macOS auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/latest.json`
 - **Windows auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/win-latest.json`
 - **Android auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/android-latest.json`

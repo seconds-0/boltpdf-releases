@@ -1,11 +1,11 @@
 {
-  "versionCode": 327,
-  "versionName": "0.5.15",
-  "sha256": "fa01e895e3a562d470d7a631531b3091914d14e546140b512b4a4d634c737e91",
-  "size": 6915840,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.15/ReallyFastPDF-0.5.15-android-arm64.apk",
-  "notes": "Pure-Blood Everywhere (v0.5.15): macOS, Windows, Android, and iOS now all run on the Pure-Blood PDF engine (zero Rust, 57/57 faster than Rust Hayro). Android: 16 KiB-aligned libbolt_blood.so, top-bar Sign & Fill, all 5 signature vault kinds, Flatten Fields, Fill Undo, and PDF page rotation. Windows: standalone single-EXE Pure-Blood BoltPDF.exe, Ctrl+Z undo, Flatten Fields, active tool highlight, and live signature previews. iOS: Pure-Blood BoltPhone with synced sidecar highlights, notes, and page rotations.",
-  "publishedAt": "2026-12-25T20:54:13-08:00",
+  "versionCode": 328,
+  "versionName": "0.5.16",
+  "sha256": "b33d8b356447d52c2a698920b23089a53cdf50c59228bb535ef2a77074f612a2",
+  "size": 6915844,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.16/ReallyFastPDF-0.5.16-android-arm64.apk",
+  "notes": "Pure-Blood Polish (v0.5.16): Unified #FF4D00 signal-orange theme accent across Pure-Blood macOS (toolbar, editor, overlays, forms, signature picker, folder search, and command palette); cached pre-save editor overlays off the 120 Hz frame path; real Pure-Blood memory accounting and shared image-slab shedding on low-memory trim (iOS/macOS/Windows); fixed Windows diagnostics engine label ('blood'); removed ~123k lines of legacy MuPDF/Hayro cruft and decomposed large modules across Blood, Windows, and Android.",
+  "publishedAt": "2026-12-26T11:05:29-08:00",
   "statsUrl": "https://umami-production-aadd.up.railway.app/api/send",
   "statsSite": "7ee7eb89-24f7-4c35-87d7-17e58c575337"
 }

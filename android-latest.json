@@ -1,11 +1,11 @@
 {
-  "versionCode": 325,
-  "versionName": "0.5.13",
-  "sha256": "3c0111150fc1cd33e1ef78972e2f169dce5c04c5587e01de2ccfec139fc4ee9a",
-  "size": 12058844,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.13/ReallyFastPDF-0.5.13-android-arm64.apk",
-  "notes": "Windows: Alt+Left and Alt+Right go back and forward, and Ctrl+V, Ctrl+C and Ctrl+X work in the search, filter and page fields. Tabs close and the app starts without waiting for a network drive that has stopped answering. The page comes back after the graphics driver restarts. Android: Alt+Left and Alt+Right on a keyboard go back and forward, and the first shortcut after opening another book is no longer lost.",
-  "publishedAt": "2026-12-23T16:58:53-08:00",
+  "versionCode": 327,
+  "versionName": "0.5.15",
+  "sha256": "fa01e895e3a562d470d7a631531b3091914d14e546140b512b4a4d634c737e91",
+  "size": 6915840,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.15/ReallyFastPDF-0.5.15-android-arm64.apk",
+  "notes": "Pure-Blood Everywhere (v0.5.15): macOS, Windows, Android, and iOS now all run on the Pure-Blood PDF engine (zero Rust, 57/57 faster than Rust Hayro). Android: 16 KiB-aligned libbolt_blood.so, top-bar Sign & Fill, all 5 signature vault kinds, Flatten Fields, Fill Undo, and PDF page rotation. Windows: standalone single-EXE Pure-Blood BoltPDF.exe, Ctrl+Z undo, Flatten Fields, active tool highlight, and live signature previews. iOS: Pure-Blood BoltPhone with synced sidecar highlights, notes, and page rotations.",
+  "publishedAt": "2026-12-25T20:54:13-08:00",
   "statsUrl": "https://umami-production-aadd.up.railway.app/api/send",
   "statsSite": "7ee7eb89-24f7-4c35-87d7-17e58c575337"
 }

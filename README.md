@@ -4,8 +4,8 @@ Download the latest macOS, Windows & Android builds cleanly from the web page:
 
 👉 **https://reallyfastpdf.com/**
 
-- **Latest version:** `v0.5.18` (build `330`)
-- **Release notes:** v0.5.18: Finder/Dock/open-a file opening on macOS, 3-19x faster text tile rendering, 4x faster 300-dpi scans (64 MiB slab), fixed PDF merge/AcroForm/rotation/page-organizer bugs across macOS, Windows, Android, and iOS.
+- **Latest version:** `v0.5.19` (build `331`)
+- **Release notes:** Round 2 bug & perf sweep across all 4 platforms: cross-platform fallback fonts, UTF-8 CMaps, 13-bit CCITT LUTs, macOS dirty-close protection & multi-core folder indexing, Windows zero-alloc layout snapshots & L0m backfill fix, Android NEON swizzle & surgical Auto-Trim cache, iOS sticky-note/rotate/search-highlight fixes
 - **macOS auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/latest.json`
 - **Windows auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/win-latest.json`
 - **Android auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/android-latest.json`

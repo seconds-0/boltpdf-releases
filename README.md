@@ -4,8 +4,8 @@ Download the latest macOS, Windows & Android builds cleanly from the web page:
 
 👉 **https://reallyfastpdf.com/**
 
-- **Latest version:** `v0.5.17` (build `329`)
-- **Release notes:** Cross-Platform PDF Editor (v0.5.17): Finished Pure-Blood macOS editor (Merge PDF picker, typed & image signatures, Form Maker add_field + template export/apply, drag-to-move pending overlays, unsaved-edits close guard, and live multi-replica Sync Folder sidecars); added everyday editor tools on Windows & Android (freehand ink, sticky notes, FreeText, Page Organizer + Merge PDF, plus Android Form Maker); and added native iOS Sign & Markup (selection highlight, sticky notes, touch signature pad + vault, quick AcroForm fill, page rotate/insert/delete, and Save Copy share sheet).
+- **Latest version:** `v0.5.18` (build `330`)
+- **Release notes:** v0.5.18: Finder/Dock/open-a file opening on macOS, 3-19x faster text tile rendering, 4x faster 300-dpi scans (64 MiB slab), fixed PDF merge/AcroForm/rotation/page-organizer bugs across macOS, Windows, Android, and iOS.
 - **macOS auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/latest.json`
 - **Windows auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/win-latest.json`
 - **Android auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/android-latest.json`

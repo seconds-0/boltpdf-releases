@@ -1,11 +1,11 @@
 {
-  "versionCode": 329,
-  "versionName": "0.5.17",
-  "sha256": "c2028670ab6384d63429aa58ce387e3e58b65d3f001405d12c0d8e2d902c1b3d",
-  "size": 6948612,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.17/ReallyFastPDF-0.5.17-android-arm64.apk",
-  "notes": "Cross-Platform PDF Editor (v0.5.17): Finished Pure-Blood macOS editor (Merge PDF picker, typed & image signatures, Form Maker add_field + template export/apply, drag-to-move pending overlays, unsaved-edits close guard, and live multi-replica Sync Folder sidecars); added everyday editor tools on Windows & Android (freehand ink, sticky notes, FreeText, Page Organizer + Merge PDF, plus Android Form Maker); and added native iOS Sign & Markup (selection highlight, sticky notes, touch signature pad + vault, quick AcroForm fill, page rotate/insert/delete, and Save Copy share sheet).",
-  "publishedAt": "2026-12-26T16:32:31-08:00",
+  "versionCode": 330,
+  "versionName": "0.5.18",
+  "sha256": "e0693b02281507ce49a7fc0c359816a50bdbe3503cd6d5abf7a729f39f6bebde",
+  "size": 6964992,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.18/ReallyFastPDF-0.5.18-android-arm64.apk",
+  "notes": "v0.5.18: Finder/Dock/open-a file opening on macOS, 3-19x faster text tile rendering, 4x faster 300-dpi scans (64 MiB slab), fixed PDF merge/AcroForm/rotation/page-organizer bugs across macOS, Windows, Android, and iOS.",
+  "publishedAt": "2026-12-27T05:37:38-08:00",
   "statsUrl": "https://umami-production-aadd.up.railway.app/api/send",
   "statsSite": "7ee7eb89-24f7-4c35-87d7-17e58c575337"
 }

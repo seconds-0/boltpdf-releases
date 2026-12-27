@@ -4,8 +4,8 @@ Download the latest macOS, Windows & Android builds cleanly from the web page:
 
 👉 **https://reallyfastpdf.com/**
 
-- **Latest version:** `v0.5.19` (build `331`)
-- **Release notes:** Round 2 bug & perf sweep across all 4 platforms: cross-platform fallback fonts, UTF-8 CMaps, 13-bit CCITT LUTs, macOS dirty-close protection & multi-core folder indexing, Windows zero-alloc layout snapshots & L0m backfill fix, Android NEON swizzle & surgical Auto-Trim cache, iOS sticky-note/rotate/search-highlight fixes
+- **Latest version:** `v0.5.20` (build `332`)
+- **Release notes:** Round 3 bug & perf sweep across all 4 platforms: CCITT/JBIG2/JPX/interpret safety & 100x tiling speedup, ChromeBridge inbox protection, macOS rotated overlays & sidecar page migration, Windows/Android rotation-batch ordering & O(N) outline tree, Android in-place relayout, iOS note commit ack, radio fields & export rotation preservation
 - **macOS auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/latest.json`
 - **Windows auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/win-latest.json`
 - **Android auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/android-latest.json`

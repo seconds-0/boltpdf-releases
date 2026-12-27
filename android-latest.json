@@ -1,11 +1,11 @@
 {
-  "versionCode": 331,
-  "versionName": "0.5.19",
-  "sha256": "5f8fd52bd198b409863b977138e48b280390606788769e13ba7f23a47b1e3804",
-  "size": 7014500,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.19/ReallyFastPDF-0.5.19-android-arm64.apk",
-  "notes": "Round 2 bug & perf sweep across all 4 platforms: cross-platform fallback fonts, UTF-8 CMaps, 13-bit CCITT LUTs, macOS dirty-close protection & multi-core folder indexing, Windows zero-alloc layout snapshots & L0m backfill fix, Android NEON swizzle & surgical Auto-Trim cache, iOS sticky-note/rotate/search-highlight fixes",
-  "publishedAt": "2026-12-27T07:33:41-08:00",
+  "versionCode": 332,
+  "versionName": "0.5.20",
+  "sha256": "5eab21e361cb003f33cff05a61f4484c3ad9976f33c8539eaee4c7095734c76b",
+  "size": 7047268,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.20/ReallyFastPDF-0.5.20-android-arm64.apk",
+  "notes": "Round 3 bug & perf sweep across all 4 platforms: CCITT/JBIG2/JPX/interpret safety & 100x tiling speedup, ChromeBridge inbox protection, macOS rotated overlays & sidecar page migration, Windows/Android rotation-batch ordering & O(N) outline tree, Android in-place relayout, iOS note commit ack, radio fields & export rotation preservation",
+  "publishedAt": "2026-12-27T10:30:45-08:00",
   "statsUrl": "https://umami-production-aadd.up.railway.app/api/send",
   "statsSite": "7ee7eb89-24f7-4c35-87d7-17e58c575337"
 }

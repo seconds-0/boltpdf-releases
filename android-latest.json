@@ -1,11 +1,11 @@
 {
-  "versionCode": 332,
-  "versionName": "0.5.20",
-  "sha256": "5eab21e361cb003f33cff05a61f4484c3ad9976f33c8539eaee4c7095734c76b",
-  "size": 7047268,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.20/ReallyFastPDF-0.5.20-android-arm64.apk",
-  "notes": "Round 3 bug & perf sweep across all 4 platforms: CCITT/JBIG2/JPX/interpret safety & 100x tiling speedup, ChromeBridge inbox protection, macOS rotated overlays & sidecar page migration, Windows/Android rotation-batch ordering & O(N) outline tree, Android in-place relayout, iOS note commit ack, radio fields & export rotation preservation",
-  "publishedAt": "2026-12-27T10:30:45-08:00",
+  "versionCode": 333,
+  "versionName": "0.5.21",
+  "sha256": "b22d45bdb426d592f294061f2f068caf1b00b4e1d0f9fcf6c61471109e640cb8",
+  "size": 7047264,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.21/ReallyFastPDF-0.5.21-android-arm64.apk",
+  "notes": "Round 4 hardening & perf sweep: JBIG2 large-scan & ASCII85 inline-image fixes, nested knockout & 9-bit JPX palette, /Crypt & /Encrypt decryption, merged-form font collision renaming, off-lease corpus rescan, safe ChromeInbox eviction, macOS vault guard, Save As recovery & async folder indexing, O(N) sidecar migration, Windows sync mutex, Android stale-callback guards, iOS zero-turn/radio/export fixes, and Chrome O(1) incremental find",
+  "publishedAt": "2026-12-27T11:21:25-08:00",
   "statsUrl": "https://umami-production-aadd.up.railway.app/api/send",
   "statsSite": "7ee7eb89-24f7-4c35-87d7-17e58c575337"
 }

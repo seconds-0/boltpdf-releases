@@ -4,8 +4,8 @@ Download the latest macOS, Windows & Android builds cleanly from the web page:
 
 👉 **https://reallyfastpdf.com/**
 
-- **Latest version:** `v0.5.22` (build `334`)
-- **Release notes:** Round 5 security, proofs & 2,674-PDF torture hardening: compile-time Blood capability sandboxing (caps:[] on 8 pure untrusted-PDF crates, zero Net/Process/Db across engine), 6 pkg/verify formal proofs & mutation gates + 29k-case codec fuzzing, tiling-pattern DoS fix (>10s->34ms), standalone JBIG2 header support, unembedded Type0 Identity-H system font & Type3/CJK text extraction fixes, and UTF-8 /DA rewrite trap fix
+- **Latest version:** `v0.5.23` (build `335`)
+- **Release notes:** Pure-Blood WebAssembly engine in Chrome (1.8 MB SIMD128 Wasm, 810 KB extension ZIP, zero MuPDF anywhere in the repository) and unified 4-mode ReallyFastPDF Craft visual refresh across macOS and Chrome.
 - **macOS auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/latest.json`
 - **Windows auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/win-latest.json`
 - **Android auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/android-latest.json`

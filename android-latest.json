@@ -1,11 +1,11 @@
 {
-  "versionCode": 334,
-  "versionName": "0.5.22",
-  "sha256": "fa55e5fa6aa910543257045c31dc468c75e8828303c7e3223138527c54b08e48",
-  "size": 7063648,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.22/ReallyFastPDF-0.5.22-android-arm64.apk",
-  "notes": "Round 5 security, proofs & 2,674-PDF torture hardening: compile-time Blood capability sandboxing (caps:[] on 8 pure untrusted-PDF crates, zero Net/Process/Db across engine), 6 pkg/verify formal proofs & mutation gates + 29k-case codec fuzzing, tiling-pattern DoS fix (>10s->34ms), standalone JBIG2 header support, unembedded Type0 Identity-H system font & Type3/CJK text extraction fixes, and UTF-8 /DA rewrite trap fix",
-  "publishedAt": "2026-12-27T13:45:44-08:00",
+  "versionCode": 335,
+  "versionName": "0.5.23",
+  "sha256": "e209c0593326b9a6f12c5c84eaa59bbba7ff2ace30f8e48cc73e8fc8e7d16149",
+  "size": 7063652,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.23/ReallyFastPDF-0.5.23-android-arm64.apk",
+  "notes": "Pure-Blood WebAssembly engine in Chrome (1.8 MB SIMD128 Wasm, 810 KB extension ZIP, zero MuPDF anywhere in the repository) and unified 4-mode ReallyFastPDF Craft visual refresh across macOS and Chrome.",
+  "publishedAt": "2026-12-27T15:01:22-08:00",
   "statsUrl": "https://umami-production-aadd.up.railway.app/api/send",
   "statsSite": "7ee7eb89-24f7-4c35-87d7-17e58c575337"
 }

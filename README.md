@@ -4,8 +4,8 @@ Download the latest macOS, Windows & Android builds cleanly from the web page:
 
 👉 **https://reallyfastpdf.com/**
 
-- **Latest version:** `v0.5.16` (build `328`)
-- **Release notes:** Pure-Blood Polish (v0.5.16): Unified #FF4D00 signal-orange theme accent across Pure-Blood macOS (toolbar, editor, overlays, forms, signature picker, folder search, and command palette); cached pre-save editor overlays off the 120 Hz frame path; real Pure-Blood memory accounting and shared image-slab shedding on low-memory trim (iOS/macOS/Windows); fixed Windows diagnostics engine label ('blood'); removed ~123k lines of legacy MuPDF/Hayro cruft and decomposed large modules across Blood, Windows, and Android.
+- **Latest version:** `v0.5.17` (build `329`)
+- **Release notes:** Cross-Platform PDF Editor (v0.5.17): Finished Pure-Blood macOS editor (Merge PDF picker, typed & image signatures, Form Maker add_field + template export/apply, drag-to-move pending overlays, unsaved-edits close guard, and live multi-replica Sync Folder sidecars); added everyday editor tools on Windows & Android (freehand ink, sticky notes, FreeText, Page Organizer + Merge PDF, plus Android Form Maker); and added native iOS Sign & Markup (selection highlight, sticky notes, touch signature pad + vault, quick AcroForm fill, page rotate/insert/delete, and Save Copy share sheet).
 - **macOS auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/latest.json`
 - **Windows auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/win-latest.json`
 - **Android auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/android-latest.json`

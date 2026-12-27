@@ -6,16 +6,17 @@
   <title>ReallyFastPDF — The Fastest PDF Viewer in the World</title>
   <style>
     :root {
-      --bg: #0c0c0c;
-      --surface: #141414;
-      --surface-2: #1c1c1c;
-      --line: #262626;
-      --line-strong: #363636;
-      --ink: #f5f5f5;
-      --ink-2: #a3a3a3;
-      --ink-3: #707070;
+      --bg: #0e0e10;
+      --surface: #161618;
+      --surface-2: #1c1c1f;
+      --line: #2c2c31;
+      --line-strong: #484850;
+      --ink: #f2f2f5;
+      --ink-2: #a8a8b2;
+      --ink-3: #8c8c96;
       --accent: #ff4d00;
-      --accent-hover: #ff621f;
+      --accent-fill: #d44000;
+      --accent-hover: #e54905;
     }
     * { box-sizing: border-box; }
     body {
@@ -174,7 +175,7 @@
       transition: transform 0.1s ease, background 0.15s ease, border-color 0.15s ease;
     }
     .btn:active { transform: scale(0.99); }
-    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary { background: var(--accent-fill); color: #fff; }
     .btn-primary:hover { background: var(--accent-hover); }
     .btn-secondary { background: var(--surface-2); color: var(--ink); border: 1px solid var(--line-strong); }
     .btn-secondary:hover { border-color: var(--accent); }
@@ -330,7 +331,7 @@
       <h1>ReallyFastPDF</h1>
       <p class="hero-sub">The fastest PDF viewer in the world.</p>
       <p class="tagline">Instant, native 120 Hz Metal, Direct3D 11 &amp; ARM64 PDF reader built for giant illustrated books.</p>
-      <div class="ver-meta">v0.5.23 · Updated December 27, 2026</div>
+      <div class="ver-meta">v0.5.24 · Updated December 27, 2026</div>
     </header>
 
     <section class="super-perf" aria-label="Performance highlights">
@@ -338,7 +339,7 @@
         <div class="super-tile">
           <div class="super-val"><span class="accent">47×</span></div>
           <div class="super-label">Faster than Chrome PDF</div>
-          <div class="super-sub">147 pp/s parallel Rust vs. 3.1 pp/s PDFium (6.8× faster per core)</div>
+          <div class="super-sub">147 pp/s parallel Pure-Blood engine vs. 3.1 pp/s PDFium (6.8× faster per core)</div>
         </div>
         <div class="super-tile">
           <div class="super-val"><span class="accent">72×</span></div>
@@ -373,7 +374,7 @@
         <section class="detail-block">
           <div class="section-eyebrow">Performance &amp; Architecture</div>
           <h2>Engineered like a game engine for 500-page books.</h2>
-          <p class="detail-lead">Most PDF viewers rasterize pages lazily on a single thread and flash white whenever you scrub. ReallyFastPDF pairs a lock-free pure-Rust PDF rasterizer with a 120 Hz Metal / Direct3D 11 tile pyramid and a full-hash validated disk cache.</p>
+          <p class="detail-lead">Most PDF viewers rasterize pages lazily on a single thread and flash white whenever you scrub. ReallyFastPDF pairs a lock-free Pure-Blood PDF engine with a 120 Hz Metal / Direct3D 11 tile pyramid, multi-core Wasm in Chrome, and a full-hash validated disk cache.</p>
 
           <div class="bench-wrap">
             <table class="bench-table">
@@ -428,8 +429,8 @@
 
           <div class="feat-grid">
             <div class="feat">
-              <div class="feat-title">Pure-Rust Lock-Free Workers</div>
-              <div class="feat-desc">Zero-copy memory-mapped pages feed independent worker threads in parallel — no global locks, no C++ memory cliffs, one engine across macOS, Windows, and Android.</div>
+              <div class="feat-title">Pure-Blood Lock-Free Engine</div>
+              <div class="feat-desc">Zero-copy memory-mapped pages feed independent worker threads in parallel — no global locks, no C++ memory cliffs, one Pure-Blood engine across macOS, Windows, Android, iOS, and Chrome Wasm.</div>
             </div>
             <div class="feat">
               <div class="feat-title">Validated XXH3-128 Disk Cache</div>
@@ -480,13 +481,13 @@
         </section>
 
         <section class="detail-block">
-          <div class="section-eyebrow">Release Notes · v0.5.23</div>
-          <div class="notes-body" style="margin-top:10px">Pure-Blood WebAssembly engine in Chrome (1.8 MB SIMD128 Wasm, 810 KB extension ZIP, zero MuPDF anywhere in the repository) and unified 4-mode ReallyFastPDF Craft visual refresh across macOS and Chrome.</div>
+          <div class="section-eyebrow">Release Notes · v0.5.24</div>
+          <div class="notes-body" style="margin-top:10px">v0.5.24: Pure-Blood Wasm in-browser PDF editing (highlight, sticky notes, freehand ink, text box, rotate, delete pages locally with zero uploads), multi-core Chrome Wasm worker pool, Auto/Dark/Light/Sepia theme switcher, native macOS SF Symbols toolbar &amp; editor icons, unified ReallyFastPDF Craft palette across macOS, Windows, iOS, Android, Chrome, and reallyfastpdf.com, plus Chrome Web Store zip packaging.</div>
           <div class="sha">
-            macOS zip SHA-256: 3c36e970aa6dd79bd7a3ab6bf5b8739a84c2e6655f1634a068dc47410592df2f<br>
-            Windows exe SHA-256: 79843b4a57b27d6204020c899feb58d04dc6265eeb157b7b3018662dc1e4a7b9<br>
-            Android apk SHA-256: e209c0593326b9a6f12c5c84eaa59bbba7ff2ace30f8e48cc73e8fc8e7d16149
-            <br>Chrome extension zip SHA-256: 25ec18b4693f9c89011fe4864b536ad63aa5c6f3f646b289af8988381aa4a64b
+            macOS zip SHA-256: 2200efb43772e6fb9100d3ad3f7c4c628ccbde5b870af0cd7d201b9351eb906a<br>
+            Windows exe SHA-256: 43e806f87aaa3fbc591545f059b3bc879e0d273eeb07a41d69ae6c6a2ebe477e<br>
+            Android apk SHA-256: 7c7ef2f048b9b2e0daba5e54ddc162ca12ac566f65cf6003739786bce5a1ff9b
+            <br>Chrome extension zip SHA-256: 4149e39b216868977c944e92ef89af5cb96dad58ae2eb26255b3be525496cc40
           </div>
         </section>
       </main>
@@ -494,7 +495,7 @@
       <aside class="dl-rail" aria-label="Downloads">
         <div class="rail-head">
           <div class="section-eyebrow">Download ReallyFastPDF</div>
-          <div class="rail-ver">v0.5.23</div>
+          <div class="rail-ver">v0.5.24</div>
         </div>
 
         <div class="dl-card dl-card-primary">
@@ -502,8 +503,8 @@
             <div class="plat">macOS</div>
             <div class="meta">Apple Silicon · macOS 15+</div>
           </div>
-          <a class="btn btn-primary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.23/ReallyFastPDF-0.5.23-mac-arm64.dmg" data-dl-platform="mac" data-dl-format="dmg" data-dl-version="0.5.23">
-            Download ReallyFastPDF v0.5.23 for Mac
+          <a class="btn btn-primary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.24/ReallyFastPDF-0.5.24-mac-arm64.dmg" data-dl-platform="mac" data-dl-format="dmg" data-dl-version="0.5.24">
+            Download ReallyFastPDF v0.5.24 for Mac
             <span class="btn-sub">4.2 MB .dmg</span>
           </a>
           
@@ -535,16 +536,16 @@
           <div class="plat">Windows</div>
           <div class="meta">x64 · D3D11 + D2D · Win 10/11</div>
         </div>
-        <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.23/ReallyFastPDF-0.5.23-win-x64.exe" data-dl-platform="windows" data-dl-format="exe" data-dl-version="0.5.23">
-          Download ReallyFastPDF v0.5.23 for Windows
+        <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.24/ReallyFastPDF-0.5.24-win-x64.exe" data-dl-platform="windows" data-dl-format="exe" data-dl-version="0.5.24">
+          Download ReallyFastPDF v0.5.24 for Windows
           <span class="btn-sub">8.4 MB .exe</span>
         </a>
         <details class="dl-details">
           <summary>Portable install &amp; SmartScreen note</summary>
           <ol class="steps">
-            <li>Run <code>ReallyFastPDF-0.5.23-win-x64.exe</code> from any user folder — no installer, admin rights, or extra DLLs needed.</li>
+            <li>Run <code>ReallyFastPDF-0.5.24-win-x64.exe</code> from any user folder — no installer, admin rights, or extra DLLs needed.</li>
             <li><strong>First launch only:</strong> if SmartScreen says "Unknown publisher", click <strong>More info → Run anyway</strong>.</li>
-            <li>Prefer a zip? <a href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.23/ReallyFastPDF-0.5.23-win-x64.zip" data-dl-platform="windows" data-dl-format="zip" data-dl-version="0.5.23">Download .zip</a></li>
+            <li>Prefer a zip? <a href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.24/ReallyFastPDF-0.5.24-win-x64.zip" data-dl-platform="windows" data-dl-format="zip" data-dl-version="0.5.24">Download .zip</a></li>
           </ol>
         </details>
       </div>
@@ -554,8 +555,8 @@
             <div class="plat">Android</div>
             <div class="meta">ARM64 · Android 11+</div>
           </div>
-          <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.23/ReallyFastPDF-0.5.23-android-arm64.apk" data-dl-platform="android" data-dl-format="apk" data-dl-version="0.5.23">
-            Download ReallyFastPDF v0.5.23 for Android
+          <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.24/ReallyFastPDF-0.5.24-android-arm64.apk" data-dl-platform="android" data-dl-format="apk" data-dl-version="0.5.24">
+            Download ReallyFastPDF v0.5.24 for Android
             <span class="btn-sub">6.7 MB .apk</span>
           </a>
         </div>
@@ -563,11 +564,11 @@
       <div class="dl-card">
         <div class="dl-head">
           <div class="plat">Chrome Extension</div>
-          <div class="meta">Chrome 128+ · browser handoff</div>
+          <div class="meta">Chrome 128+ · Pure-Blood Wasm · local editing</div>
         </div>
-        <a class="btn btn-secondary" id="chrome-ext-link" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.23/ReallyFastPDF-chrome-ext.zip" data-dl-platform="chrome" data-dl-format="zip" data-dl-version="0.5.23">
+        <a class="btn btn-secondary" id="chrome-ext-link" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.24/ReallyFastPDF-chrome-ext.zip" data-dl-platform="chrome" data-dl-format="zip" data-dl-version="0.5.24">
           Download for Chrome
-          <span class="btn-sub">0.8 MB .zip</span>
+          <span class="btn-sub">1.1 MB .zip</span>
         </a>
         <details class="dl-details">
           <summary>Install in two steps (Load unpacked)</summary>

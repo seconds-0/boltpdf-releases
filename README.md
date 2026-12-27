@@ -4,8 +4,8 @@ Download the latest macOS, Windows & Android builds cleanly from the web page:
 
 👉 **https://reallyfastpdf.com/**
 
-- **Latest version:** `v0.5.21` (build `333`)
-- **Release notes:** Round 4 hardening & perf sweep: JBIG2 large-scan & ASCII85 inline-image fixes, nested knockout & 9-bit JPX palette, /Crypt & /Encrypt decryption, merged-form font collision renaming, off-lease corpus rescan, safe ChromeInbox eviction, macOS vault guard, Save As recovery & async folder indexing, O(N) sidecar migration, Windows sync mutex, Android stale-callback guards, iOS zero-turn/radio/export fixes, and Chrome O(1) incremental find
+- **Latest version:** `v0.5.22` (build `334`)
+- **Release notes:** Round 5 security, proofs & 2,674-PDF torture hardening: compile-time Blood capability sandboxing (caps:[] on 8 pure untrusted-PDF crates, zero Net/Process/Db across engine), 6 pkg/verify formal proofs & mutation gates + 29k-case codec fuzzing, tiling-pattern DoS fix (>10s->34ms), standalone JBIG2 header support, unembedded Type0 Identity-H system font & Type3/CJK text extraction fixes, and UTF-8 /DA rewrite trap fix
 - **macOS auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/latest.json`
 - **Windows auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/win-latest.json`
 - **Android auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/android-latest.json`

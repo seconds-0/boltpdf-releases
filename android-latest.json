@@ -1,11 +1,11 @@
 {
-  "versionCode": 333,
-  "versionName": "0.5.21",
-  "sha256": "b22d45bdb426d592f294061f2f068caf1b00b4e1d0f9fcf6c61471109e640cb8",
-  "size": 7047264,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.21/ReallyFastPDF-0.5.21-android-arm64.apk",
-  "notes": "Round 4 hardening & perf sweep: JBIG2 large-scan & ASCII85 inline-image fixes, nested knockout & 9-bit JPX palette, /Crypt & /Encrypt decryption, merged-form font collision renaming, off-lease corpus rescan, safe ChromeInbox eviction, macOS vault guard, Save As recovery & async folder indexing, O(N) sidecar migration, Windows sync mutex, Android stale-callback guards, iOS zero-turn/radio/export fixes, and Chrome O(1) incremental find",
-  "publishedAt": "2026-12-27T11:21:25-08:00",
+  "versionCode": 334,
+  "versionName": "0.5.22",
+  "sha256": "fa55e5fa6aa910543257045c31dc468c75e8828303c7e3223138527c54b08e48",
+  "size": 7063648,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.22/ReallyFastPDF-0.5.22-android-arm64.apk",
+  "notes": "Round 5 security, proofs & 2,674-PDF torture hardening: compile-time Blood capability sandboxing (caps:[] on 8 pure untrusted-PDF crates, zero Net/Process/Db across engine), 6 pkg/verify formal proofs & mutation gates + 29k-case codec fuzzing, tiling-pattern DoS fix (>10s->34ms), standalone JBIG2 header support, unembedded Type0 Identity-H system font & Type3/CJK text extraction fixes, and UTF-8 /DA rewrite trap fix",
+  "publishedAt": "2026-12-27T13:45:44-08:00",
   "statsUrl": "https://umami-production-aadd.up.railway.app/api/send",
   "statsSite": "7ee7eb89-24f7-4c35-87d7-17e58c575337"
 }

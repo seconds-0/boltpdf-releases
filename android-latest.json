@@ -1,11 +1,11 @@
 {
-  "versionCode": 336,
-  "versionName": "0.5.24",
-  "sha256": "7c7ef2f048b9b2e0daba5e54ddc162ca12ac566f65cf6003739786bce5a1ff9b",
-  "size": 7063652,
-  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.24/ReallyFastPDF-0.5.24-android-arm64.apk",
-  "notes": "v0.5.24: Pure-Blood Wasm in-browser PDF editing (highlight, sticky notes, freehand ink, text box, rotate, delete pages locally with zero uploads), multi-core Chrome Wasm worker pool, Auto/Dark/Light/Sepia theme switcher, native macOS SF Symbols toolbar & editor icons, unified ReallyFastPDF Craft palette across macOS, Windows, iOS, Android, Chrome, and reallyfastpdf.com, plus Chrome Web Store zip packaging.",
-  "publishedAt": "2026-12-27T15:50:10-08:00",
+  "versionCode": 337,
+  "versionName": "0.5.25",
+  "sha256": "201222f9acd9ff7601286b281b0b237301130712e6367acd44c9dff9e1f6499e",
+  "size": 7227488,
+  "url": "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.25/ReallyFastPDF-0.5.25-android-arm64.apk",
+  "notes": "Pure-Blood Wasm Chrome extension (In-tab Wasm default, fast zero-flash scrubbing, custom highlight colors & local PDF editor), macOS windowed traffic-light clearance & right-edge page scrubber, unified Craft theme, and 21-wave blind adversarial hardening across macOS, Windows, Android & Chrome",
+  "publishedAt": "2026-12-28T15:06:13-08:00",
   "statsUrl": "https://umami-production-aadd.up.railway.app/api/send",
   "statsSite": "7ee7eb89-24f7-4c35-87d7-17e58c575337"
 }

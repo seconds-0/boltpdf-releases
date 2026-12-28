@@ -4,8 +4,8 @@ Download the latest macOS, Windows & Android builds cleanly from the web page:
 
 👉 **https://reallyfastpdf.com/**
 
-- **Latest version:** `v0.5.24` (build `336`)
-- **Release notes:** v0.5.24: Pure-Blood Wasm in-browser PDF editing (highlight, sticky notes, freehand ink, text box, rotate, delete pages locally with zero uploads), multi-core Chrome Wasm worker pool, Auto/Dark/Light/Sepia theme switcher, native macOS SF Symbols toolbar & editor icons, unified ReallyFastPDF Craft palette across macOS, Windows, iOS, Android, Chrome, and reallyfastpdf.com, plus Chrome Web Store zip packaging.
+- **Latest version:** `v0.5.25` (build `337`)
+- **Release notes:** Pure-Blood Wasm Chrome extension (In-tab Wasm default, fast zero-flash scrubbing, custom highlight colors & local PDF editor), macOS windowed traffic-light clearance & right-edge page scrubber, unified Craft theme, and 21-wave blind adversarial hardening across macOS, Windows, Android & Chrome
 - **macOS auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/latest.json`
 - **Windows auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/win-latest.json`
 - **Android auto-update feed:** `https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/android-latest.json`

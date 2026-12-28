@@ -13,10 +13,10 @@
       --line-strong: #484850;
       --ink: #f2f2f5;
       --ink-2: #a8a8b2;
-      --ink-3: #8c8c96;
+      --ink-3: #94949e;
       --accent: #ff4d00;
       --accent-fill: #d44000;
-      --accent-hover: #e54905;
+      --accent-hover: #be3900;
     }
     * { box-sizing: border-box; }
     body {
@@ -179,7 +179,7 @@
     .btn-primary:hover { background: var(--accent-hover); }
     .btn-secondary { background: var(--surface-2); color: var(--ink); border: 1px solid var(--line-strong); }
     .btn-secondary:hover { border-color: var(--accent); }
-    .btn-sub { opacity: 0.82; font: 400 12px/1 "SF Mono", ui-monospace, Menlo, monospace; }
+    .btn-sub { opacity: 1; font: 400 12px/1 "SF Mono", ui-monospace, Menlo, monospace; }
 
     .brew-box {
       margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line);
@@ -331,7 +331,7 @@
       <h1>ReallyFastPDF</h1>
       <p class="hero-sub">The fastest PDF viewer in the world.</p>
       <p class="tagline">Instant, native 120 Hz Metal, Direct3D 11 &amp; ARM64 PDF reader built for giant illustrated books.</p>
-      <div class="ver-meta">v0.5.24 · Updated December 27, 2026</div>
+      <div class="ver-meta">v0.5.25 · Updated December 28, 2026</div>
     </header>
 
     <section class="super-perf" aria-label="Performance highlights">
@@ -354,7 +354,7 @@
         <div class="super-tile">
           <div class="super-val"><span class="accent">26</span><span class="super-unit">ms</span></div>
           <div class="super-label">Warm Book Reopen</div>
-          <div class="super-sub">3× faster than Preview on a 101 MB book · 4.2 MB Mac app · 0% idle CPU</div>
+          <div class="super-sub">3× faster than Preview on a 101 MB book · 4.1 MB Mac app · 0% idle CPU</div>
         </div>
       </div>
       <div class="super-foot">Measured on Apple M4 Pro on the same 101 MB, 450-page illustrated rulebook (144 dpi) &amp; 156-page scan book (72 dpi) vs. Apple PDFKit (Preview), Chrome PDFium, and stock MuPDF 1.28.3.</div>
@@ -481,13 +481,13 @@
         </section>
 
         <section class="detail-block">
-          <div class="section-eyebrow">Release Notes · v0.5.24</div>
-          <div class="notes-body" style="margin-top:10px">v0.5.24: Pure-Blood Wasm in-browser PDF editing (highlight, sticky notes, freehand ink, text box, rotate, delete pages locally with zero uploads), multi-core Chrome Wasm worker pool, Auto/Dark/Light/Sepia theme switcher, native macOS SF Symbols toolbar &amp; editor icons, unified ReallyFastPDF Craft palette across macOS, Windows, iOS, Android, Chrome, and reallyfastpdf.com, plus Chrome Web Store zip packaging.</div>
+          <div class="section-eyebrow">Release Notes · v0.5.25</div>
+          <div class="notes-body" style="margin-top:10px">Pure-Blood Wasm Chrome extension (In-tab Wasm default, fast zero-flash scrubbing, custom highlight colors &amp; local PDF editor), macOS windowed traffic-light clearance &amp; right-edge page scrubber, unified Craft theme, and 21-wave blind adversarial hardening across macOS, Windows, Android &amp; Chrome</div>
           <div class="sha">
-            macOS zip SHA-256: 2200efb43772e6fb9100d3ad3f7c4c628ccbde5b870af0cd7d201b9351eb906a<br>
-            Windows exe SHA-256: 43e806f87aaa3fbc591545f059b3bc879e0d273eeb07a41d69ae6c6a2ebe477e<br>
-            Android apk SHA-256: 7c7ef2f048b9b2e0daba5e54ddc162ca12ac566f65cf6003739786bce5a1ff9b
-            <br>Chrome extension zip SHA-256: 4149e39b216868977c944e92ef89af5cb96dad58ae2eb26255b3be525496cc40
+            macOS zip SHA-256: 772c303d01240c10abcc612b3d7811c92c3da646084fa00707b047800b3c7a6e<br>
+            Windows exe SHA-256: 7512e498bf32ad3ffd3e1969243fe8b2dbda23acfdf97d7c04b7f2d4a98ba3ae<br>
+            Android apk SHA-256: 201222f9acd9ff7601286b281b0b237301130712e6367acd44c9dff9e1f6499e
+            <br>Chrome extension zip SHA-256: cb6eb8d52a26a445f0bf0a67139c1815c9b5e04007a493f19a3bcbeae9579860
           </div>
         </section>
       </main>
@@ -495,7 +495,7 @@
       <aside class="dl-rail" aria-label="Downloads">
         <div class="rail-head">
           <div class="section-eyebrow">Download ReallyFastPDF</div>
-          <div class="rail-ver">v0.5.24</div>
+          <div class="rail-ver">v0.5.25</div>
         </div>
 
         <div class="dl-card dl-card-primary">
@@ -503,9 +503,9 @@
             <div class="plat">macOS</div>
             <div class="meta">Apple Silicon · macOS 15+</div>
           </div>
-          <a class="btn btn-primary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.24/ReallyFastPDF-0.5.24-mac-arm64.dmg" data-dl-platform="mac" data-dl-format="dmg" data-dl-version="0.5.24">
-            Download ReallyFastPDF v0.5.24 for Mac
-            <span class="btn-sub">4.2 MB .dmg</span>
+          <a class="btn btn-primary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.25/ReallyFastPDF-0.5.25-mac-arm64.dmg" data-dl-platform="mac" data-dl-format="dmg" data-dl-version="0.5.25">
+            Download ReallyFastPDF v0.5.25 for Mac
+            <span class="btn-sub">4.1 MB .dmg</span>
           </a>
           
         <div class="brew-box">
@@ -514,21 +514,9 @@
             <code id="brew-cmd">brew tap seconds-0/boltpdf-releases https://github.com/seconds-0/boltpdf-releases &amp;&amp; brew install --cask reallyfastpdf</code>
             <button class="copy-btn" data-method="homebrew" onclick="copyCmd('brew-cmd', this)">Copy</button>
           </div>
-          <div class="hint-foot">Upgrade later with <code>brew upgrade --cask reallyfastpdf</code>. First launch still needs Open Anyway.</div>
+          <div class="hint-foot">Upgrade later with <code>brew upgrade --cask reallyfastpdf</code>.</div>
         </div>
           
-        <details class="dl-details">
-          <summary>First launch on macOS (preview build)</summary>
-          <ol class="steps">
-            <li>Open the <code>.dmg</code> and drag <strong>ReallyFastPDF</strong> into <strong>Applications</strong>.</li>
-            <li>Launch ReallyFastPDF once. If macOS says the developer cannot be verified, open <strong>System Settings → Privacy &amp; Security</strong> and click <strong>Open Anyway</strong>.</li>
-          </ol>
-          <div class="cli-label">Or 1-line instant install (skips Gatekeeper):</div>
-          <div class="cmd-row">
-            <code id="cli-cmd">curl -fsSL https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/install.sh | sh</code>
-            <button class="copy-btn" data-method="curl" onclick="copyCmd('cli-cmd', this)">Copy</button>
-          </div>
-        </details>
         </div>
         
       <div class="dl-card">
@@ -536,16 +524,16 @@
           <div class="plat">Windows</div>
           <div class="meta">x64 · D3D11 + D2D · Win 10/11</div>
         </div>
-        <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.24/ReallyFastPDF-0.5.24-win-x64.exe" data-dl-platform="windows" data-dl-format="exe" data-dl-version="0.5.24">
-          Download ReallyFastPDF v0.5.24 for Windows
-          <span class="btn-sub">8.4 MB .exe</span>
+        <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.25/ReallyFastPDF-0.5.25-win-x64.exe" data-dl-platform="windows" data-dl-format="exe" data-dl-version="0.5.25">
+          Download ReallyFastPDF v0.5.25 for Windows
+          <span class="btn-sub">8.7 MB .exe</span>
         </a>
         <details class="dl-details">
           <summary>Portable install &amp; SmartScreen note</summary>
           <ol class="steps">
-            <li>Run <code>ReallyFastPDF-0.5.24-win-x64.exe</code> from any user folder — no installer, admin rights, or extra DLLs needed.</li>
+            <li>Run <code>ReallyFastPDF-0.5.25-win-x64.exe</code> from any user folder — no installer, admin rights, or extra DLLs needed.</li>
             <li><strong>First launch only:</strong> if SmartScreen says "Unknown publisher", click <strong>More info → Run anyway</strong>.</li>
-            <li>Prefer a zip? <a href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.24/ReallyFastPDF-0.5.24-win-x64.zip" data-dl-platform="windows" data-dl-format="zip" data-dl-version="0.5.24">Download .zip</a></li>
+            <li>Prefer a zip? <a href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.25/ReallyFastPDF-0.5.25-win-x64.zip" data-dl-platform="windows" data-dl-format="zip" data-dl-version="0.5.25">Download .zip</a></li>
           </ol>
         </details>
       </div>
@@ -555,9 +543,9 @@
             <div class="plat">Android</div>
             <div class="meta">ARM64 · Android 11+</div>
           </div>
-          <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.24/ReallyFastPDF-0.5.24-android-arm64.apk" data-dl-platform="android" data-dl-format="apk" data-dl-version="0.5.24">
-            Download ReallyFastPDF v0.5.24 for Android
-            <span class="btn-sub">6.7 MB .apk</span>
+          <a class="btn btn-secondary" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.25/ReallyFastPDF-0.5.25-android-arm64.apk" data-dl-platform="android" data-dl-format="apk" data-dl-version="0.5.25">
+            Download ReallyFastPDF v0.5.25 for Android
+            <span class="btn-sub">6.9 MB .apk</span>
           </a>
         </div>
         
@@ -566,9 +554,9 @@
           <div class="plat">Chrome Extension</div>
           <div class="meta">Chrome 128+ · Pure-Blood Wasm · local editing</div>
         </div>
-        <a class="btn btn-secondary" id="chrome-ext-link" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.24/ReallyFastPDF-chrome-ext.zip" data-dl-platform="chrome" data-dl-format="zip" data-dl-version="0.5.24">
+        <a class="btn btn-secondary" id="chrome-ext-link" href="https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.25/ReallyFastPDF-chrome-ext.zip" data-dl-platform="chrome" data-dl-format="zip" data-dl-version="0.5.25">
           Download for Chrome
-          <span class="btn-sub">1.1 MB .zip</span>
+          <span class="btn-sub">1.4 MB .zip</span>
         </a>
         <details class="dl-details">
           <summary>Install in two steps (Load unpacked)</summary>

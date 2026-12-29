@@ -1,8 +1,8 @@
 cask "reallyfastpdf" do
-  version "0.5.25"
-  sha256 "e3e8364e283eea9d0369144e1c7686b74cd8c536ced89ef394406b51e50bf380"
+  version "0.5.26"
+  sha256 "e25b51ba5a62c552f3e3c289e352f4b12e2654d9ac49f51dca30540146a7c910"
 
-  url "https://github.com/seconds-0/boltpdf-releases/releases/download/v0.5.25/ReallyFastPDF-0.5.25-mac-arm64.dmg"
+  url "https://github.com/seconds-0/reallyfastpdf-releases/releases/download/v0.5.26/ReallyFastPDF-0.5.26-mac-arm64.dmg"
   name "ReallyFastPDF"
   desc "Fast native PDF reader for large illustrated documents"
   homepage "https://reallyfastpdf.com/"
@@ -14,7 +14,7 @@ cask "reallyfastpdf" do
   app "ReallyFastPDF.app"
 
   zap trash: [
-    "~/Library/Application Support/BoltPDF",
-    "~/Library/Caches/BoltPDF",
+    "~/Library/Application Support/ReallyFastPDF",
+    "~/Library/Caches/ReallyFastPDF",
   ]
 end

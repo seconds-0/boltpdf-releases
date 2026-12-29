@@ -2,16 +2,16 @@
 # ReallyFastPDF for macOS (Apple Silicon, macOS 15+) installer.
 set -eu
 
-FEED_URL="https://raw.githubusercontent.com/seconds-0/boltpdf-releases/main/mac-v2-latest.json"
+FEED_URL="https://raw.githubusercontent.com/seconds-0/reallyfastpdf-releases/main/mac-v2-latest.json"
 APP_DEST="/Applications/ReallyFastPDF.app"
-LEGACY_DEST="/Applications/BoltPDF.app"
+LEGACY_DEST="/Applications/ReallyFastPDF.app"
 
 if [ "$(uname -s)" != "Darwin" ] || [ "$(uname -m)" != "arm64" ]; then
   echo "ReallyFastPDF requires Apple Silicon macOS (M1 or newer, macOS 15+)." >&2
   exit 1
 fi
 
-TMP_DIR="$(mktemp -d "${TMPDIR:-/tmp}/boltpdf-install.XXXXXXXX")"
+TMP_DIR="$(mktemp -d "${TMPDIR:-/tmp}/reallyfastpdf-install.XXXXXXXX")"
 trap 'rm -rf "$TMP_DIR"' EXIT
 
 echo "Checking latest ReallyFastPDF release..."
@@ -43,8 +43,8 @@ ditto -xk "$TMP_DIR/ReallyFastPDF.zip" "$TMP_DIR/extract"
 SRC_APP=""
 if [ -d "$TMP_DIR/extract/ReallyFastPDF.app" ]; then
   SRC_APP="$TMP_DIR/extract/ReallyFastPDF.app"
-elif [ -d "$TMP_DIR/extract/BoltPDF.app" ]; then
-  SRC_APP="$TMP_DIR/extract/BoltPDF.app"
+elif [ -d "$TMP_DIR/extract/ReallyFastPDF.app" ]; then
+  SRC_APP="$TMP_DIR/extract/ReallyFastPDF.app"
 else
   echo "The archive does not contain the app" >&2
   exit 1
@@ -52,7 +52,7 @@ fi
 
 if [ ! -w "/Applications" ]; then
   APP_DEST="$HOME/Applications/ReallyFastPDF.app"
-  LEGACY_DEST="$HOME/Applications/BoltPDF.app"
+  LEGACY_DEST="$HOME/Applications/ReallyFastPDF.app"
   mkdir -p "$HOME/Applications"
 fi
 

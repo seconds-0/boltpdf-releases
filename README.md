@@ -4,8 +4,8 @@ Download the latest macOS, Windows & Android builds cleanly from the web page:
 
 👉 **https://reallyfastpdf.com/**
 
-- **Latest version:** `v0.5.26` (build `338`)
-- **Release notes:** macOS toolbar polish, non-blocking hover tooltips & Raycast-style Commands (Cmd+K) launcher; live fullscreen titlebar clearance & right-edge page scrubber; Chrome extension In-tab Wasm default, zero-flash scrubbing & custom highlight color picker; complete ReallyFastPDF rebrand & nested xref repair.
+- **Latest version:** `v0.5.27` (build `339`)
+- **Release notes:** ReallyFastPDF v0.5.27: Zero-state New PDF (⌘N) and New Form (⇧⌘N) opening straight into Edit mode, cleaner copy across macOS/Windows/Chrome, Pure-Blood/Web/C SDKs, in-app feedback, and updated reallyfastpdf.com.
 - **macOS auto-update feed:** `https://raw.githubusercontent.com/seconds-0/reallyfastpdf-releases/main/latest.json`
 - **Windows auto-update feed:** `https://raw.githubusercontent.com/seconds-0/reallyfastpdf-releases/main/win-latest.json`
 - **Android auto-update feed:** `https://raw.githubusercontent.com/seconds-0/reallyfastpdf-releases/main/android-latest.json`

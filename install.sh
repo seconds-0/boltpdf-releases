@@ -4,7 +4,6 @@ set -eu
 
 FEED_URL="https://raw.githubusercontent.com/seconds-0/reallyfastpdf-releases/main/mac-v2-latest.json"
 APP_DEST="/Applications/ReallyFastPDF.app"
-LEGACY_DEST="/Applications/ReallyFastPDF.app"
 
 if [ "$(uname -s)" != "Darwin" ] || [ "$(uname -m)" != "arm64" ]; then
   echo "ReallyFastPDF requires Apple Silicon macOS (M1 or newer, macOS 15+)." >&2
@@ -40,28 +39,22 @@ fi
 
 mkdir -p "$TMP_DIR/extract"
 ditto -xk "$TMP_DIR/ReallyFastPDF.zip" "$TMP_DIR/extract"
-SRC_APP=""
-if [ -d "$TMP_DIR/extract/ReallyFastPDF.app" ]; then
-  SRC_APP="$TMP_DIR/extract/ReallyFastPDF.app"
-elif [ -d "$TMP_DIR/extract/ReallyFastPDF.app" ]; then
-  SRC_APP="$TMP_DIR/extract/ReallyFastPDF.app"
-else
-  echo "The archive does not contain the app" >&2
+if [ ! -d "$TMP_DIR/extract/ReallyFastPDF.app" ]; then
+  echo "The archive does not contain ReallyFastPDF.app" >&2
   exit 1
 fi
+SRC_APP="$TMP_DIR/extract/ReallyFastPDF.app"
 
 if [ ! -w "/Applications" ]; then
   APP_DEST="$HOME/Applications/ReallyFastPDF.app"
-  LEGACY_DEST="$HOME/Applications/ReallyFastPDF.app"
   mkdir -p "$HOME/Applications"
 fi
 
 echo "Installing ReallyFastPDF in $(dirname "$APP_DEST")..."
-if [ -d "$LEGACY_DEST" ]; then
-  /System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -u "$LEGACY_DEST" 2>/dev/null || true
-  rm -rf "$LEGACY_DEST"
+if [ -d "$APP_DEST" ]; then
+  /System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -u "$APP_DEST" 2>/dev/null || true
+  rm -rf "$APP_DEST"
 fi
-rm -rf "$APP_DEST"
 mv "$SRC_APP" "$APP_DEST"
 xattr -dr com.apple.quarantine "$APP_DEST" 2>/dev/null || true
 /System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -f "$APP_DEST" 2>/dev/null || true

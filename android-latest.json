@@ -1,11 +1,11 @@
 {
-  "versionCode": 338,
-  "versionName": "0.5.26",
-  "sha256": "7f8c96b308573c3cb151c7e5ec026a5f47a31a56dea390b6bc8f38c00fa6c588",
-  "size": 12040729,
-  "url": "https://github.com/seconds-0/reallyfastpdf-releases/releases/download/v0.5.26/ReallyFastPDF-0.5.26-android-arm64.apk",
-  "notes": "macOS toolbar polish, non-blocking hover tooltips & Raycast-style Commands (Cmd+K) launcher; live fullscreen titlebar clearance & right-edge page scrubber; Chrome extension In-tab Wasm default, zero-flash scrubbing & custom highlight color picker; complete ReallyFastPDF rebrand & nested xref repair.",
-  "publishedAt": "2026-12-28T18:51:42-08:00",
+  "versionCode": 339,
+  "versionName": "0.5.27",
+  "sha256": "0740471ca0b07e904b30fd66021fb75dbb0eaa969a01906028057127837a4868",
+  "size": 7244061,
+  "url": "https://github.com/seconds-0/reallyfastpdf-releases/releases/download/v0.5.27/ReallyFastPDF-0.5.27-android-arm64.apk",
+  "notes": "ReallyFastPDF v0.5.27: Zero-state New PDF (\u2318N) and New Form (\u21e7\u2318N) opening straight into Edit mode, cleaner copy across macOS/Windows/Chrome, Pure-Blood/Web/C SDKs, in-app feedback, and updated reallyfastpdf.com.",
+  "publishedAt": "2026-12-30T16:15:05-08:00",
   "statsUrl": "https://umami-production-aadd.up.railway.app/api/send",
   "statsSite": "7ee7eb89-24f7-4c35-87d7-17e58c575337"
 }

@@ -1,11 +1,11 @@
 {
-  "versionCode": 339,
-  "versionName": "0.5.27",
-  "sha256": "0740471ca0b07e904b30fd66021fb75dbb0eaa969a01906028057127837a4868",
-  "size": 7244061,
-  "url": "https://github.com/seconds-0/reallyfastpdf-releases/releases/download/v0.5.27/ReallyFastPDF-0.5.27-android-arm64.apk",
-  "notes": "ReallyFastPDF v0.5.27: Zero-state New PDF (\u2318N) and New Form (\u21e7\u2318N) opening straight into Edit mode, cleaner copy across macOS/Windows/Chrome, Pure-Blood/Web/C SDKs, in-app feedback, and updated reallyfastpdf.com.",
-  "publishedAt": "2026-12-30T16:37:33-08:00",
+  "versionCode": 340,
+  "versionName": "0.5.28",
+  "sha256": "61e140802a16e008fa3a3e8961fd3c1ecc28b9f569893516dd712f60ff9efdb0",
+  "size": 11055349,
+  "url": "https://github.com/seconds-0/reallyfastpdf-releases/releases/download/v0.5.28/ReallyFastPDF-0.5.28-android-arm64.apk",
+  "notes": "Smart Copy Table recall 25.9% -> 89.7% (ICDAR 2013), Persian ZWNJ & Urdu Nastaliq RTL extraction fixes, plus new Pure-Blood rfp Agent CLI & 15-tool MCP server (visual coordinate grids, freeRects layout inspection, scratch PDF/form creation, image placement, background/OCG layers, AES-256 R=6 encryption, and zero-leak true redaction).",
+  "publishedAt": "2027-01-01T14:50:52-08:00",
   "statsUrl": "https://umami-production-aadd.up.railway.app/api/send",
   "statsSite": "7ee7eb89-24f7-4c35-87d7-17e58c575337"
 }

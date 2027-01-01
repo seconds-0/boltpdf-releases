@@ -4,8 +4,8 @@ Download the latest macOS, Windows & Android builds cleanly from the web page:
 
 👉 **https://reallyfastpdf.com/**
 
-- **Latest version:** `v0.5.27` (build `339`)
-- **Release notes:** ReallyFastPDF v0.5.27: Zero-state New PDF (⌘N) and New Form (⇧⌘N) opening straight into Edit mode, cleaner copy across macOS/Windows/Chrome, Pure-Blood/Web/C SDKs, in-app feedback, and updated reallyfastpdf.com.
+- **Latest version:** `v0.5.28` (build `340`)
+- **Release notes:** Smart Copy Table recall 25.9% -> 89.7% (ICDAR 2013), Persian ZWNJ & Urdu Nastaliq RTL extraction fixes, plus new Pure-Blood rfp Agent CLI & 15-tool MCP server (visual coordinate grids, freeRects layout inspection, scratch PDF/form creation, image placement, background/OCG layers, AES-256 R=6 encryption, and zero-leak true redaction).
 - **macOS auto-update feed:** `https://raw.githubusercontent.com/seconds-0/reallyfastpdf-releases/main/latest.json`
 - **Windows auto-update feed:** `https://raw.githubusercontent.com/seconds-0/reallyfastpdf-releases/main/win-latest.json`
 - **Android auto-update feed:** `https://raw.githubusercontent.com/seconds-0/reallyfastpdf-releases/main/android-latest.json`
